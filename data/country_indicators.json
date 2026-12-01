@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-11-01T11:38:56+00:00",
+ "generated_at": "2026-12-01T23:26:18+00:00",
  "company_valuations": {
   "title": "Most valuable AI model makers",
   "unit": "USD bn",
   "source": "companiesmarketcap.com (listed) and last funding rounds (private)",
   "source_url": "https://companiesmarketcap.com/",
-  "as_of": "2026-11-01",
+  "as_of": "2026-12-01",
   "updated": "2026-10-27",
   "next_review": "2027-01-27",
   "auto": false,
@@ -13,41 +13,41 @@
   "rows": [
    {
     "iso3": "USA",
-    "name": "🇺🇸 Microsoft",
-    "value": 3875.0,
-    "detail": "Market capitalisation on 2026-11-01",
-    "confidence": "high",
-    "source_url": "https://companiesmarketcap.com/microsoft/marketcap/"
-   },
-   {
-    "iso3": "USA",
     "name": "🇺🇸 Alphabet (Google)",
-    "value": 3420.0,
-    "detail": "Market capitalisation on 2026-11-01",
+    "value": 3646.0,
+    "detail": "Market capitalisation on 2026-12-01",
     "confidence": "high",
     "source_url": "https://companiesmarketcap.com/alphabet-google/marketcap/"
    },
    {
     "iso3": "USA",
+    "name": "🇺🇸 Microsoft",
+    "value": 3530.0,
+    "detail": "Market capitalisation on 2026-12-01",
+    "confidence": "high",
+    "source_url": "https://companiesmarketcap.com/microsoft/marketcap/"
+   },
+   {
+    "iso3": "USA",
     "name": "🇺🇸 Amazon",
-    "value": 2598.0,
-    "detail": "Market capitalisation on 2026-11-01",
+    "value": 2838.0,
+    "detail": "Market capitalisation on 2026-12-01",
     "confidence": "high",
     "source_url": "https://companiesmarketcap.com/amazon/marketcap/"
    },
    {
     "iso3": "USA",
     "name": "🇺🇸 SpaceX (xAI)",
-    "value": 1829.0,
-    "detail": "Market capitalisation on 2026-11-01. xAI merged into SpaceX in Feb 2026",
+    "value": 1867.0,
+    "detail": "Market capitalisation on 2026-12-01. xAI merged into SpaceX in Feb 2026",
     "confidence": "high",
     "source_url": "https://companiesmarketcap.com/spacex/marketcap/"
    },
    {
     "iso3": "USA",
     "name": "🇺🇸 Meta",
-    "value": 1572.0,
-    "detail": "Market capitalisation on 2026-11-01",
+    "value": 1656.0,
+    "detail": "Market capitalisation on 2026-12-01",
     "confidence": "high",
     "source_url": "https://companiesmarketcap.com/meta-platforms/marketcap/"
    },
@@ -78,16 +78,16 @@
    {
     "iso3": "CHN",
     "name": "🇨🇳 Tencent",
-    "value": 443.06,
-    "detail": "Market capitalisation on 2026-11-01",
+    "value": 403.14,
+    "detail": "Market capitalisation on 2026-12-01",
     "confidence": "high",
     "source_url": "https://companiesmarketcap.com/tencent/marketcap/"
    },
    {
     "iso3": "CHN",
     "name": "🇨🇳 Alibaba",
-    "value": 243.89,
-    "detail": "Market capitalisation on 2026-11-01",
+    "value": 220.28,
+    "detail": "Market capitalisation on 2026-12-01",
     "confidence": "high",
     "source_url": "https://companiesmarketcap.com/alibaba/marketcap/"
    },
@@ -106,7 +106,7 @@
   "unit": "USD bn",
   "source": "companiesmarketcap.com (listed), filings and press reports (private)",
   "source_url": "https://companiesmarketcap.com/",
-  "as_of": "2026-11-01",
+  "as_of": "2026-12-01",
   "updated": "2026-10-27",
   "next_review": "2027-01-27",
   "auto": false,
@@ -115,7 +115,7 @@
    {
     "iso3": "USA",
     "name": "🇺🇸 Amazon",
-    "value": 742.77,
+    "value": 777.01,
     "detail": "Revenue over the last 12 reported months",
     "confidence": "high",
     "source_url": "https://companiesmarketcap.com/amazon/revenue/"
@@ -123,7 +123,7 @@
    {
     "iso3": "USA",
     "name": "🇺🇸 Alphabet (Google)",
-    "value": 445.86,
+    "value": 471.09,
     "detail": "Revenue over the last 12 reported months",
     "confidence": "high",
     "source_url": "https://companiesmarketcap.com/alphabet-google/revenue/"
@@ -131,7 +131,7 @@
    {
     "iso3": "USA",
     "name": "🇺🇸 Microsoft",
-    "value": 331.83,
+    "value": 346.44,
     "detail": "Revenue over the last 12 reported months",
     "confidence": "high",
     "source_url": "https://companiesmarketcap.com/microsoft/revenue/"
@@ -139,7 +139,7 @@
    {
     "iso3": "USA",
     "name": "🇺🇸 Meta",
-    "value": 228.24,
+    "value": 241.6,
     "detail": "Revenue over the last 12 reported months",
     "confidence": "high",
     "source_url": "https://companiesmarketcap.com/meta-platforms/revenue/"
@@ -170,19 +170,19 @@
    },
    {
     "iso3": "USA",
+    "name": "🇺🇸 SpaceX (xAI)",
+    "value": 32.04,
+    "detail": "Revenue over the last 12 reported months",
+    "confidence": "high",
+    "source_url": "https://companiesmarketcap.com/spacex/revenue/"
+   },
+   {
+    "iso3": "USA",
     "name": "🇺🇸 OpenAI",
     "value": 21.2,
     "detail": "Revenue July 2025 - June 2026, estimated (2025 $13.1bn - H1 2025 $4.3bn + Q1 2026 $5.7bn + Q2 2026 $6.7bn). Press reports, not audited. Annualised run-rate (~$50bn in Sept 2026) not used",
     "confidence": "low",
     "source_url": "https://www.theinformation.com/articles/openai-held-1-billion-revenue-lead-anthropic-first-quarter"
-   },
-   {
-    "iso3": "USA",
-    "name": "🇺🇸 SpaceX (xAI)",
-    "value": 20.64,
-    "detail": "Revenue over the last 12 reported months",
-    "confidence": "high",
-    "source_url": "https://companiesmarketcap.com/spacex/revenue/"
    },
    {
     "iso3": "USA",
@@ -200,7 +200,7 @@
   "source": "UN Comtrade (HS 847150 + 847330, imports minus exports)",
   "source_url": "https://comtradeplus.un.org/",
   "as_of": "2025",
-  "updated": "2026-11-01",
+  "updated": "2026-12-01",
   "auto": true,
   "note": "Includes non-AI servers. Countries that do not report customs data (e.g. UAE) are missing.",
   "rows": [
@@ -421,6 +421,12 @@
     "detail": "$0.2bn net imports ($0.3bn in, $0.0bn out) in 2025"
    },
    {
+    "iso3": "UZB",
+    "name": "🇺🇿 Uzbekistan",
+    "value": 0.07302522392515563,
+    "detail": "$0.1bn net imports ($0.1bn in, $0.0bn out) in 2025"
+   },
+   {
     "iso3": "CRI",
     "name": "🇨🇷 Costa Rica",
     "value": 0.07109140379792593,
@@ -459,7 +465,7 @@
    {
     "iso3": "TUR",
     "name": "🇹🇷 Turkey",
-    "value": 0.05808432985182948,
+    "value": 0.05808701226475244,
     "detail": "$0.9bn net imports ($1.0bn in, $0.1bn out) in 2025"
    },
    {
@@ -601,6 +607,12 @@
     "detail": "$0.0bn net imports ($0.0bn in, $0.0bn out) in 2025"
    },
    {
+    "iso3": "COD",
+    "name": "🇨🇩 Congo, Dem. Rep.",
+    "value": 0.013983669475324341,
+    "detail": "$0.0bn net imports ($0.0bn in, $0.0bn out) in 2025"
+   },
+   {
     "iso3": "GHA",
     "name": "🇬🇭 Ghana",
     "value": 0.009292997620564378,
@@ -617,10 +629,10 @@
  "public_compute": {
   "title": "Public AI supercomputers",
   "unit": "PFlop/s per $1tn GDP",
-  "source": "TOP500 list 2026/06 (GPU-accelerated, research/academic/government sites)",
-  "source_url": "https://top500.org/lists/top500/2026/06/",
-  "as_of": "2026/06",
-  "updated": "2026-10-27",
+  "source": "TOP500 list 2026/11 (GPU-accelerated, research/academic/government sites)",
+  "source_url": "https://top500.org/lists/top500/2026/11/",
+  "as_of": "2026/11",
+  "updated": "2026-12-01",
   "auto": true,
   "note": "HPL (FP64) performance; private clusters are rarely listed in TOP500.",
   "rows": [
@@ -645,8 +657,14 @@
    {
     "iso3": "DEU",
     "name": "🇩🇪 Germany",
-    "value": 252.1499573245094,
-    "detail": "1,274 PFlop/s across 21 systems (JUPITER Booster, JUWELS Booster Module, Helma…)"
+    "value": 259.3803190904553,
+    "detail": "1,310 PFlop/s across 26 systems (JUPITER Booster, JUWELS Booster Module, Viper-GPU…)"
+   },
+   {
+    "iso3": "KOR",
+    "name": "🇰🇷 South Korea",
+    "value": 187.97516909115598,
+    "detail": "352 PFlop/s across 3 systems (HANGANG, DAIDC, Dream-AI)"
    },
    {
     "iso3": "SGP",
@@ -657,8 +675,8 @@
    {
     "iso3": "USA",
     "name": "🇺🇸 United States",
-    "value": 161.9430803680244,
-    "detail": "4,983 PFlop/s across 45 systems (El Capitan, Frontier, Aurora…)"
+    "value": 173.8096244032279,
+    "detail": "5,348 PFlop/s across 49 systems (El Capitan, Frontier, Aurora…)"
    },
    {
     "iso3": "SVK",
@@ -687,8 +705,8 @@
    {
     "iso3": "ITA",
     "name": "🇮🇹 Italy",
-    "value": 110.13275621710781,
-    "detail": "281 PFlop/s across 5 systems (Leonardo, PITAGORA, Peano…)"
+    "value": 134.86275485523282,
+    "detail": "344 PFlop/s across 7 systems (Leonardo, LISA, PITAGORA…)"
    },
    {
     "iso3": "LUX",
@@ -703,6 +721,12 @@
     "detail": "123 PFlop/s across 1 systems (Shaheen III - GPU)"
    },
    {
+    "iso3": "AUT",
+    "name": "🇦🇹 Austria",
+    "value": 91.98059961625417,
+    "detail": "53 PFlop/s across 3 systems (MUSICA Phase 1, Phase 3, ISTA GPU Cluster)"
+   },
+   {
     "iso3": "ESP",
     "name": "🇪🇸 Spain",
     "value": 91.95084877336879,
@@ -711,20 +735,20 @@
    {
     "iso3": "GBR",
     "name": "🇬🇧 United Kingdom",
-    "value": 85.58463654289244,
-    "detail": "343 PFlop/s across 7 systems (Isambard-AI phase 2, Sunrise, Zenith…)"
-   },
-   {
-    "iso3": "AUT",
-    "name": "🇦🇹 Austria",
-    "value": 77.84699528497609,
-    "detail": "45 PFlop/s across 2 systems (MUSICA Phase 1, Phase 3)"
+    "value": 90.57141067120902,
+    "detail": "363 PFlop/s across 9 systems (Isambard-AI phase 2, Sunrise, Zenith…)"
    },
    {
     "iso3": "JPN",
     "name": "🇯🇵 Japan",
-    "value": 72.25213594216629,
-    "detail": "320 PFlop/s across 11 systems (ABCI 3.0, ABCI-Q, TSUBAME4.0…)"
+    "value": 84.92134336482295,
+    "detail": "377 PFlop/s across 12 systems (ABCI 3.0, ABCI-Q, RIKYU…)"
+   },
+   {
+    "iso3": "POL",
+    "name": "🇵🇱 Poland",
+    "value": 74.75674957672095,
+    "detail": "77 PFlop/s across 4 systems (Helios GPU, Lem, Kraken-Fregata…)"
    },
    {
     "iso3": "KAZ",
@@ -745,12 +769,6 @@
     "detail": "25 PFlop/s across 2 systems (TII-Oryx-HPC, Dhabi Supercomputer)"
    },
    {
-    "iso3": "POL",
-    "name": "🇵🇱 Poland",
-    "value": 41.50684791121905,
-    "detail": "43 PFlop/s across 4 systems (Helios GPU, Lem, Kraken-Fregata…)"
-   },
-   {
     "iso3": "SVN",
     "name": "🇸🇮 Slovenia",
     "value": 38.921153349322346,
@@ -769,16 +787,16 @@
     "detail": "4 PFlop/s across 1 systems (digital.uz)"
    },
    {
+    "iso3": "CAN",
+    "name": "🇨🇦 Canada",
+    "value": 25.815770453467913,
+    "detail": "60 PFlop/s across 6 systems (Fir (GPU), Trillium-AI, Trillium-GPU…)"
+   },
+   {
     "iso3": "NOR",
     "name": "🇳🇴 Norway",
     "value": 24.870198316384023,
     "detail": "13 PFlop/s across 1 systems (Olivia (GPU))"
-   },
-   {
-    "iso3": "CAN",
-    "name": "🇨🇦 Canada",
-    "value": 19.690505832600003,
-    "detail": "46 PFlop/s across 5 systems (Fir (GPU), Trillium-GPU, Rorqual (GPU)…)"
    },
    {
     "iso3": "CZE",
@@ -823,16 +841,10 @@
     "detail": "12 PFlop/s across 1 systems (ARF ACC)"
    },
    {
-    "iso3": "KOR",
-    "name": "🇰🇷 South Korea",
-    "value": 4.998998700685361,
-    "detail": "9 PFlop/s across 2 systems (DAIDC, Dream-AI)"
-   },
-   {
     "iso3": "IND",
     "name": "🇮🇳 India",
-    "value": 4.608111911782933,
-    "detail": "18 PFlop/s across 3 systems (AIRAWAT - PSAI, PARAM Rudra-104, Arka AI/ML)"
+    "value": 7.45942855275449,
+    "detail": "30 PFlop/s across 3 systems (PARAM KAVERI, AIRAWAT - PSAI, PARAM Rudra-104)"
    }
   ],
   "site_segments": {
@@ -1017,9 +1029,19 @@
    "50943": "Research",
    "49702": "Industry",
    "50296": "Research",
-   "50819": "Research"
-  },
-  "error": "404 Client Error: Not Found for url: https://top500.org/lists/top500/list/2026/11/?page=1"
+   "50819": "Research",
+   "50103": "Research",
+   "48958": "Academic",
+   "51164": "Research",
+   "51153": "Research",
+   "51166": "Research",
+   "51024": "Academic",
+   "51151": "Academic",
+   "49200": "Academic",
+   "47935": "Research",
+   "51165": "Research",
+   "50311": "Academic"
+  }
  },
  "announcements": {
   "title": "Announced public AI budgets",
