@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-11-07T22:03:56+00:00",
- "as_of": "2026-11-07",
+ "generated_at": "2026-12-02T00:11:52+00:00",
+ "as_of": "2026-12-02",
  "updated": "2026-11-07",
  "next_review": "2026-12-01",
- "token_price_usd_per_m": 0.6,
+ "token_price_usd_per_m": 0.281,
  "floors": [
   {
    "layer": "energie",
@@ -87,9 +87,9 @@
   },
   {
    "layer": "modeles",
-   "price_usd_mwh": 683.53,
-   "value_added_usd_mwh": -2229.27,
-   "multiplier": 0.23,
+   "price_usd_mwh": 320.12,
+   "value_added_usd_mwh": -2592.68,
+   "multiplier": 0.11,
    "value_added_negative": true,
    "confidence": "low",
    "inputs": [
@@ -113,8 +113,8 @@
   {
    "layer": "applications",
    "price_usd_mwh": 92592.59,
-   "value_added_usd_mwh": 91909.07,
-   "multiplier": 135.46,
+   "value_added_usd_mwh": 92272.47,
+   "multiplier": 289.24,
    "value_added_negative": false,
    "confidence": "low",
    "inputs": [
@@ -164,6 +164,31 @@
     "applications": {
      "price": 92592.59,
      "value_added": 91909.07
+    }
+   }
+  },
+  {
+   "month": "2026-12",
+   "floors": {
+    "energie": {
+     "price": 52.0,
+     "value_added": null
+    },
+    "puces": {
+     "price": 866.58,
+     "value_added": 814.58
+    },
+    "infrastructure": {
+     "price": 2912.8,
+     "value_added": 2046.22
+    },
+    "modeles": {
+     "price": 320.12,
+     "value_added": -2592.68
+    },
+    "applications": {
+     "price": 92592.59,
+     "value_added": 92272.47
     }
    }
   }
