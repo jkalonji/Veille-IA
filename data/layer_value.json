@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-02T00:11:52+00:00",
- "as_of": "2026-12-02",
- "updated": "2026-11-07",
+ "generated_at": "2026-12-15T20:26:35+00:00",
+ "as_of": "2026-12-15",
+ "updated": "2026-12-15",
  "next_review": "2026-12-01",
- "token_price_usd_per_m": 0.281,
+ "token_price_usd_per_m": 0.79,
  "floors": [
   {
    "layer": "energie",
@@ -87,21 +87,21 @@
   },
   {
    "layer": "modeles",
-   "price_usd_mwh": 320.12,
-   "value_added_usd_mwh": -2592.68,
-   "multiplier": 0.11,
-   "value_added_negative": true,
+   "price_usd_mwh": 3771.96,
+   "value_added_usd_mwh": 859.16,
+   "multiplier": 1.29,
+   "value_added_negative": false,
    "confidence": "low",
    "inputs": [
     {
      "key": "token_price_usd_per_m",
-     "source_url": "https://openrouter.ai/rankings",
-     "source": "Indice de prix des tokens (médiane sortie, 20 modèles les plus utilisés sur OpenRouter)"
+     "source_url": "https://openrouter.ai/meta-llama/llama-3.3-70b-instruct",
+     "source": "Prix de sortie de Llama 3.3 70B Instruct sur OpenRouter"
     },
     {
      "key": "energy_per_m_tokens_mwh",
-     "source_url": "https://arxiv.org/html/2505.06371v2",
-     "source": "ML.ENERGY Benchmark : Llama 3.1 405B FP8 sur H100, 0,21 Wh pour 367 tokens de sortie en moyenne"
+     "source_url": "https://raw.githubusercontent.com/ml-energy/leaderboard/master/public/data/tasks/lm-arena-chat.json",
+     "source": "ML.ENERGY Leaderboard, tâche chat : Llama 3.3 70B Instruct bf16 sur 4 H100, 0,491 J par token de sortie (lot max 256)"
     },
     {
      "key": "pue",
@@ -113,8 +113,8 @@
   {
    "layer": "applications",
    "price_usd_mwh": 92592.59,
-   "value_added_usd_mwh": 92272.47,
-   "multiplier": 289.24,
+   "value_added_usd_mwh": 88820.63,
+   "multiplier": 24.55,
    "value_added_negative": false,
    "confidence": "low",
    "inputs": [
@@ -183,12 +183,12 @@
      "value_added": 2046.22
     },
     "modeles": {
-     "price": 320.12,
-     "value_added": -2592.68
+     "price": 3771.96,
+     "value_added": 859.16
     },
     "applications": {
      "price": 92592.59,
-     "value_added": 92272.47
+     "value_added": 88820.63
     }
    }
   }

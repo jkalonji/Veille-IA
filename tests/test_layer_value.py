@@ -62,3 +62,12 @@ def test_models_and_applications_are_always_low_confidence():
     f = _floors()
     assert f["energie"]["confidence"] == "high"
     assert f["modeles"]["confidence"] == f["applications"]["confidence"] == "low"
+
+
+def test_openrouter_output_price_reads_the_configured_model(monkeypatch):
+    import requests
+    models = {"data": [{"id": "x/flash", "pricing": {"completion": "0.0000002"}},
+                       {"id": "meta-llama/llama-3.3-70b-instruct", "pricing": {"completion": "0.00000079"}}]}
+    monkeypatch.setattr(requests, "get", lambda *a, **k: type("R", (), {"json": lambda self: models})())
+    assert abs(layer_value.openrouter_output_price("meta-llama/llama-3.3-70b-instruct") - 0.79) < 1e-9
+    assert layer_value.load_manual()["inputs"]["token_price_usd_per_m"]["model"] == "meta-llama/llama-3.3-70b-instruct"

@@ -1,6 +1,6 @@
 {
  "_comment": "Entrées de la valeur du MWh à chaque couche (layer_value.py, SPECS_LAYER_CAKE.md §6.5). Une valeur par entrée, avec unité, source_url, confidence et note. Ne jamais inventer : une entrée à null rend l'étage absent du graphique. level = 'chip' quand la source mesure l'énergie de la puce seule (multipliée par le PUE au calcul), 'meter' quand elle inclut déjà le datacenter.",
- "updated": "2026-11-07",
+ "updated": "2026-12-15",
  "next_review": "2026-12-01",
  "inputs": {
   "electricity_us": {
@@ -58,18 +58,18 @@
    "note": "Pas d'indice public gratuit officiel : relevé manuel mensuel (SemiAnalysis : 2,83 $/h en février 2026, contrats 1 an 2,35 $/h en mars 2026)."
   },
   "token_price_usd_per_m": {
-   "value": null, "unit": "USD/M tokens", "auto": "openrouter",
-   "source": "Indice de prix des tokens (médiane sortie, 20 modèles les plus utilisés sur OpenRouter)",
-   "source_url": "https://openrouter.ai/rankings",
+   "value": null, "unit": "USD/M tokens", "auto": "openrouter", "model": "meta-llama/llama-3.3-70b-instruct",
+   "source": "Prix de sortie de Llama 3.3 70B Instruct sur OpenRouter",
+   "source_url": "https://openrouter.ai/meta-llama/llama-3.3-70b-instruct",
    "confidence": "medium",
-   "note": "Récupéré automatiquement à chaque calcul (cake_market.fetch_token_price_index)."
+   "note": "Récupéré automatiquement à chaque calcul (layer_value.openrouter_output_price). Même modèle que l'énergie par token : avant le 2026-12-15, la médiane des 20 modèles les plus utilisés (surtout des petits modèles « flash ») était divisée par l'énergie de Llama 3.1 405B, ce qui mettait à tort la couche en valeur ajoutée négative."
   },
   "energy_per_m_tokens_mwh": {
-   "value": 0.00057, "unit": "MWh/M tokens", "level": "chip", "as_of": "2025-05-10",
-   "source": "ML.ENERGY Benchmark : Llama 3.1 405B FP8 sur H100, 0,21 Wh pour 367 tokens de sortie en moyenne",
-   "source_url": "https://arxiv.org/html/2505.06371v2",
+   "value": 0.000136, "unit": "MWh/M tokens", "level": "chip", "as_of": "2026-02-16",
+   "source": "ML.ENERGY Leaderboard, tâche chat : Llama 3.3 70B Instruct bf16 sur 4 H100, 0,491 J par token de sortie (lot max 256)",
+   "source_url": "https://raw.githubusercontent.com/ml-energy/leaderboard/master/public/data/tasks/lm-arena-chat.json",
    "confidence": "low",
-   "note": "Calcul : 0,21 Wh / 367 tokens ≈ 570 Wh par million de tokens de sortie, mesuré sur les GPU (multiplié par le PUE). Les modèles les plus utilisés sont souvent plus petits (Llama 3.1 70B : ≈ 110 Wh/M) : l'ordre de grandeur est très incertain."
+   "note": "0,4911 J/token × 10^6 / 3,6×10^9 ≈ 136 Wh par million de tokens de sortie, mesuré sur les GPU (multiplié par le PUE). Dépend fortement de la taille de lot : ≈ 1 070 Wh/M avec un lot max de 8, ≈ 118 Wh/M au-delà de 512. Lot 256 = même réglage que l'ancien chiffre du 405B (0,21 Wh pour 367 tokens)."
   },
   "app_revenue_per_user_month_usd": {
    "value": 20, "unit": "USD/mois", "as_of": "2026-11-07",
