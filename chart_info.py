@@ -27,7 +27,8 @@ INFO: dict[str, dict] = {
             "Flèche pleine = descente : l'acteur sécurise un approvisionnement en amont. Flèche pointillée = montée : il conquiert un débouché en aval.",
             "Plus la flèche est épaisse, plus le score est élevé. Le détail du score est dans les fiches événements.",
             "Jauge remplie à moitié = z de 1,5, le seuil à partir duquel la tension est inhabituelle pour cette couche. Une jauge en pointillés indique une normale en reconstruction : les sources de la couche ont changé, la lecture est moins fiable pendant 30 jours.",
-            "« Goulot signalé » = couche au z le plus haut, au-dessus de 1,5 pendant 3 jours. « Goulot confirmé » = un signal de prix de la même couche va dans le même sens.",
+            "« Goulot signalé » = couche au z le plus haut, au-dessus de z = 1,5 pendant 3 jours. « Goulot confirmé » = un signal de prix de la même couche va dans le même sens sur 30 jours (panier à +5 points contre QQQ, électricité à +10 %, hausse du GPU-heure ou des tokens selon la couche). La couche Applications n'a pas de signal de prix fiable : elle peut être signalée, pas confirmée.",
+            "Un z élevé traduit un discours de pénurie dans la presse. Il ne mesure pas directement l'offre et la demande, d'où la confirmation par les prix.",
             "Le nombre d'articles mesure l'attention médiatique, pas l'importance réelle d'une couche.",
         ],
     },
@@ -88,21 +89,6 @@ INFO: dict[str, dict] = {
             "▼ en rouge = valeur ajoutée négative : la couche vend sous le coût des couches inférieures. C'est un signal de marge comprimée ou de subvention, pas une erreur.",
             "« ≈ » et barre claire = estimation. Les étages Modèles et Applications sont toujours des estimations très incertaines : l'énergie par token varie fortement avec le modèle et la taille des lots, et la couche Modèles changerait nettement de niveau avec un autre modèle de référence. Retiens l'ordre de grandeur, pas le chiffre.",
             "La vue évolution suit la valeur ajoutée de chaque étage, mois par mois.",
-        ],
-    },
-    "layer_curves": {
-        "title": "Paniers par couche et tensions",
-        "method": [
-            "Haut : panier boursier équipondéré de chaque couche, ramené à 100 au début de la courbe. QQQ (Nasdaq 100) sert de référence.",
-            "Bas : z-score de rareté. Pour chaque couche, solde (articles en tension − articles en détente) ÷ articles sur 7 jours, comparé aux 90 jours précédents de cette même couche. Il faut au moins 30 jours d'historique.",
-            "La tension et la détente de chaque article sont évaluées par Groq.",
-        ],
-        "reading": [
-            "Au-dessus de 100, le panier a progressé depuis le début de la courbe. Au-dessus de QQQ, il fait mieux que le marché technologique.",
-            "z = 0 : tension normale pour cette couche. Ligne rouge (z = 1,5) : tension inhabituelle. Le z-score se compare entre couches, car chacune a sa propre référence.",
-            "Zone orange : goulot confirmé, c'est-à-dire z > 1,5 pendant 3 jours pour la couche la plus tendue, avec un signal de prix sur 30 jours (panier à +5 points contre QQQ, électricité à +10 %, hausse du GPU-heure ou des tokens selon la couche). La couche Applications n'a pas de signal de prix fiable : elle peut être signalée, pas confirmée.",
-            "Un z élevé traduit un discours de pénurie dans la presse. Il ne mesure pas directement l'offre et la demande, d'où la confirmation par les prix.",
-            "Le panier Modèles ne contient que deux titres cotés (la plupart des laboratoires ne sont pas en bourse) : il représente mal la couche.",
         ],
     },
     # -- Generic charts ---------------------------------------------------------
