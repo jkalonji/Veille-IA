@@ -146,3 +146,15 @@ def test_backfill_after_daily_runs_extends_baskets_backwards(monkeypatch):
     first_stored = days[-5]
     for day in days:                                # proportional to the closes all the way back
         assert abs(series[day] / series[first_stored] - closes[day] / closes[first_stored]) < 1e-6  # values stored with 6 decimals
+
+
+def test_strong_signals_put_majors_first_then_busiest_stories():
+    today = TODAY.isoformat()
+    arts = [{"url": f"u{s}{i}", "published": d(0), "layers": ["puces"]} for s in "ab" for i in range(2 if s == "a" else 4)]
+    events = [{"id": i, "event_type": "integration", "last_seen": d(0), "score": sc, "is_major": maj,
+               "actor_name": "X", "origin_layer": "puces", "target_layer": "energie"}
+              for i, sc, maj in ((1, 6, False), (2, 8, True))]
+    stories = {s: {"status": "open", "label": s, "article_urls": [a["url"] for a in arts if a["url"][1] == s]}
+               for s in "ab"}
+    sig = cake_dashboard.strong_signals({"articles": arts, "events": events}, stories, 7, today)
+    assert [x["ref"] for x in sig] == ["cake-ev-2", "story-ia-b", "story-ia-a", "cake-ev-1"]
