@@ -4,91 +4,187 @@
  "next_review": "2026-12-01",
  "inputs": {
   "electricity_us": {
-   "value": 52, "unit": "USD/MWh", "as_of": "2026-10-07",
+   "value": 52,
+   "unit": "USD/MWh",
+   "as_of": "2026-10-07",
    "source": "EIA Short-Term Energy Outlook (via Carrier Management)",
    "source_url": "https://www.carriermanagement.com/news/2026/10/07/292552.htm",
    "confidence": "medium",
    "note": "Prévision EIA de prix de gros moyen aux États-Unis pour 2026 (+11 % vs 2025). Sert de P1 : la plupart des datacenters IA sont américains."
   },
   "electricity_eu": {
-   "value": 112, "unit": "USD/MWh", "as_of": "2026-03-31",
+   "value": 112,
+   "unit": "USD/MWh",
+   "as_of": "2026-03-31",
    "source": "Moyenne day-ahead Allemagne T1 2026 (102,17 €/MWh)",
    "source_url": "https://www.pulse.bot/energy/news/germanys-electricity-market-in-q1-2026-more-renewables-lower-wholesale-prices-net-exporter-again-for-03492be1-f3c6-4d41-8411-28a32043d356/",
    "confidence": "low",
    "note": "Source secondaire ; à remplacer par la série Ember (European wholesale electricity price data) ou l'API EIA en v1.1."
   },
-  "accelerator_name": {"value": "NVIDIA H100 SXM", "unit": "", "source_url": "https://www.nvidia.com/en-us/data-center/h100/", "confidence": "high", "note": "Accélérateur de référence partagé par P2 et P3."},
+  "accelerator_name": {
+   "value": "NVIDIA H100 SXM",
+   "unit": "",
+   "source_url": "https://www.nvidia.com/en-us/data-center/h100/",
+   "confidence": "high",
+   "note": "Accélérateur de référence partagé par P2 et P3."
+  },
   "accelerator_price_usd": {
-   "value": 30000, "unit": "USD", "as_of": "2026-03-31",
-   "source": "IntuitionLabs, guide des prix GPU (H100 SXM 25 000 à 40 000 $ au T1 2026)",
+   "value": 30000,
+   "unit": "USD",
+   "as_of": "2026-10-31",
+   "source": "IntuitionLabs, guide des prix GPU : H100 80 Go de 27 000 à 40 000 $ par GPU (TRG, mise à jour d'octobre 2026)",
    "source_url": "https://intuitionlabs.ai/articles/nvidia-ai-gpu-pricing-guide",
    "confidence": "low",
-   "note": "Pas de prix catalogue public NVIDIA ; milieu bas de la fourchette des revendeurs (le marché secondaire est à 25-35 k$)."
+   "note": "Prix d'un GPU seul : un serveur 8×H100 complet coûte bien plus (≈ 216 000 $ pour la carte 8 GPU selon la même page). Le serveur, le réseau et le bâtiment ne sont donc pas dans l'étage Puces : ils pèsent sur la valeur ajoutée de l'Infrastructure."
   },
   "accelerator_tdp_kw": {
-   "value": 0.7, "unit": "kW", "as_of": "2026-11-07",
+   "value": 0.7,
+   "unit": "kW",
+   "as_of": "2026-11-07",
    "source": "Fiche produit NVIDIA H100 (Max TDP up to 700W, SXM)",
    "source_url": "https://www.nvidia.com/en-us/data-center/h100/",
-   "confidence": "high", "note": ""
+   "confidence": "high",
+   "note": ""
   },
   "pue": {
-   "value": 1.54, "unit": "", "as_of": "2025-07-31",
+   "value": 1.54,
+   "unit": "",
+   "as_of": "2025-07-31",
    "source": "Uptime Institute Global Data Center Survey 2025",
-   "source_url": "https://intelligence.uptimeinstitute.com/resource/uptime-institute-global-data-center-survey-2025",
+   "source_url": "https://datacenter.uptimeinstitute.com/rs/711-RIA-145/images/2025.Annual.Survey.Report.pdf",
    "confidence": "medium",
-   "note": "Moyenne mondiale tous datacenters ; les hyperscalers annoncent 1,10 à 1,15, donc P2 et P3 sont plutôt sous-estimés pour les datacenters IA récents."
+   "note": "Moyenne simple des répondants (n = 681), tous datacenters ; les hyperscalers annoncent 1,10 à 1,15, donc P2 et P3 sont plutôt sous-estimés pour les datacenters IA récents. L'enquête 2026 (Uptime, août 2026) donne 1,52."
   },
   "lifetime_years": {
-   "value": 6, "unit": "années", "as_of": "2025-03-03",
-   "source": "Durée d'amortissement des GPU de CoreWeave (S-1) ; Nebius 4 ans, Lambda 5 ans",
+   "value": 6,
+   "unit": "années",
+   "as_of": "2025-07-07",
+   "source": "Durée d'amortissement des GPU de CoreWeave (6 ans, politique de 2023) ; Nebius 4 ans",
    "source_url": "https://wccftech.com/coreweave-crwv-depreciates-its-gpus-over-6-years-while-its-competitor-nebius-uses-a-4-year-depreciation-period",
-   "confidence": "low", "note": "Hypothèse comptable contestée : la durée de vie économique réelle peut être bien plus courte."
+   "confidence": "low",
+   "note": "Hypothèse comptable contestée : la durée de vie économique réelle peut être bien plus courte."
   },
   "utilization": {
-   "value": 0.65, "unit": "", "as_of": "2025-03-03",
-   "source": "Taux d'utilisation de 60 à 70 % cité pour les GPU de datacenter IA",
-   "source_url": "https://wccftech.com/coreweave-crwv-depreciates-its-gpus-over-6-years-while-its-competitor-nebius-uses-a-4-year-depreciation-period",
-   "confidence": "low", "note": "Milieu de la fourchette ; estimation."
+   "value": 0.65,
+   "unit": "",
+   "as_of": "2025-03-03",
+   "source": "Hypothèse, non sourcée",
+   "source_url": null,
+   "confidence": "low",
+   "note": "Aucune source ne donne un taux d'utilisation moyen des H100 loués : les chiffres publics vont de 5 % (clusters Kubernetes, Cast AI) à 20 % (H100 d'un centre de calcul universitaire) ; les 60–70 % attribués à Wccftech n'y figurent pas."
   },
   "gpu_hour_usd": {
-   "value": 3.14, "unit": "USD/h", "as_of": "2026-06-30",
-   "source": "GetDeploying, indice cloud GPU juin 2026 (moyenne H100 tous fournisseurs)",
-   "source_url": "https://tech-insider.org/what-renting-an-nvidia-h100-costs-per-hour-in-2026-and-when-renting-beats-buying/",
+   "value": 3.5,
+   "unit": "USD/h",
+   "as_of": "2026-12-03",
+   "source": "GetDeploying, prix médian à la demande d'un H100 sur 41 fournisseurs (cité par IntuitionLabs)",
+   "source_url": "https://intuitionlabs.ai/articles/nvidia-ai-gpu-pricing-guide",
    "confidence": "low",
-   "note": "Pas d'indice public gratuit officiel : relevé manuel mensuel (SemiAnalysis : 2,83 $/h en février 2026, contrats 1 an 2,35 $/h en mars 2026)."
+   "note": "Tech Insider (octobre 2026) : 2 à 4 $/h pour un H100 seul chez les clouds spécialisés. L'ancien chiffre de 3,14 $/h n'apparaissait pas dans la source citée."
   },
   "token_price_usd_per_m": {
-   "value": null, "unit": "USD/M tokens", "auto": "openrouter", "model": "meta-llama/llama-3.3-70b-instruct",
+   "value": null,
+   "unit": "USD/M tokens",
+   "auto": "openrouter",
+   "model": "meta-llama/llama-3.3-70b-instruct",
    "source": "Prix de sortie de Llama 3.3 70B Instruct sur OpenRouter",
    "source_url": "https://openrouter.ai/meta-llama/llama-3.3-70b-instruct",
    "confidence": "medium",
    "note": "Récupéré automatiquement à chaque calcul (layer_value.openrouter_output_price). Même modèle que l'énergie par token : avant le 2026-12-15, la médiane des 20 modèles les plus utilisés (surtout des petits modèles « flash ») était divisée par l'énergie de Llama 3.1 405B, ce qui mettait à tort la couche en valeur ajoutée négative."
   },
   "energy_per_m_tokens_mwh": {
-   "value": 0.000136, "unit": "MWh/M tokens", "level": "chip", "as_of": "2026-02-16",
+   "value": 0.000136,
+   "unit": "MWh/M tokens",
+   "level": "chip",
+   "as_of": "2026-02-16",
    "source": "ML.ENERGY Leaderboard, tâche chat : Llama 3.3 70B Instruct bf16 sur 4 H100, 0,491 J par token de sortie (lot max 256)",
    "source_url": "https://raw.githubusercontent.com/ml-energy/leaderboard/master/public/data/tasks/lm-arena-chat.json",
    "confidence": "low",
    "note": "0,4911 J/token × 10^6 / 3,6×10^9 ≈ 136 Wh par million de tokens de sortie, mesuré sur les GPU (multiplié par le PUE). Dépend fortement de la taille de lot : ≈ 1 070 Wh/M avec un lot max de 8, ≈ 118 Wh/M au-delà de 512. Lot 256 = même réglage que l'ancien chiffre du 405B (0,21 Wh pour 367 tokens)."
   },
   "app_revenue_per_user_month_usd": {
-   "value": 20, "unit": "USD/mois", "as_of": "2026-11-07",
-   "source": "Prix de l'abonnement ChatGPT Plus",
-   "source_url": "https://openai.com/chatgpt/pricing/",
+   "value": null,
+   "unit": "USD/mois",
+   "as_of": "2026-12-15",
+   "apps": [
+    {
+     "app": "ChatGPT",
+     "users_m": 1400,
+     "users_source": "Sensor Tower, utilisateurs uniques mensuels T3 2026 (estimation d'applications, web peut-être absent)",
+     "tiers": [
+      {
+       "name": "Gratuit",
+       "share": 0.929,
+       "price_usd": 0
+      },
+      {
+       "name": "Go",
+       "share": 0.027,
+       "price_usd": 8
+      },
+      {
+       "name": "Plus",
+       "share": 0.037,
+       "price_usd": 20
+      },
+      {
+       "name": "Pro",
+       "share": 0.001,
+       "price_usd": 200
+      },
+      {
+       "name": "Entreprise",
+       "share": 0.006,
+       "price_usd": 21
+      }
+     ]
+    },
+    {
+     "app": "Claude",
+     "users_m": 245,
+     "users_source": "Sensor Tower, web et mobile, mai 2026",
+     "tiers": [
+      {
+       "name": "Gratuit",
+       "share": 0.87,
+       "price_usd": 0
+      },
+      {
+       "name": "Pro",
+       "share": 0.12,
+       "price_usd": 20
+      },
+      {
+       "name": "Max",
+       "share": 0.01,
+       "price_usd": 100
+      }
+     ]
+    }
+   ],
+   "source": "Revenu moyen par utilisateur, gratuits compris : répartition des formules (estimations) × prix mensuels américains (OpenAI : Go 8 $, Plus 20 $, Pro 200 $ ; Claude : Pro 20 $, Max 100 $)",
+   "source_url": "https://claude.com/pricing",
    "confidence": "low",
-   "note": "Revenu d'un abonné payant de référence ; le revenu moyen réel par payant varie de 60 à 300 $/an selon les estimations (entreprises incluses ou non)."
+   "note": "Parts par formule = estimations (≈), sauf les totaux payants. Prix vérifiés : Go 8 $ (openai.com/index/introducing-chatgpt-go), Plus 20 $ (help.openai.com), Pro 200 $ (annonce de Go), Claude Pro 20 $ et Max 100 $ (claude.com/pricing). Max compté au palier le plus bas (100 $ ; Ultra 200 $). Entreprise ChatGPT : hypothèse 21 $/siège (siège Business affiché 21 €/mois en annuel), poids < 0,03 $ par utilisateur. Exclus faute de répartition publiée : Gemini (> 1 Md d'utilisateurs) et Grok (≈ 117 M, 1,6 % payants)."
   },
   "energy_per_prompt_wh": {
-   "value": 0.24, "unit": "Wh", "level": "meter", "as_of": "2025-08-21",
+   "value": 0.24,
+   "unit": "Wh",
+   "level": "meter",
+   "as_of": "2025-08-21",
    "source": "Google, énergie du prompt texte médian de Gemini Apps (refroidissement et capacité inactive inclus)",
    "source_url": "https://arxiv.org/html/2508.15734v1",
-   "confidence": "low", "note": "Médiane Google ; nombre de tokens du prompt médian non publié."
+   "confidence": "low",
+   "note": "Médiane Google ; nombre de tokens du prompt médian non publié."
   },
   "prompts_per_user_month": {
-   "value": 900, "unit": "prompts/mois", "as_of": "2026-11-07",
-   "source": "Hypothèse : abonné actif, 30 prompts par jour",
-   "source_url": null,
-   "confidence": "low", "note": "Estimation, pas de source publique ; à remplacer dès qu'un éditeur publie un usage moyen par abonné."
+   "value": 110,
+   "unit": "prompts/mois",
+   "as_of": "2025-07-31",
+   "source": "OpenAI, How People Use ChatGPT : 18 milliards de messages par semaine pour 700 millions d'utilisateurs en juillet 2025",
+   "source_url": "https://cdn.openai.com/pdf/a253471f-8260-40c6-a2cc-aa93fe9f142e/economic-research-chatgpt-usage-paper.pdf",
+   "confidence": "low",
+   "note": "18 Md / 700 M ≈ 25,7 messages par utilisateur hebdomadaire et par semaine, × 30/7 ≈ 110 par mois. Tous utilisateurs, gratuits compris, comme le revenu moyen. Rapporté à des utilisateurs hebdomadaires : un utilisateur mensuel occasionnel envoie moins, donc l'énergie par utilisateur est plutôt surestimée. Remplace l'hypothèse de 900 prompts par abonné payant."
   }
  }
 }

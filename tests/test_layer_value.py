@@ -71,3 +71,20 @@ def test_openrouter_output_price_reads_the_configured_model(monkeypatch):
     monkeypatch.setattr(requests, "get", lambda *a, **k: type("R", (), {"json": lambda self: models})())
     assert abs(layer_value.openrouter_output_price("meta-llama/llama-3.3-70b-instruct") - 0.79) < 1e-9
     assert layer_value.load_manual()["inputs"]["token_price_usd_per_m"]["model"] == "meta-llama/llama-3.3-70b-instruct"
+
+
+def test_revenue_per_user_counts_free_users():
+    tiers = {"apps": [
+        {"app": "A", "users_m": 300, "tiers": [{"share": 0.9, "price_usd": 0}, {"share": 0.1, "price_usd": 20}]},
+        {"app": "B", "users_m": 100, "tiers": [{"share": 0.5, "price_usd": 0}, {"share": 0.5, "price_usd": 10}]}]}
+    inputs = _inputs()
+    inputs["app_revenue_per_user_month_usd"] = tiers
+    # (300 × 2 + 100 × 5) / 400 = 2.75 $ per user
+    f = {x["layer"]: x for x in layer_value.compute_floors(inputs)}
+    assert abs(f["applications"]["price_usd_mwh"] - round(2.75 / (0.3 * 1000 / 1e6), 2)) < 0.01
+    tiers["apps"][0]["tiers"][0]["share"] = 0.5
+    try:
+        layer_value.compute_floors(inputs)
+        assert False, "shares not adding up to 100 % must be refused"
+    except ValueError:
+        pass

@@ -80,7 +80,7 @@ INFO: dict[str, dict] = {
             "Puces : électricité + prix de l'accélérateur de référence (H100) réparti sur l'énergie consommée pendant sa durée de vie.",
             "Infrastructure : prix du GPU-heure ÷ énergie consommée en une heure.",
             "Modèles : prix du million de tokens de sortie ÷ énergie d'un million de tokens, pour un même modèle de référence (Llama 3.3 70B : prix OpenRouter, énergie mesurée par ML.ENERGY sur H100). Ne compte que l'inférence, pas l'entraînement.",
-            "Applications : revenu mensuel par abonné ÷ énergie consommée par abonné.",
+            "Applications : revenu mensuel moyen par utilisateur ÷ énergie consommée par utilisateur, gratuits compris (ils consomment sans payer). Revenu moyen = parts des formules gratuite / payantes × leurs prix, pour ChatGPT et Claude, pondéré par leur nombre d'utilisateurs ; usage moyen ≈ 110 messages par mois (OpenAI).",
             "Valeur ajoutée = prix de l'étage − prix de l'étage inférieur. Multiplicateur = prix de l'étage ÷ prix de l'étage inférieur.",
         ],
         "reading": [

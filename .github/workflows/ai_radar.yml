@@ -5,6 +5,11 @@ on:
     # 08:00 CET = 07:00 UTC (hiver) / 06:00 UTC (ete CEST)
     - cron: '0 7 * * *'
   workflow_dispatch: # Declenchement manuel pour tests
+    inputs:
+      skip_collect:
+        description: "Republier le site sans collecte (ni Groq ni Telegram)"
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -33,6 +38,7 @@ jobs:
         run: pip install -r requirements.txt
 
       - name: Run AI Radar
+        if: ${{ !inputs.skip_collect }}
         env:
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           GROQ_MODEL: ${{ vars.GROQ_MODEL }}

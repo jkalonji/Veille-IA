@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T20:26:35+00:00",
+ "generated_at": "2026-12-15T20:55:57+00:00",
  "as_of": "2026-12-15",
  "updated": "2026-12-15",
  "next_review": "2026-12-01",
@@ -36,7 +36,7 @@
     {
      "key": "accelerator_price_usd",
      "source_url": "https://intuitionlabs.ai/articles/nvidia-ai-gpu-pricing-guide",
-     "source": "IntuitionLabs, guide des prix GPU (H100 SXM 25 000 à 40 000 $ au T1 2026)"
+     "source": "IntuitionLabs, guide des prix GPU : H100 80 Go de 27 000 à 40 000 $ par GPU (TRG, mise à jour d'octobre 2026)"
     },
     {
      "key": "accelerator_tdp_kw",
@@ -45,33 +45,33 @@
     },
     {
      "key": "pue",
-     "source_url": "https://intelligence.uptimeinstitute.com/resource/uptime-institute-global-data-center-survey-2025",
+     "source_url": "https://datacenter.uptimeinstitute.com/rs/711-RIA-145/images/2025.Annual.Survey.Report.pdf",
      "source": "Uptime Institute Global Data Center Survey 2025"
     },
     {
      "key": "lifetime_years",
      "source_url": "https://wccftech.com/coreweave-crwv-depreciates-its-gpus-over-6-years-while-its-competitor-nebius-uses-a-4-year-depreciation-period",
-     "source": "Durée d'amortissement des GPU de CoreWeave (S-1) ; Nebius 4 ans, Lambda 5 ans"
+     "source": "Durée d'amortissement des GPU de CoreWeave (6 ans, politique de 2023) ; Nebius 4 ans"
     },
     {
      "key": "utilization",
-     "source_url": "https://wccftech.com/coreweave-crwv-depreciates-its-gpus-over-6-years-while-its-competitor-nebius-uses-a-4-year-depreciation-period",
-     "source": "Taux d'utilisation de 60 à 70 % cité pour les GPU de datacenter IA"
+     "source_url": null,
+     "source": "Hypothèse, non sourcée"
     }
    ]
   },
   {
    "layer": "infrastructure",
-   "price_usd_mwh": 2912.8,
-   "value_added_usd_mwh": 2046.22,
-   "multiplier": 3.36,
+   "price_usd_mwh": 3246.75,
+   "value_added_usd_mwh": 2380.17,
+   "multiplier": 3.75,
    "value_added_negative": false,
    "confidence": "low",
    "inputs": [
     {
      "key": "gpu_hour_usd",
-     "source_url": "https://tech-insider.org/what-renting-an-nvidia-h100-costs-per-hour-in-2026-and-when-renting-beats-buying/",
-     "source": "GetDeploying, indice cloud GPU juin 2026 (moyenne H100 tous fournisseurs)"
+     "source_url": "https://intuitionlabs.ai/articles/nvidia-ai-gpu-pricing-guide",
+     "source": "GetDeploying, prix médian à la demande d'un H100 sur 41 fournisseurs (cité par IntuitionLabs)"
     },
     {
      "key": "accelerator_tdp_kw",
@@ -80,7 +80,7 @@
     },
     {
      "key": "pue",
-     "source_url": "https://intelligence.uptimeinstitute.com/resource/uptime-institute-global-data-center-survey-2025",
+     "source_url": "https://datacenter.uptimeinstitute.com/rs/711-RIA-145/images/2025.Annual.Survey.Report.pdf",
      "source": "Uptime Institute Global Data Center Survey 2025"
     }
    ]
@@ -88,8 +88,8 @@
   {
    "layer": "modeles",
    "price_usd_mwh": 3771.96,
-   "value_added_usd_mwh": 859.16,
-   "multiplier": 1.29,
+   "value_added_usd_mwh": 525.21,
+   "multiplier": 1.16,
    "value_added_negative": false,
    "confidence": "low",
    "inputs": [
@@ -105,23 +105,23 @@
     },
     {
      "key": "pue",
-     "source_url": "https://intelligence.uptimeinstitute.com/resource/uptime-institute-global-data-center-survey-2025",
+     "source_url": "https://datacenter.uptimeinstitute.com/rs/711-RIA-145/images/2025.Annual.Survey.Report.pdf",
      "source": "Uptime Institute Global Data Center Survey 2025"
     }
    ]
   },
   {
    "layer": "applications",
-   "price_usd_mwh": 92592.59,
-   "value_added_usd_mwh": 88820.63,
-   "multiplier": 24.55,
+   "price_usd_mwh": 60509.35,
+   "value_added_usd_mwh": 56737.39,
+   "multiplier": 16.04,
    "value_added_negative": false,
    "confidence": "low",
    "inputs": [
     {
      "key": "app_revenue_per_user_month_usd",
-     "source_url": "https://openai.com/chatgpt/pricing/",
-     "source": "Prix de l'abonnement ChatGPT Plus"
+     "source_url": "https://claude.com/pricing",
+     "source": "Revenu moyen par utilisateur, gratuits compris : répartition des formules (estimations) × prix mensuels américains (OpenAI : Go 8 $, Plus 20 $, Pro 200 $ ; Claude : Pro 20 $, Max 100 $)"
     },
     {
      "key": "energy_per_prompt_wh",
@@ -130,12 +130,12 @@
     },
     {
      "key": "prompts_per_user_month",
-     "source_url": null,
-     "source": "Hypothèse : abonné actif, 30 prompts par jour"
+     "source_url": "https://cdn.openai.com/pdf/a253471f-8260-40c6-a2cc-aa93fe9f142e/economic-research-chatgpt-usage-paper.pdf",
+     "source": "OpenAI, How People Use ChatGPT : 18 milliards de messages par semaine pour 700 millions d'utilisateurs en juillet 2025"
     },
     {
      "key": "pue",
-     "source_url": "https://intelligence.uptimeinstitute.com/resource/uptime-institute-global-data-center-survey-2025",
+     "source_url": "https://datacenter.uptimeinstitute.com/rs/711-RIA-145/images/2025.Annual.Survey.Report.pdf",
      "source": "Uptime Institute Global Data Center Survey 2025"
     }
    ]
@@ -179,16 +179,16 @@
      "value_added": 814.58
     },
     "infrastructure": {
-     "price": 2912.8,
-     "value_added": 2046.22
+     "price": 3246.75,
+     "value_added": 2380.17
     },
     "modeles": {
      "price": 3771.96,
-     "value_added": 859.16
+     "value_added": 525.21
     },
     "applications": {
-     "price": 92592.59,
-     "value_added": 88820.63
+     "price": 60509.35,
+     "value_added": 56737.39
     }
    }
   }

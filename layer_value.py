@@ -8,7 +8,7 @@ per MWh of electricity at the meter (cooling and losses included):
   P2 chips          = P1 + accelerator price / (TDP × PUE × lifetime hours × utilisation)
   P3 infrastructure = GPU-hour price / (TDP × PUE)
   P4 models         = price per million tokens / energy per million tokens
-  P5 applications   = revenue per user per month / energy per user per month
+  P5 applications   = revenue per user per month (free users included) / energy per user per month
 
 P3-P5 are market prices that already include the floors below, so they are not
 summed. Value added = P_k − P_(k−1) (negative when a floor sells below the
@@ -115,6 +115,21 @@ def _apply_eia(inputs: dict) -> None:
         }
 
 
+def _revenue_per_user(inputs: dict) -> float | None:
+    """Monthly revenue per user, free users included: for each app, the tier
+    shares times the tier prices, then averaged across apps weighted by users.
+    Falls back to the plain value when no tier mix is given."""
+    entry = inputs.get("app_revenue_per_user_month_usd") or {}
+    apps = entry.get("apps")
+    if not apps:
+        return _value(inputs, "app_revenue_per_user_month_usd")
+    for a in apps:
+        if abs(sum(t["share"] for t in a["tiers"]) - 1) > 0.01:
+            raise ValueError(f"{a['app']}: tier shares do not add up to 100 %")
+    users = sum(a["users_m"] for a in apps)
+    return sum(a["users_m"] * sum(t["share"] * t["price_usd"] for t in a["tiers"]) for a in apps) / users
+
+
 def compute_floors(inputs: dict) -> list[dict]:
     """One dict per floor: layer, price_usd_mwh (None when an input is missing),
     value_added_usd_mwh, multiplier, value_added_negative, confidence, inputs."""
@@ -144,7 +159,7 @@ def compute_floors(inputs: dict) -> list[dict]:
     p["modeles"] = tokens / energy_m if None not in (tokens, energy_m) and energy_m else None
 
     used["applications"] = ["app_revenue_per_user_month_usd", "energy_per_prompt_wh", "prompts_per_user_month", "pue"]
-    arpu, prompts = _value(inputs, "app_revenue_per_user_month_usd"), _value(inputs, "prompts_per_user_month")
+    arpu, prompts = _revenue_per_user(inputs), _value(inputs, "prompts_per_user_month")
     wh = _at_meter(inputs, "energy_per_prompt_wh", pue)
     user_mwh = wh * prompts / 1e6 if None not in (wh, prompts) else None
     p["applications"] = arpu / user_mwh if None not in (arpu, user_mwh) and user_mwh else None
