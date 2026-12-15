@@ -10,7 +10,7 @@ def _text(key: str) -> str:
 
 
 def test_every_chart_has_method_and_reading():
-    keys = {"cake", "cake_counts", "cake_events", "matrix", "value_staircase", "layer_curves",
+    keys = {"cake", "cake_counts", "cake_events", "matrix", "value_staircase",
             "globe", "categories", "story_cloud"} | {k for k, _ in INDICATOR_TABS}
     assert keys <= set(chart_info.INFO)
     for entry in chart_info.INFO.values():
@@ -25,8 +25,8 @@ def test_quoted_thresholds_match_config():
     assert f"×{score['novelty_bonus']}".replace(".", ",") in _text("cake_events")
     assert f"depuis {score['novelty_window_days']} jours" in _text("cake_events")
     z = f"z = {neck['z_threshold']}".replace(".", ",")
-    assert z in _text("layer_curves")
-    assert f"pendant {neck['min_days']} jours" in _text("layer_curves")
+    assert z in _text("cake")
+    assert f"pendant {neck['min_days']} jours" in _text("cake")
 
 
 def test_score_coefficients_match_config():

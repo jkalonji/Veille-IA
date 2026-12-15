@@ -14,7 +14,6 @@ from urllib.parse import urlparse
 
 import plotly.graph_objects as go
 import plotly.io as pio
-from plotly.subplots import make_subplots
 
 import cake
 import cake_market
@@ -187,51 +186,6 @@ def fig_matrix(events: list[dict], today: str) -> go.Figure:
     return fig
 
 
-def fig_layer_curves(series: dict, daily: list[dict]) -> go.Figure:
-    """The five baskets rebased to 100 and, underneath on the same time axis,
-    each layer's scarcity z-score with the threshold and the confirmed
-    bottleneck periods shaded."""
-    meta = cake.layer_meta()
-    cfg = cake.load_config()["bottleneck"]
-    fig = make_subplots(rows=2, cols=1, shared_xaxes=True, row_heights=[0.6, 0.4], vertical_spacing=0.06)
-    for code in cake.layer_codes():
-        pts = series.get(cake_market.basket_symbol(code)) or []
-        if pts:
-            base = pts[0][1] or 1
-            fig.add_trace(go.Scatter(x=[d for d, _ in pts], y=[v / base * 100 for _, v in pts], name=meta[code]["label"],
-                                     line=dict(color=LAYER_COLORS[code], width=1.8), legendgroup=code), row=1, col=1)
-    bench = series.get(cake_market.BENCHMARK) or []
-    if bench:
-        fig.add_trace(go.Scatter(x=[d for d, _ in bench], y=[v / bench[0][1] * 100 for _, v in bench], name="QQQ",
-                                 line=dict(color="#5a6a8a", width=1.2, dash="dot")), row=1, col=1)
-    for code in cake.layer_codes():
-        rows = [r for r in daily if r["layer"] == code and r.get("scarcity_z") is not None]
-        if rows:
-            fig.add_trace(go.Scatter(x=[r["day"] for r in rows], y=[r["scarcity_z"] for r in rows],
-                                     name=f"z {meta[code]['label']}", line=dict(color=LAYER_COLORS[code], width=1.4),
-                                     legendgroup=code, showlegend=False), row=2, col=1)
-    fig.add_hline(y=cfg["z_threshold"], line=dict(color="#e63946", width=1, dash="dash"), row=2, col=1)
-    confirmed = sorted(r["day"] for r in daily if r.get("bottleneck_status") == "confirme")
-    spans, start, prev = [], None, None
-    for d in confirmed:
-        if prev and (date.fromisoformat(d) - date.fromisoformat(prev)).days > 1:
-            spans.append((start, prev))
-            start = None
-        start = start or d
-        prev = d
-    if start:
-        spans.append((start, prev))
-    for a, b in spans:
-        fig.add_vrect(x0=a, x1=b, fillcolor="#f4a261", opacity=0.12, line_width=0)
-    fig.update_layout(template=_template(), height=520,
-                      title=dict(text="Paniers par couche et tensions", subtitle=dict(
-                          text="base 100 · en dessous : z-score du solde de rareté (seuil 1,5), goulots confirmés surlignés")),
-                      legend=dict(orientation="h", y=-0.08), margin=dict(l=10, r=10, t=70, b=40))
-    fig.update_yaxes(title_text="base 100", row=1, col=1)
-    fig.update_yaxes(title_text="z", row=2, col=1)
-    return fig
-
-
 def fig_value_staircase(value: dict) -> go.Figure | None:
     """§7.1 (5) — price of a MWh at the meter at each floor (log scale), with
     value added and multiplier above each bar; low-confidence floors lighter
@@ -300,7 +254,7 @@ def fig_value_staircase(value: dict) -> go.Figure | None:
 
 
 def cake_figures(data: dict | None, market: dict | None, today: str | None = None) -> list[tuple[str, go.Figure]]:
-    """(chart_info key, Plotly figure) shown under the cake: matrix, value staircase, layer curves."""
+    """(chart_info key, Plotly figure) shown under the cake: matrix, value staircase."""
     import layer_value
     today = today or date.today().isoformat()
     figs = []
@@ -309,8 +263,6 @@ def cake_figures(data: dict | None, market: dict | None, today: str | None = Non
     staircase = fig_value_staircase(layer_value.load_output())
     if staircase is not None:
         figs.append(("value_staircase", staircase))
-    if market and (market.get("series") or market.get("daily")):
-        figs.append(("layer_curves", fig_layer_curves(market["series"], market["daily"])))
     return figs
 
 
