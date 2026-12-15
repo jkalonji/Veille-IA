@@ -175,6 +175,16 @@ def compute_floors(inputs: dict) -> list[dict]:
     return floors
 
 
+def openrouter_output_price(model: str) -> float:
+    """Output price ($/M tokens) of one OpenRouter model. The same model as the
+    energy-per-token entry, so P4 divides a price by the energy of that model."""
+    import requests
+    for m in requests.get("https://openrouter.ai/api/v1/models", timeout=30).json()["data"]:
+        if m["id"] == model:
+            return float(m["pricing"]["completion"]) * 1e6
+    raise RuntimeError(f"OpenRouter: model {model} not listed")
+
+
 def refresh(today: str | None = None) -> dict:
     """Compute the floors from the manual inputs (+ today's token price index)
     and write data/layer_value.json, keeping one history entry per month."""
@@ -185,12 +195,10 @@ def refresh(today: str | None = None) -> dict:
     token = inputs.get("token_price_usd_per_m") or {}
     if token.get("auto") == "openrouter":
         try:
-            import cake_market
-            _, out_price, _ = cake_market.fetch_token_price_index()
-            token["value"] = round(out_price, 4)
+            token["value"] = round(openrouter_output_price(token["model"]), 4)
             token["as_of"] = today
         except Exception as e:
-            logging.error(f"Token price index unavailable: {e}")
+            logging.error(f"Token price unavailable: {e}")
     floors = compute_floors(inputs)
     previous = load_output()
     month = today[:7]
