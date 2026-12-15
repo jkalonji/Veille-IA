@@ -345,14 +345,18 @@ def strong_signals(data: dict, stories_lookup: dict | None, period: int, today: 
         if layers:
             label = s["label"] + (f" — {s['summary']}" if s.get("summary") else "")
             out.append({"kind": "story", "label": label, "layers": sorted(set(balanced) | set(layers)),
-                        "date": max(a["published"] for a in arts), "ref": f"story-ia-{sid}"})
+                        "date": max(a["published"] for a in arts), "ref": f"story-ia-{sid}",
+                        "major": False, "weight": sum(a["published"] >= since for a in arts)})
     for e in data["events"]:
         if e.get("event_type") == "integration" and (e.get("last_seen") or "") >= since \
                 and (e.get("score") or 0) >= threshold:
             out.append({"kind": "event", "label": f"{e['actor_name']} : {e.get('what') or ''}",
                         "layers": [e["origin_layer"], e["target_layer"]], "date": e["last_seen"],
-                        "ref": f"cake-ev-{e['id']}"})
-    return sorted(out, key=lambda x: x["date"], reverse=True)
+                        "ref": f"cake-ev-{e['id']}", "major": bool(e.get("is_major")),
+                        "weight": e.get("score") or 0})
+    # Like Hot Articles: major moves first, then the busiest stories, then the other strong moves.
+    out.sort(key=lambda x: x["date"], reverse=True)
+    return sorted(out, key=lambda x: (not x["major"], x["kind"] == "event", -x["weight"]))
 
 
 def _letters(n: int) -> list[str]:
@@ -558,6 +562,8 @@ CSS = """
   .cake-signals li { padding:4px 0; border-bottom:1px solid #1a2540; }
   .cake-signals a { color:#c8d4ec; }
   .cake-signals .cake-kind { color:#5a6a8a; margin-right:6px; }
+  .cake-more { margin:0 0 12px; }
+  .cake-more > summary { cursor:pointer; font-size:12px; color:#4488ff; padding:4px 0; }
   .cake-card { background:#0c1222; border:1px solid #1a2540; border-radius:10px; margin-bottom:8px; padding:0 14px; }
   .cake-card summary { cursor:pointer; padding:10px 0; font-size:13px; color:#e8eef8; list-style:none; }
   .cake-card summary::-webkit-details-marker { display:none; }
@@ -579,6 +585,8 @@ JS = """
   function openCard(id) {
     var card = root.querySelector('#' + id) || document.getElementById(id);
     if (!card) return;
+    var more = card.closest('.cake-more');
+    if (more) more.open = true;
     card.open = true;
     card.scrollIntoView({behavior: 'smooth', block: 'center'});
   }
@@ -597,6 +605,7 @@ JS = """
       var on = !band.classList.contains('selected');
       view.querySelectorAll('.cake-band-g').forEach(function (b) { b.classList.remove('selected'); });
       if (on) band.classList.add('selected');
+      view.querySelectorAll('.cake-more').forEach(function (m) { m.open = on; });
       view.querySelectorAll('.cake-signals li').forEach(function (li) {
         li.style.display = (!on || (' ' + li.dataset.layers + ' ').indexOf(' ' + band.dataset.layer + ' ') >= 0) ? '' : 'none';
       });
@@ -604,6 +613,18 @@ JS = """
   });
 })();
 </script>"""
+
+
+TOP_SIGNALS = 8   # strong signals shown before "voir les autres"
+TOP_CARDS = 5     # event cards shown before "voir les autres"
+
+
+def _more(items: list[str], noun: str, wrap: str = "{}") -> str:
+    """The items past the top ones, folded under a "voir les N autres" toggle."""
+    if not items:
+        return ""
+    return (f'<details class="cake-more"><summary>Voir les {len(items)} autres {noun}</summary>'
+            + wrap.format("".join(items)) + "</details>")
 
 
 def cake_section_html(data: dict | None, articles: list[dict], stories_lookup: dict | None = None,
@@ -641,19 +662,22 @@ def cake_section_html(data: dict | None, articles: list[dict], stories_lookup: d
         bn_svg = {"layer": bn["layer"], "status": bn["status"]} if bn and bn.get("layer") else None
         svg = cake_svg(p_events, letters, sig_counts, art_counts,
                        (market.get("layer_extras") or {}).get(p), bn_svg, uid=f"-{p}")
-        items = "".join(
+        items = [
             f'<li data-layers="{" ".join(s["layers"])}"><span class="cake-kind">{"📖" if s["kind"] == "story" else "🎂"} {s["date"]}</span>'
             + (f'<a href="#{s["ref"]}"' + (f' data-ev="{s["ref"]}"' if s["kind"] == "event" else "") + f'>{escape(s["label"])}</a>'
                if (s["kind"] == "event" or link_stories) else escape(s["label"]))
             + f' <span class="cake-muted">({", ".join(meta[l]["label"] for l in s["layers"])})</span></li>'
-            for s in signals[:60])
+            for s in signals[:60]]
+        items = (f'<ul class="cake-signals">{"".join(items[:TOP_SIGNALS])}</ul>'
+                 + _more(items[TOP_SIGNALS:], "signaux", f'<ul class="cake-signals">{{}}</ul>')
+                 if items else '<ul class="cake-signals"><li class=cake-muted>Aucun signal fort sur la période</li></ul>')
         active = " active" if p == 30 else ""
         buttons += f'<button class="{active.strip()}" data-period="{p}">{p} j</button>'
         views += (f'<div class="cake-view{active}" data-period="{p}">{svg}'
                   f'<div class="cake-legend">Flèche pleine = descente (sécurisation) · pointillée = montée (conquête) · '
                   f'épaisseur = score · clic sur une bande = filtre des signaux forts</div>'
                   f'<div class="cake-h3">Signaux forts</div>'
-                  f'<ul class="cake-signals">{items or "<li class=cake-muted>Aucun signal fort sur la période</li>"}</ul></div>')
+                  f'{items}</div>')
 
     story_refs = {}
     if link_stories:
@@ -661,8 +685,10 @@ def cake_section_html(data: dict | None, articles: list[dict], stories_lookup: d
             if s.get("status") == "open":
                 for u in s.get("article_urls") or []:
                     story_refs.setdefault(u, f"story-ia-{sid}")
-    cards = "".join(_event_card(e, letters[e["id"]], story_refs, link_stories) for e in listed)
-    cards_html = (f'<div class="cake-h3">Fiches événements</div>{chart_info.info_html("cake_events")}{cards}' if cards
+    ranked = sorted(listed, key=lambda e: (not e.get("is_major"), -(e.get("score") or 0)))
+    cards = [_event_card(e, letters[e["id"]], story_refs, link_stories) for e in ranked]
+    cards_html = (f'<div class="cake-h3">Fiches événements</div>{chart_info.info_html("cake_events")}'
+                  + "".join(cards[:TOP_CARDS]) + _more(cards[TOP_CARDS:], "mouvements") if cards
                   else '<p class="cake-muted">Aucun mouvement inter-couches sur 90 jours.</p>')
     return (CSS + chart_info.INFO_CSS + '<div class="cake-wrap">'
             + banner_html(data["events"], today, bn_label, market.get("synthetic"))

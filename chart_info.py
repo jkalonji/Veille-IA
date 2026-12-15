@@ -19,7 +19,9 @@ INFO: dict[str, dict] = {
             "Une flèche est un mouvement inter-couches : un acteur entre dans une couche où il n'était pas encore actif. Son origine est la couche d'attache de l'acteur la plus proche de la cible. Seuls les 12 meilleurs scores de la période sont dessinés.",
             "Jauge rouge : z-score de rareté de la couche, ramené entre 0 (z ≤ 0) et 1 (z ≥ 3). Le z-score compare le solde « tension − détente » des articles sur 7 jours aux 90 jours précédents de la même couche.",
             "Courbe bleue et pourcentage : panier boursier équipondéré de la couche sur la période. Courbe jaune (Modèles) : indice du prix des tokens en sortie (médiane des 20 modèles payants les plus utilisés sur OpenRouter). Chaque courbe a sa propre échelle.",
-            "Signaux forts : histoires chaudes concentrées sur une couche, et mouvements dont le score atteint 5.",
+            "Signaux forts : histoires chaudes concentrées sur une couche, et mouvements dont le score atteint 5. "
+            "Les mouvements majeurs viennent en premier, puis les histoires les plus actives sur la période ; "
+            "le reste est replié sous « Voir les autres ».",
         ],
         "reading": [
             "Flèche pleine = descente : l'acteur sécurise un approvisionnement en amont. Flèche pointillée = montée : il conquiert un débouché en aval.",
