@@ -147,23 +147,23 @@ ALTER TABLE articles ADD COLUMN IF NOT EXISTS published_is_estimated BOOLEAN DEF
 ```
 Le code est backward-compatible (fallback automatique dans `save_to_supabase` et `load_articles` si la colonne est absente — la marque `~` reste simplement désactivée jusqu'à la migration).
 
-## « Who really invests in AI? » — indicateurs pays (domaine IA)
+## « Who really invests in AI? » — entreprises et data centers (domaine IA)
 
-Depuis le 2026-10-11, le radar « Répartition par catégorie » est remplacé, **pour le domaine IA uniquement**, par des onglets (5 depuis le 2026-10-27) (textes en anglais) à droite du globe. Chaque classement est un top 10 ; les trois classements de pays sont rapportés au PIB, pour voir les pays qui font un effort proportionnel (« put their money where their mouth is »). Depuis le 2026-10-27, le premier onglet (ex-« 💰 Investment », investissement privé IA par pays selon le Stanford AI Index) classe des **entreprises** :
+À droite du globe, **pour le domaine IA uniquement**, 5 onglets (textes en anglais) remplacent la « Répartition par catégorie ». Chaque classement est un top 10. Depuis le 2026-12-29, trois classements de data centers remplacent les anciens onglets par pays (Hardware, Supercomputers, Announcements) :
 
 | Onglet | Mesure | Source | Mise à jour |
 |---|---|---|---|
 | 🏢 Valuations | Valorisation des entreprises qui développent leurs propres modèles d'IA de pointe, en $ (valeur de toute l'entreprise, y compris les activités hors IA des géants). Nvidia, TSMC et Apple sont exclus. | Cotées : capitalisation boursière (scraping de companiesmarketcap.com, `market_cap_slug`). Non cotées : valorisation post-money de la dernière levée close, avec une URL par chiffre. | Cotées : auto, mensuelle. Non cotées : manuelle, tous les 3 mois et à chaque nouvelle levée ou introduction en bourse. |
-| 💵 Revenue | Chiffre d'affaires des 12 derniers mois des mêmes entreprises (celles sans chiffre connu, comme Mistral, sont absentes) | Cotées : companiesmarketcap.com (TTM). Non cotées : bloc `revenue` de chaque entreprise dans le JSON manuel — comptes certifiés si disponibles (S-1 d'Anthropic), sinon presse (`confidence: "low"`). Jamais de *run-rate* annualisé. | Comme Valuations |
-| 📦 Hardware | Importations nettes HS 847150 + 847330 / PIB | UN Comtrade (API publique) | Auto, mensuelle |
-| 🖥️ Supercomputers | Rmax des systèmes TOP500 accélérés (GPU) des sites Research/Academic/Government, PFlop/s par 1 000 Md$ de PIB | TOP500 (scraping) | Auto (listes de juin et novembre) |
-| 📢 Announcements | Budgets IA **publics** annoncés, étalés sur la durée du plan / PIB | Documents officiels, une URL par chiffre | Manuelle, tous les 3 mois |
+| 💵 Revenue | Chiffre d'affaires des 12 derniers mois des mêmes entreprises (celles sans chiffre connu, comme Mistral, sont absentes) | Cotées : companiesmarketcap.com (TTM), sinon Yahoo Finance (`ticker`). Non cotées : bloc `revenue` de chaque entreprise dans le JSON manuel — comptes certifiés si disponibles (S-1 d'Anthropic), sinon presse (`confidence: "low"`). Jamais de *run-rate* annualisé. | Comme Valuations |
+| 🏗️ Data centers | Coût d'investissement estimé de la capacité déjà en service, par site, en Md$ de 2025 | Epoch AI, « AI data centers » (CC BY 4.0), `data_centers.csv` | Auto, mensuelle |
+| 🖥️ Compute | Capacité de calcul déjà en service, en équivalents H100 | Idem | Auto, mensuelle |
+| ⚡ Pipeline | Puissance totale du site une fois terminé, en MW (dernière étape de sa chronologie ; les dates futures sont des projections) | Epoch AI, `data_center_timelines.csv` | Auto, mensuelle |
 
-- `country_indicators.py` : récupère les sources auto + PIB/taux de change Banque mondiale, fusionne avec `data/country_indicators_manual.json` et écrit `data/country_indicators.json` (lu par `dashboard.py`). Lancement : `python country_indicators.py`.
+- `country_indicators.py` (nom conservé) : récupère les sources auto, fusionne avec `data/country_indicators_manual.json` et écrit `data/country_indicators.json` (lu par `dashboard.py`). Lancement : `python country_indicators.py`.
 - Workflow `AI Radar - Country Indicators` : le 1er de chaque mois, rafraîchit et commite le JSON. Une source en échec garde ses dernières données et est marquée `error`.
-- Données à revoir : bandeau orange sous le graphique + message Telegram le lundi (`send_data_reminders` dans `main.py`), dès qu'un `next_review` manuel est dépassé ou qu'une source auto a plus de 45 jours.
-- Les valeurs `confidence: "low"` sont affichées en plus clair avec le préfixe `≈`.
-- Exclus volontairement : Project Transcendence (Arabie saoudite) et MGX (Émirats), qui sont des objectifs rapportés par la presse et non des budgets publics. Les Émirats ne déclarent pas leurs données douanières à Comtrade.
+- Données à revoir : bandeau orange sous le graphique + message Telegram le lundi (`send_data_reminders` dans `main.py`), dès qu'un `next_review` manuel est dépassé ou que les données ont plus de 45 jours.
+- Les valeurs `confidence: "low"` sont hachurées, avec le préfixe `≈`.
+- Les chiffres d'Epoch AI sont des estimations (images satellite, permis) et ne couvrent pas tous les sites (≈ 44 % du calcul IA mondial fin 2026, surtout aux États-Unis) : classer des sites, ne pas en tirer de totaux par pays. L'attribution est obligatoire (licence CC BY 4.0).
 
 ## Boutons « ℹ️ Infos » des graphiques
 

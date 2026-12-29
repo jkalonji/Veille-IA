@@ -723,24 +723,17 @@ def refresh_actor_weights(client, actors: list[dict], refresh_revenue: bool = Fa
     """Recompute the four weight components and W of every actor (§5), and
     store them. `influence` (actor name -> median abnormal return, Phase C)
     replaces the cold-start influence for the actors it covers."""
-    from country_indicators import _cmc_usd_bn, load_indicators
+    from country_indicators import listed_revenue_usd_bn, load_indicators
 
     year = date.today().year
     # Listed actors: trailing-12-month revenue, weekly (or when never fetched)
     for a in actors:
-        if a.get("market_cap_slug") and (refresh_revenue or a.get("revenue_usd_bn") is None):
+        slug, ticker = a.get("market_cap_slug"), a.get("ticker")
+        if (slug or ticker) and (refresh_revenue or a.get("revenue_usd_bn") is None):
             try:
-                a["revenue_usd_bn"] = _cmc_usd_bn(a["market_cap_slug"], "revenue")
-                a["revenue_source"] = f"https://companiesmarketcap.com/{a['market_cap_slug']}/revenue/"
+                a["revenue_usd_bn"], a["revenue_source"] = listed_revenue_usd_bn(slug, ticker)
             except Exception as e:
                 logging.warning(f"Cake: revenue of {a['name']} unavailable: {e}")
-        elif a.get("ticker") and not a.get("market_cap_slug") and (refresh_revenue or a.get("revenue_usd_bn") is None):
-            try:
-                import cake_market
-                a["revenue_usd_bn"] = cake_market.yf_revenue_usd_bn(a["ticker"])
-                a["revenue_source"] = f"https://finance.yahoo.com/quote/{a['ticker']}/financials"
-            except Exception as e:
-                logging.warning(f"Cake: Yahoo revenue of {a['name']} unavailable: {e}")
 
     index = actor_index(actors)
     # Influence, cold start: percentile of market cap / valuation (country indicators)

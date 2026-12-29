@@ -1,58 +1,50 @@
 {
- "generated_at": "2026-12-01T23:26:18+00:00",
+ "generated_at": "2026-12-29T11:17:41+00:00",
  "company_valuations": {
   "title": "Most valuable AI model makers",
   "unit": "USD bn",
   "source": "companiesmarketcap.com (listed) and last funding rounds (private)",
   "source_url": "https://companiesmarketcap.com/",
-  "as_of": "2026-12-01",
-  "updated": "2026-10-27",
+  "as_of": "2026-12-29",
   "next_review": "2027-01-27",
-  "auto": false,
   "note": "Whole-company value: big tech includes non-AI businesses. Hatched = round reported, not confirmed closed.",
   "rows": [
    {
-    "iso3": "USA",
     "name": "🇺🇸 Alphabet (Google)",
-    "value": 3646.0,
-    "detail": "Market capitalisation on 2026-12-01",
+    "value": 3513.0,
+    "detail": "Market capitalisation on 2026-12-29",
     "confidence": "high",
     "source_url": "https://companiesmarketcap.com/alphabet-google/marketcap/"
    },
    {
-    "iso3": "USA",
     "name": "🇺🇸 Microsoft",
-    "value": 3530.0,
-    "detail": "Market capitalisation on 2026-12-01",
+    "value": 3443.0,
+    "detail": "Market capitalisation on 2026-12-29",
     "confidence": "high",
     "source_url": "https://companiesmarketcap.com/microsoft/marketcap/"
    },
    {
-    "iso3": "USA",
     "name": "🇺🇸 Amazon",
-    "value": 2838.0,
-    "detail": "Market capitalisation on 2026-12-01",
+    "value": 2963.0,
+    "detail": "Market capitalisation on 2026-12-29",
     "confidence": "high",
     "source_url": "https://companiesmarketcap.com/amazon/marketcap/"
    },
    {
-    "iso3": "USA",
     "name": "🇺🇸 SpaceX (xAI)",
-    "value": 1867.0,
-    "detail": "Market capitalisation on 2026-12-01. xAI merged into SpaceX in Feb 2026",
+    "value": 2097.0,
+    "detail": "Market capitalisation on 2026-12-29. xAI merged into SpaceX in Feb 2026",
     "confidence": "high",
     "source_url": "https://companiesmarketcap.com/spacex/marketcap/"
    },
    {
-    "iso3": "USA",
     "name": "🇺🇸 Meta",
-    "value": 1656.0,
-    "detail": "Market capitalisation on 2026-12-01",
+    "value": 1863.0,
+    "detail": "Market capitalisation on 2026-12-29",
     "confidence": "high",
     "source_url": "https://companiesmarketcap.com/meta-platforms/marketcap/"
    },
    {
-    "iso3": "USA",
     "name": "🇺🇸 Anthropic",
     "value": 965,
     "detail": "Private: $65bn Series H closed May 2026. IPO filed Oct 2026",
@@ -60,7 +52,6 @@
     "source_url": "https://news.crunchbase.com/ai/anthropic-nears-1t-valuation-65b-seriesh/"
    },
    {
-    "iso3": "USA",
     "name": "🇺🇸 OpenAI",
     "value": 852,
     "detail": "Private: $122bn round closed March 2026",
@@ -68,7 +59,6 @@
     "source_url": "https://siliconangle.com/2026/03/31/openai-just-closed-record-breaking-122b-funding-round-brings-value-852b/"
    },
    {
-    "iso3": "CHN",
     "name": "🇨🇳 ByteDance",
     "value": 550,
     "detail": "Private: General Atlantic stake sale, Feb 2026. Proposed sale, closing not confirmed",
@@ -76,23 +66,20 @@
     "source_url": "https://www.scmp.com/tech/big-tech/article/3344631/bytedance-valuation-said-hit-record-us550-billion-proposed-equity-sale"
    },
    {
-    "iso3": "CHN",
     "name": "🇨🇳 Tencent",
-    "value": 403.14,
-    "detail": "Market capitalisation on 2026-12-01",
+    "value": 405.85,
+    "detail": "Market capitalisation on 2026-12-29",
     "confidence": "high",
     "source_url": "https://companiesmarketcap.com/tencent/marketcap/"
    },
    {
-    "iso3": "CHN",
     "name": "🇨🇳 Alibaba",
-    "value": 220.28,
-    "detail": "Market capitalisation on 2026-12-01",
+    "value": 207.27,
+    "detail": "Market capitalisation on 2026-12-29",
     "confidence": "high",
     "source_url": "https://companiesmarketcap.com/alibaba/marketcap/"
    },
    {
-    "iso3": "FRA",
     "name": "🇫🇷 Mistral AI",
     "value": 24.5,
     "detail": "Private: EUR 3bn Series D closed Sept 2026 (EUR 21bn)",
@@ -104,24 +91,20 @@
  "company_revenues": {
   "title": "Revenue of the most valuable AI model makers",
   "unit": "USD bn",
-  "source": "companiesmarketcap.com (listed), filings and press reports (private)",
+  "source": "companiesmarketcap.com and Yahoo Finance (listed), filings and press reports (private)",
   "source_url": "https://companiesmarketcap.com/",
-  "as_of": "2026-12-01",
-  "updated": "2026-10-27",
+  "as_of": "2026-12-29",
   "next_review": "2027-01-27",
-  "auto": false,
   "note": "Last 12 months, whole company. Hatched = press-reported, not audited.",
   "rows": [
    {
-    "iso3": "USA",
     "name": "🇺🇸 Amazon",
-    "value": 777.01,
+    "value": 797.45,
     "detail": "Revenue over the last 12 reported months",
     "confidence": "high",
     "source_url": "https://companiesmarketcap.com/amazon/revenue/"
    },
    {
-    "iso3": "USA",
     "name": "🇺🇸 Alphabet (Google)",
     "value": 471.09,
     "detail": "Revenue over the last 12 reported months",
@@ -129,7 +112,6 @@
     "source_url": "https://companiesmarketcap.com/alphabet-google/revenue/"
    },
    {
-    "iso3": "USA",
     "name": "🇺🇸 Microsoft",
     "value": 346.44,
     "detail": "Revenue over the last 12 reported months",
@@ -137,7 +119,6 @@
     "source_url": "https://companiesmarketcap.com/microsoft/revenue/"
    },
    {
-    "iso3": "USA",
     "name": "🇺🇸 Meta",
     "value": 241.6,
     "detail": "Revenue over the last 12 reported months",
@@ -145,7 +126,6 @@
     "source_url": "https://companiesmarketcap.com/meta-platforms/revenue/"
    },
    {
-    "iso3": "CHN",
     "name": "🇨🇳 ByteDance",
     "value": 200,
     "detail": "Revenue 2025 (full year). Reported by The Information, not audited",
@@ -153,31 +133,27 @@
     "source_url": "https://www.analyticsinsight.net/news/bytedance-revenue-hits-usd-120b-ai-spending-cuts-profit"
    },
    {
-    "iso3": "CHN",
     "name": "🇨🇳 Alibaba",
-    "value": 150.41,
+    "value": 160.1881050583125,
     "detail": "Revenue over the last 12 reported months",
     "confidence": "high",
-    "source_url": "https://companiesmarketcap.com/alibaba/revenue/"
+    "source_url": "https://finance.yahoo.com/quote/BABA/financials"
    },
    {
-    "iso3": "CHN",
     "name": "🇨🇳 Tencent",
-    "value": 99.65,
+    "value": 120.35523606310547,
     "detail": "Revenue over the last 12 reported months",
     "confidence": "high",
-    "source_url": "https://companiesmarketcap.com/tencent/revenue/"
+    "source_url": "https://finance.yahoo.com/quote/0700.HK/financials"
    },
    {
-    "iso3": "USA",
     "name": "🇺🇸 SpaceX (xAI)",
-    "value": 32.04,
+    "value": 32.042999808,
     "detail": "Revenue over the last 12 reported months",
     "confidence": "high",
-    "source_url": "https://companiesmarketcap.com/spacex/revenue/"
+    "source_url": "https://finance.yahoo.com/quote/SPCX/financials"
    },
    {
-    "iso3": "USA",
     "name": "🇺🇸 OpenAI",
     "value": 21.2,
     "detail": "Revenue July 2025 - June 2026, estimated (2025 $13.1bn - H1 2025 $4.3bn + Q1 2026 $5.7bn + Q2 2026 $6.7bn). Press reports, not audited. Annualised run-rate (~$50bn in Sept 2026) not used",
@@ -185,7 +161,6 @@
     "source_url": "https://www.theinformation.com/articles/openai-held-1-billion-revenue-lead-anthropic-first-quarter"
    },
    {
-    "iso3": "USA",
     "name": "🇺🇸 Anthropic",
     "value": 19.708,
     "detail": "Revenue July 2025 - June 2026 (S-1: FY2025 $4,585m - H1 2025 $1,163m + H1 2026 $16,286m)",
@@ -194,969 +169,1348 @@
    }
   ]
  },
- "hardware_imports": {
-  "title": "Net imports of servers & GPU parts",
-  "unit": "% of GDP",
-  "source": "UN Comtrade (HS 847150 + 847330, imports minus exports)",
-  "source_url": "https://comtradeplus.un.org/",
-  "as_of": "2025",
-  "updated": "2026-12-01",
-  "auto": true,
-  "note": "Includes non-AI servers. Countries that do not report customs data (e.g. UAE) are missing.",
+ "datacenter_cost": {
+  "title": "Most expensive AI data centers",
+  "unit": "USD bn",
+  "source": "Epoch AI, AI data centers (CC BY 4.0)",
+  "source_url": "https://epoch.ai/data/ai-data-centers",
+  "as_of": "2026-12-29",
+  "note": "Estimated cost of what is already running, in 2025 dollars.",
   "rows": [
    {
-    "iso3": "FIN",
-    "name": "🇫🇮 Finland",
-    "value": 0.7898376009601545,
-    "detail": "$2.5bn net imports ($2.6bn in, $0.1bn out) in 2025"
+    "name": "🇺🇸 Colossus 2",
+    "value": 47.200972,
+    "detail": "Owner: SpaceXAI. Chips, buildings and equipment"
    },
    {
-    "iso3": "MYS",
-    "name": "🇲🇾 Malaysia",
-    "value": 0.6918384630867456,
-    "detail": "$3.3bn net imports ($20.8bn in, $17.5bn out) in 2025"
+    "name": "🇺🇸 Anthropic-Amazon New Carlisle",
+    "value": 39.283634,
+    "detail": "Owner: Amazon. Chips, buildings and equipment"
    },
    {
-    "iso3": "IRL",
-    "name": "🇮🇪 Ireland",
-    "value": 0.6288524526207466,
-    "detail": "$4.5bn net imports ($9.0bn in, $4.4bn out) in 2025"
+    "name": "🇺🇸 Meta Prometheus",
+    "value": 31.555706,
+    "detail": "Owner: Meta. Chips, buildings and equipment"
    },
    {
-    "iso3": "USA",
-    "name": "🇺🇸 United States",
-    "value": 0.6109038614351131,
-    "detail": "$188.0bn net imports ($253.9bn in, $66.0bn out) in 2025"
+    "name": "🇺🇸 OpenAI Stargate Abilene",
+    "value": 31.214768,
+    "detail": "Owner: Oracle. Chips, buildings and equipment"
    },
    {
-    "iso3": "NOR",
-    "name": "🇳🇴 Norway",
-    "value": 0.3413621363810181,
-    "detail": "$1.8bn net imports ($2.1bn in, $0.3bn out) in 2025"
+    "name": "🇺🇸 Microsoft Fairwater Atlanta",
+    "value": 24.092952,
+    "detail": "Owner: Microsoft. Chips, buildings and equipment"
    },
    {
-    "iso3": "AUS",
-    "name": "🇦🇺 Australia",
-    "value": 0.28201176023740787,
-    "detail": "$5.1bn net imports ($5.5bn in, $0.4bn out) in 2025"
+    "name": "🇲🇾 DayOne Nusajaya",
+    "value": 17.918186,
+    "detail": "Owner: unknown. Chips, buildings and equipment"
    },
    {
-    "iso3": "NLD",
-    "name": "🇳🇱 Netherlands",
-    "value": 0.27444438625345097,
-    "detail": "$3.7bn net imports ($13.2bn in, $9.6bn out) in 2025"
+    "name": "🇲🇾 DayOne Kempas",
+    "value": 15.974523615648,
+    "detail": "Owner: unknown. Chips, buildings and equipment"
    },
    {
-    "iso3": "SWE",
-    "name": "🇸🇪 Sweden",
-    "value": 0.23863276525424088,
-    "detail": "$1.6bn net imports ($2.2bn in, $0.6bn out) in 2025"
+    "name": "🇺🇸 Microsoft Fairwater Wisconsin",
+    "value": 13.978458,
+    "detail": "Owner: Microsoft. Chips, buildings and equipment"
    },
    {
-    "iso3": "OMN",
-    "name": "🇴🇲 Oman",
-    "value": 0.23042234031374412,
-    "detail": "$0.3bn net imports ($0.3bn in, $0.0bn out) in 2025"
+    "name": "🇺🇸 Google Pryor (North)",
+    "value": 13.940576,
+    "detail": "Owner: Google. Chips, buildings and equipment"
    },
    {
-    "iso3": "ZAF",
-    "name": "🇿🇦 South Africa",
-    "value": 0.2160673039253361,
-    "detail": "$0.9bn net imports ($1.0bn in, $0.1bn out) in 2025"
+    "name": "🇺🇸 Colossus 1",
+    "value": 12.87988,
+    "detail": "Owner: SpaceXAI. Chips, buildings and equipment"
    },
    {
-    "iso3": "JPN",
-    "name": "🇯🇵 Japan",
-    "value": 0.19911530839112146,
-    "detail": "$8.8bn net imports ($10.0bn in, $1.2bn out) in 2025"
+    "name": "🇺🇸 Google New Albany",
+    "value": 12.614706,
+    "detail": "Owner: Google. Chips, buildings and equipment"
    },
    {
-    "iso3": "KAZ",
-    "name": "🇰🇿 Kazakhstan",
-    "value": 0.19092644576381865,
-    "detail": "$0.6bn net imports ($0.6bn in, $0.0bn out) in 2025"
+    "name": "🇺🇸 Google Columbus",
+    "value": 11.478245999999999,
+    "detail": "Owner: Google. Chips, buildings and equipment"
    },
    {
-    "iso3": "CAN",
-    "name": "🇨🇦 Canada",
-    "value": 0.1862515047231841,
-    "detail": "$4.3bn net imports ($5.5bn in, $1.2bn out) in 2025"
+    "name": "🇺🇸 Amazon Madison Mega Site",
+    "value": 10.758488,
+    "detail": "Owner: Amazon. Chips, buildings and equipment"
    },
    {
-    "iso3": "IND",
-    "name": "🇮🇳 India",
-    "value": 0.18601592862113628,
-    "detail": "$7.4bn net imports ($7.9bn in, $0.5bn out) in 2025"
+    "name": "🇺🇸 CoreWeave Denton TX",
+    "value": 9.925084,
+    "detail": "Owner: CoreWeave. Chips, buildings and equipment"
    },
    {
-    "iso3": "ISR",
-    "name": "🇮🇱 Israel",
-    "value": 0.1772893389363017,
-    "detail": "$1.1bn net imports ($1.6bn in, $0.5bn out) in 2025"
+    "name": "🇲🇾 Bridge Data Centres MY06",
+    "value": 9.205326,
+    "detail": "Owner: ByteDance. Chips, buildings and equipment"
    },
    {
-    "iso3": "IDN",
-    "name": "🇮🇩 Indonesia",
-    "value": 0.17368890886846486,
-    "detail": "$2.5bn net imports ($2.8bn in, $0.3bn out) in 2025"
+    "name": "🇺🇸 QTS Richmond 1",
+    "value": 9.015915999999999,
+    "detail": "Owner: unknown. Chips, buildings and equipment"
    },
    {
-    "iso3": "POL",
-    "name": "🇵🇱 Poland",
-    "value": 0.1530570735747918,
-    "detail": "$1.6bn net imports ($3.2bn in, $1.6bn out) in 2025"
+    "name": "🇺🇸 Google Bristow",
+    "value": 9.015915999999999,
+    "detail": "Owner: Google. Chips, buildings and equipment"
    },
    {
-    "iso3": "MAC",
-    "name": "🇲🇴 Macao SAR, China",
-    "value": 0.15014473151811403,
-    "detail": "$0.1bn net imports ($0.1bn in, $0.0bn out) in 2025"
+    "name": "🇺🇸 Google Council Bluffs (East)",
+    "value": 8.978034,
+    "detail": "Owner: Google. Chips, buildings and equipment"
    },
    {
-    "iso3": "GBR",
-    "name": "🇬🇧 United Kingdom",
-    "value": 0.1422421423402571,
-    "detail": "$5.7bn net imports ($8.8bn in, $3.1bn out) in 2025"
+    "name": "🇺🇸 Google Omaha",
+    "value": 8.978034,
+    "detail": "Owner: Google. Chips, buildings and equipment"
    },
    {
-    "iso3": "DNK",
-    "name": "🇩🇰 Denmark",
-    "value": 0.13997079969150028,
-    "detail": "$0.6bn net imports ($2.2bn in, $1.5bn out) in 2025"
+    "name": "🇺🇸 Google Papillion",
+    "value": 8.978034,
+    "detail": "Owner: Google. Chips, buildings and equipment"
    },
    {
-    "iso3": "CHL",
-    "name": "🇨🇱 Chile",
-    "value": 0.113806318828535,
-    "detail": "$0.4bn net imports ($0.4bn in, $0.0bn out) in 2025"
+    "name": "🇺🇸 Amazon Ridgeland",
+    "value": 8.637096,
+    "detail": "Owner: Amazon. Chips, buildings and equipment"
    },
    {
-    "iso3": "CHE",
-    "name": "🇨🇭 Switzerland",
-    "value": 0.10726459447721597,
-    "detail": "$1.1bn net imports ($1.5bn in, $0.3bn out) in 2025"
+    "name": "🇨🇳 VNET Bayin Ulanqab",
+    "value": 8.371922,
+    "detail": "Owner: ByteDance. Chips, buildings and equipment"
    },
    {
-    "iso3": "ESP",
-    "name": "🇪🇸 Spain",
-    "value": 0.10133178064997081,
-    "detail": "$1.9bn net imports ($2.2bn in, $0.3bn out) in 2025"
+    "name": "🇨🇳 Huawei Horinger",
+    "value": 8.1976648,
+    "detail": "Owner: Huawei. Chips, buildings and equipment"
    },
    {
-    "iso3": "LUX",
-    "name": "🇱🇺 Luxembourg",
-    "value": 0.10080682474505323,
-    "detail": "$0.1bn net imports ($0.1bn in, $0.0bn out) in 2025"
+    "name": "🇺🇸 AWS New Albany",
+    "value": 8.068866,
+    "detail": "Owner: Amazon. Chips, buildings and equipment"
    },
    {
-    "iso3": "NZL",
-    "name": "🇳🇿 New Zealand",
-    "value": 0.09573164586582514,
-    "detail": "$0.3bn net imports ($0.3bn in, $0.0bn out) in 2025"
+    "name": "🇺🇸 Anthropic Lake Mariner",
+    "value": 7.955219999999999,
+    "detail": "Owner: AI XPV Platform. Chips, buildings and equipment"
    },
    {
-    "iso3": "SAU",
-    "name": "🇸🇦 Saudi Arabia",
-    "value": 0.09279330245282716,
-    "detail": "$1.2bn net imports ($1.2bn in, $0.1bn out) in 2025"
+    "name": "🇺🇸 Microsoft Goodyear",
+    "value": 7.652164000000001,
+    "detail": "Owner: Microsoft. Chips, buildings and equipment"
    },
    {
-    "iso3": "HRV",
-    "name": "🇭🇷 Croatia",
-    "value": 0.09132482545088833,
-    "detail": "$0.1bn net imports ($0.1bn in, $0.0bn out) in 2025"
+    "name": "🇦🇪 OpenAI Stargate UAE",
+    "value": 7.5764,
+    "detail": "Owner: G42. Chips, buildings and equipment"
    },
    {
-    "iso3": "AUT",
-    "name": "🇦🇹 Austria",
-    "value": 0.09109209740068362,
-    "detail": "$0.5bn net imports ($0.8bn in, $0.3bn out) in 2025"
+    "name": "🇨🇳 Huawei Wuhu",
+    "value": 7.462754,
+    "detail": "Owner: Huawei. Chips, buildings and equipment"
    },
    {
-    "iso3": "BEL",
-    "name": "🇧🇪 Belgium",
-    "value": 0.09013563927620304,
-    "detail": "$0.7bn net imports ($1.2bn in, $0.5bn out) in 2025"
+    "name": "🇺🇸 Microsoft Project Osmium",
+    "value": 7.19758,
+    "detail": "Owner: Microsoft. Chips, buildings and equipment"
    },
    {
-    "iso3": "PHL",
-    "name": "🇵🇭 Philippines",
-    "value": 0.08332736393717698,
-    "detail": "$0.4bn net imports ($1.8bn in, $1.4bn out) in 2025"
+    "name": "🇺🇸 Google Mesa",
+    "value": 6.932405999999999,
+    "detail": "Owner: Google. Chips, buildings and equipment"
    },
    {
-    "iso3": "BGR",
-    "name": "🇧🇬 Bulgaria",
-    "value": 0.08137565816178148,
-    "detail": "$0.1bn net imports ($0.1bn in, $0.0bn out) in 2025"
+    "name": "🇺🇸 QTS Richmond 2",
+    "value": 6.818759999999999,
+    "detail": "Owner: unknown. Chips, buildings and equipment"
    },
    {
-    "iso3": "PRT",
-    "name": "🇵🇹 Portugal",
-    "value": 0.08029305720141289,
-    "detail": "$0.3bn net imports ($0.4bn in, $0.1bn out) in 2025"
+    "name": "🇺🇸 Meta-QTS Hillsboro 2",
+    "value": 6.818759999999999,
+    "detail": "Owner: Meta. Chips, buildings and equipment"
    },
    {
-    "iso3": "SVK",
-    "name": "🇸🇰 Slovakia",
-    "value": 0.07819179906882956,
-    "detail": "$0.1bn net imports ($0.3bn in, $0.2bn out) in 2025"
+    "name": "🇺🇸 Meta Rosemount",
+    "value": 6.742996,
+    "detail": "Owner: Meta. Chips, buildings and equipment"
    },
    {
-    "iso3": "KWT",
-    "name": "🇰🇼 Kuwait",
-    "value": 0.07785517349286017,
-    "detail": "$0.1bn net imports ($0.1bn in, $0.0bn out) in 2025"
+    "name": "🇺🇸 Meta Jeffersonville",
+    "value": 6.742996,
+    "detail": "Owner: Meta. Chips, buildings and equipment"
    },
    {
-    "iso3": "BRA",
-    "name": "🇧🇷 Brazil",
-    "value": 0.0765477208498273,
-    "detail": "$1.7bn net imports ($1.8bn in, $0.1bn out) in 2025"
+    "name": "🇺🇸 Meta Temple",
+    "value": 6.742996,
+    "detail": "Owner: Meta. Chips, buildings and equipment"
    },
    {
-    "iso3": "PER",
-    "name": "🇵🇪 Peru",
-    "value": 0.07366235576164204,
-    "detail": "$0.2bn net imports ($0.3bn in, $0.0bn out) in 2025"
+    "name": "🇺🇸 Google Fort Wayne",
+    "value": 6.553585999999999,
+    "detail": "Owner: Google. Chips, buildings and equipment"
    },
    {
-    "iso3": "UZB",
-    "name": "🇺🇿 Uzbekistan",
-    "value": 0.07302522392515563,
-    "detail": "$0.1bn net imports ($0.1bn in, $0.0bn out) in 2025"
+    "name": "🇨🇳 Alibaba Zhangbei",
+    "value": 6.402058,
+    "detail": "Owner: Alibaba. Chips, buildings and equipment"
    },
    {
-    "iso3": "CRI",
-    "name": "🇨🇷 Costa Rica",
-    "value": 0.07109140379792593,
-    "detail": "$0.1bn net imports ($0.1bn in, $0.0bn out) in 2025"
+    "name": "🇺🇸 Google Storey County",
+    "value": 6.0990020000000005,
+    "detail": "Owner: Google. Chips, buildings and equipment"
    },
    {
-    "iso3": "MAR",
-    "name": "🇲🇦 Morocco",
-    "value": 0.06954061041743378,
-    "detail": "$0.1bn net imports ($0.1bn in, $0.0bn out) in 2025"
+    "name": "🇺🇸 Google Red Oak",
+    "value": 5.8338280000000005,
+    "detail": "Owner: Google. Chips, buildings and equipment"
    },
    {
-    "iso3": "GTM",
-    "name": "🇬🇹 Guatemala",
-    "value": 0.06405774443187247,
-    "detail": "$0.1bn net imports ($0.1bn in, $0.0bn out) in 2025"
+    "name": "🇺🇸 Google The Dalles",
+    "value": 5.8338280000000005,
+    "detail": "Owner: Google. Chips, buildings and equipment"
    },
    {
-    "iso3": "UGA",
-    "name": "🇺🇬 Uganda",
-    "value": 0.06273069089588489,
-    "detail": "$0.0bn net imports ($0.0bn in, $0.0bn out) in 2025"
+    "name": "🇺🇸 Meta Montgomery",
+    "value": 5.795946,
+    "detail": "Owner: Meta. Chips, buildings and equipment"
    },
    {
-    "iso3": "AZE",
-    "name": "🇦🇿 Azerbaijan",
-    "value": 0.06144420269416086,
-    "detail": "$0.0bn net imports ($0.0bn in, $0.0bn out) in 2025"
+    "name": "🇺🇸 Meta Kuna",
+    "value": 5.758064,
+    "detail": "Owner: Meta. Chips, buildings and equipment"
    },
    {
-    "iso3": "ECU",
-    "name": "🇪🇨 Ecuador",
-    "value": 0.06131153496405623,
-    "detail": "$0.1bn net imports ($0.1bn in, $0.0bn out) in 2025"
+    "name": "🇺🇸 Meta Cheyenne",
+    "value": 5.758064,
+    "detail": "Owner: Meta. Chips, buildings and equipment"
    },
    {
-    "iso3": "TUR",
-    "name": "🇹🇷 Turkey",
-    "value": 0.05808701226475244,
-    "detail": "$0.9bn net imports ($1.0bn in, $0.1bn out) in 2025"
+    "name": "🇺🇸 Meta Huntsville",
+    "value": 5.530772,
+    "detail": "Owner: Meta. Chips, buildings and equipment"
    },
    {
-    "iso3": "SVN",
-    "name": "🇸🇮 Slovenia",
-    "value": 0.05612005085059,
-    "detail": "$0.0bn net imports ($0.1bn in, $0.1bn out) in 2025"
+    "name": "🇺🇸 QTS Richmond 3",
+    "value": 5.455007999999999,
+    "detail": "Owner: unknown. Chips, buildings and equipment"
    },
    {
-    "iso3": "KEN",
-    "name": "🇰🇪 Kenya",
-    "value": 0.05549430336921486,
-    "detail": "$0.1bn net imports ($0.1bn in, $0.0bn out) in 2025"
+    "name": "🇺🇸 Google Lincoln",
+    "value": 5.341361999999999,
+    "detail": "Owner: Google. Chips, buildings and equipment"
    },
    {
-    "iso3": "EGY",
-    "name": "🇪🇬 Egypt",
-    "value": 0.05523137551185287,
-    "detail": "$0.2bn net imports ($0.2bn in, $0.0bn out) in 2025"
+    "name": "🇺🇸 Google Lancaster",
+    "value": 5.189834,
+    "detail": "Owner: Google. Chips, buildings and equipment"
    },
    {
-    "iso3": "FRA",
-    "name": "🇫🇷 France",
-    "value": 0.054329154564760174,
-    "detail": "$1.8bn net imports ($4.0bn in, $2.1bn out) in 2025"
+    "name": "🇺🇸 Meta Eagle Mountain",
+    "value": 5.038306,
+    "detail": "Owner: Meta. Chips, buildings and equipment"
    },
    {
-    "iso3": "LTU",
-    "name": "🇱🇹 Lithuania",
-    "value": 0.05404538860375592,
-    "detail": "$0.1bn net imports ($0.1bn in, $0.1bn out) in 2025"
+    "name": "🇺🇸 Coreweave Helios",
+    "value": 5.000424000000001,
+    "detail": "Owner: CoreWeave. Chips, buildings and equipment"
    },
    {
-    "iso3": "DEU",
-    "name": "🇩🇪 Germany",
-    "value": 0.05262412926030225,
-    "detail": "$2.7bn net imports ($11.5bn in, $8.8bn out) in 2025"
+    "name": "🇺🇸 Meta Aiken",
+    "value": 4.8867780000000005,
+    "detail": "Owner: Meta. Chips, buildings and equipment"
    },
    {
-    "iso3": "URY",
-    "name": "🇺🇾 Uruguay",
-    "value": 0.05176031565781097,
-    "detail": "$0.0bn net imports ($0.0bn in, $0.0bn out) in 2025"
+    "name": "🇺🇸 Meta Los Lunas",
+    "value": 4.470076,
+    "detail": "Owner: Meta. Chips, buildings and equipment"
    },
    {
-    "iso3": "ROU",
-    "name": "🇷🇴 Romania",
-    "value": 0.051251340078030234,
-    "detail": "$0.2bn net imports ($0.4bn in, $0.2bn out) in 2025"
+    "name": "🇨🇳 Envision Galaxy Ulanqab",
+    "value": 4.470076,
+    "detail": "Owner: unknown. Chips, buildings and equipment"
    },
    {
-    "iso3": "DOM",
-    "name": "🇩🇴 Dominican Republic",
-    "value": 0.04915056005857845,
-    "detail": "$0.1bn net imports ($0.1bn in, $0.0bn out) in 2025"
+    "name": "🇲🇾 YTL Johor",
+    "value": 4.280666,
+    "detail": "Owner: unknown. Chips, buildings and equipment"
    },
    {
-    "iso3": "ITA",
-    "name": "🇮🇹 Italy",
-    "value": 0.04757556569302658,
-    "detail": "$1.2bn net imports ($1.9bn in, $0.7bn out) in 2025"
+    "name": "🇺🇸 AWS Berwick",
+    "value": 4.091256,
+    "detail": "Owner: Amazon. Chips, buildings and equipment"
    },
    {
-    "iso3": "SRB",
-    "name": "🇷🇸 Serbia",
-    "value": 0.047295340349399834,
-    "detail": "$0.0bn net imports ($0.1bn in, $0.0bn out) in 2025"
+    "name": "🇺🇸 Google Kansas City East",
+    "value": 3.9776099999999994,
+    "detail": "Owner: Google. Chips, buildings and equipment"
    },
    {
-    "iso3": "GRC",
-    "name": "🇬🇷 Greece",
-    "value": 0.046230004124820305,
-    "detail": "$0.1bn net imports ($0.2bn in, $0.1bn out) in 2025"
+    "name": "🇨🇳 China Unicom Hohhot",
+    "value": 3.9776099999999994,
+    "detail": "Owner: China Unicom. Chips, buildings and equipment"
    },
    {
-    "iso3": "COL",
-    "name": "🇨🇴 Colombia",
-    "value": 0.04604400240086345,
-    "detail": "$0.2bn net imports ($0.2bn in, $0.0bn out) in 2025"
+    "name": "🇺🇸 Google Midlothian",
+    "value": 3.901846,
+    "detail": "Owner: Google. Chips, buildings and equipment"
    },
    {
-    "iso3": "ARG",
-    "name": "🇦🇷 Argentina",
-    "value": 0.045715278128007956,
-    "detail": "$0.3bn net imports ($0.3bn in, $0.0bn out) in 2025"
+    "name": "🇬🇧 Google Waltham Cross",
+    "value": 3.3336159999999997,
+    "detail": "Owner: Google. Chips, buildings and equipment"
    },
    {
-    "iso3": "PAN",
-    "name": "🇵🇦 Panama",
-    "value": 0.041660830000464284,
-    "detail": "$0.0bn net imports ($0.0bn in, $0.0bn out) in 2025"
+    "name": "🇺🇸 Meta Gallatin",
+    "value": 3.2957339999999995,
+    "detail": "Owner: Meta. Chips, buildings and equipment"
    },
    {
-    "iso3": "PAK",
-    "name": "🇵🇰 Pakistan",
-    "value": 0.03240506860938632,
-    "detail": "$0.1bn net imports ($0.1bn in, $0.0bn out) in 2025"
+    "name": "🇺🇸 STACK Infrastructure NVA02",
+    "value": 3.21997,
+    "detail": "Owner: unknown. Chips, buildings and equipment"
    },
    {
-    "iso3": "LKA",
-    "name": "🇱🇰 Sri Lanka",
-    "value": 0.030929847866254565,
-    "detail": "$0.0bn net imports ($0.0bn in, $0.0bn out) in 2025"
+    "name": "🇺🇸 CoreWeave Chester VA",
+    "value": 3.106324,
+    "detail": "Owner: CoreWeave. Chips, buildings and equipment"
    },
    {
-    "iso3": "TZA",
-    "name": "🇹🇿 Tanzania",
-    "value": 0.03039566012118038,
-    "detail": "$0.0bn net imports ($0.0bn in, $0.0bn out) in 2025"
+    "name": "🇺🇸 Meta Sarpy",
+    "value": 3.03056,
+    "detail": "Owner: Meta. Chips, buildings and equipment"
    },
    {
-    "iso3": "ZWE",
-    "name": "🇿🇼 Zimbabwe",
-    "value": 0.029541279082403678,
-    "detail": "$0.0bn net imports ($0.0bn in, $0.0bn out) in 2025"
+    "name": "🇺🇸 Google Arcola",
+    "value": 2.9169140000000002,
+    "detail": "Owner: Google. Chips, buildings and equipment"
    },
    {
-    "iso3": "AGO",
-    "name": "🇦🇴 Angola",
-    "value": 0.027339944883582774,
-    "detail": "$0.0bn net imports ($0.0bn in, $0.0bn out) in 2025"
+    "name": "🇺🇸 Microsoft SAT40",
+    "value": 2.84115,
+    "detail": "Owner: Microsoft. Chips, buildings and equipment"
    },
    {
-    "iso3": "BOL",
-    "name": "🇧🇴 Bolivia",
-    "value": 0.027051851079020476,
-    "detail": "$0.0bn net imports ($0.0bn in, $0.0bn out) in 2025"
+    "name": "🇫🇮 Nebius Mantsala",
+    "value": 2.84115,
+    "detail": "Owner: Nebius. Chips, buildings and equipment"
    },
    {
-    "iso3": "CIV",
-    "name": "🇨🇮 Cote d'Ivoire",
-    "value": 0.019047838942997997,
-    "detail": "$0.0bn net imports ($0.0bn in, $0.0bn out) in 2025"
+    "name": "🇮🇩 Oracle Batam",
+    "value": 2.7275039999999997,
+    "detail": "Owner: Oracle. Chips, buildings and equipment"
    },
    {
-    "iso3": "NGA",
-    "name": "🇳🇬 Nigeria",
-    "value": 0.016008026033289748,
-    "detail": "$0.0bn net imports ($0.0bn in, $0.0bn out) in 2025"
+    "name": "🇨🇳 China Mobile Horinger",
+    "value": 2.7275039999999997,
+    "detail": "Owner: China Mobile. Chips, buildings and equipment"
    },
    {
-    "iso3": "COD",
-    "name": "🇨🇩 Congo, Dem. Rep.",
-    "value": 0.013983669475324341,
-    "detail": "$0.0bn net imports ($0.0bn in, $0.0bn out) in 2025"
+    "name": "🇺🇸 CoreWeave Ellendale ND",
+    "value": 2.5759760000000003,
+    "detail": "Owner: CoreWeave. Chips, buildings and equipment"
    },
    {
-    "iso3": "GHA",
-    "name": "🇬🇭 Ghana",
-    "value": 0.009292997620564378,
-    "detail": "$0.0bn net imports ($0.0bn in, $0.0bn out) in 2025"
+    "name": "🇺🇸 CoreWeave Marble NC",
+    "value": 2.46233,
+    "detail": "Owner: CoreWeave. Chips, buildings and equipment"
    },
    {
-    "iso3": "MMR",
-    "name": "🇲🇲 Myanmar",
-    "value": 0.0033536404937371768,
-    "detail": "$0.0bn net imports ($0.0bn in, $0.0bn out) in 2025"
+    "name": "🇺🇸 Stream Phoenix",
+    "value": 2.424448,
+    "detail": "Owner: unknown. Chips, buildings and equipment"
+   },
+   {
+    "name": "🇺🇸 Core42 Lake Mariner",
+    "value": 2.197156,
+    "detail": "Owner: Core42. Chips, buildings and equipment"
+   },
+   {
+    "name": "🇺🇸 Microsoft-Nebius New Jersey",
+    "value": 1.8941,
+    "detail": "Owner: Nebius. Chips, buildings and equipment"
+   },
+   {
+    "name": "🇺🇸 Microsoft SAT14",
+    "value": 1.7804540000000002,
+    "detail": "Owner: Microsoft. Chips, buildings and equipment"
+   },
+   {
+    "name": "🇳🇴 CoreWeave Norway",
+    "value": 1.5910440000000001,
+    "detail": "Owner: CoreWeave. Chips, buildings and equipment"
+   },
+   {
+    "name": "🇦🇺 Southgate Melbourne",
+    "value": 1.553162,
+    "detail": "Owner: Firmus. Chips, buildings and equipment"
+   },
+   {
+    "name": "🇵🇹 Start Campus Sines Data Campus",
+    "value": 1.2501060000000002,
+    "detail": "Owner: Nscale. Chips, buildings and equipment"
+   },
+   {
+    "name": "🇺🇸 Vantage TX1",
+    "value": 1.212224,
+    "detail": "Owner: unknown. Chips, buildings and equipment"
+   },
+   {
+    "name": "🇫🇷 Mistral Bruyères-le-Châtel",
+    "value": 1.174342,
+    "detail": "Owner: Mistral AI. Chips, buildings and equipment"
+   },
+   {
+    "name": "🇺🇸 CoreWeave Dalton 1 & 2",
+    "value": 1.060696,
+    "detail": "Owner: CoreWeave. Chips, buildings and equipment"
+   },
+   {
+    "name": "🇺🇸 xAI QTS Atlanta",
+    "value": 0.6564840742199999,
+    "detail": "Owner: SpaceXAI. Chips, buildings and equipment"
+   },
+   {
+    "name": "🇮🇸 Nscale Keflavik",
+    "value": 0.19357702,
+    "detail": "Owner: Nscale. Chips, buildings and equipment"
    }
   ]
  },
- "public_compute": {
-  "title": "Public AI supercomputers",
-  "unit": "PFlop/s per $1tn GDP",
-  "source": "TOP500 list 2026/11 (GPU-accelerated, research/academic/government sites)",
-  "source_url": "https://top500.org/lists/top500/2026/11/",
-  "as_of": "2026/11",
-  "updated": "2026-12-01",
-  "auto": true,
-  "note": "HPL (FP64) performance; private clusters are rarely listed in TOP500.",
+ "datacenter_compute": {
+  "title": "Most powerful AI data centers",
+  "unit": "H100 equivalents",
+  "source": "Epoch AI, AI data centers (CC BY 4.0)",
+  "source_url": "https://epoch.ai/data/ai-data-centers",
+  "as_of": "2026-12-29",
+  "note": "Estimated computing capacity already running.",
   "rows": [
    {
-    "iso3": "FIN",
-    "name": "🇫🇮 Finland",
-    "value": 1271.7663471927292,
-    "detail": "403 PFlop/s across 2 systems (LUMI, Roihu-G)"
+    "name": "🇺🇸 Colossus 2",
+    "value": 1475492.6730672056,
+    "detail": "Owner: SpaceXAI. Chips: B200,B300"
    },
    {
-    "iso3": "CHE",
-    "name": "🇨🇭 Switzerland",
-    "value": 428.5550421899957,
-    "detail": "447 PFlop/s across 2 systems (Alps, Kuma)"
+    "name": "🇺🇸 OpenAI Stargate Abilene",
+    "value": 1018696.3112683173,
+    "detail": "Owner: Oracle. Chips: B200,B300"
    },
    {
-    "iso3": "GRC",
-    "name": "🇬🇷 Greece",
-    "value": 305.3426722162314,
-    "detail": "86 PFlop/s across 1 systems (DAEDALUS)"
+    "name": "🇺🇸 Meta Prometheus",
+    "value": 962034.6134411319,
+    "detail": "Owner: Meta. Chips: B200,B300"
    },
    {
-    "iso3": "DEU",
-    "name": "🇩🇪 Germany",
-    "value": 259.3803190904553,
-    "detail": "1,310 PFlop/s across 26 systems (JUPITER Booster, JUWELS Booster Module, Viper-GPU…)"
+    "name": "🇺🇸 Anthropic-Amazon New Carlisle",
+    "value": 818428.4992420415,
+    "detail": "Owner: Amazon. Chips: Trainium2"
    },
    {
-    "iso3": "KOR",
-    "name": "🇰🇷 South Korea",
-    "value": 187.97516909115598,
-    "detail": "352 PFlop/s across 3 systems (HANGANG, DAIDC, Dream-AI)"
+    "name": "🇺🇸 Microsoft Fairwater Atlanta",
+    "value": 768768.7220818596,
+    "detail": "Owner: Microsoft. Chips: B200"
    },
    {
-    "iso3": "SGP",
-    "name": "🇸🇬 Singapore",
-    "value": 178.48226639369386,
-    "detail": "108 PFlop/s across 5 systems (ASPIRE 2B (GPU Partition), Hopper NUS, ASPIRE 2A+…)"
+    "name": "🇺🇸 Google Pryor (North)",
+    "value": 636685.1945426983,
+    "detail": "Owner: Google. Chips: TPU v5p,TPU v5e"
    },
    {
-    "iso3": "USA",
-    "name": "🇺🇸 United States",
-    "value": 173.8096244032279,
-    "detail": "5,348 PFlop/s across 49 systems (El Capitan, Frontier, Aurora…)"
+    "name": "🇲🇾 DayOne Nusajaya",
+    "value": 583836.7862556847,
+    "detail": "Owner: unknown. Chips: H100,B300"
    },
    {
-    "iso3": "SVK",
-    "name": "🇸🇰 Slovakia",
-    "value": 156.02141735261748,
-    "detail": "24 PFlop/s across 2 systems (PERUN, PERUN)"
+    "name": "🇲🇾 DayOne Kempas",
+    "value": 480638.7064173825,
+    "detail": "Owner: unknown. Chips: B300"
    },
    {
-    "iso3": "DNK",
-    "name": "🇩🇰 Denmark",
-    "value": 143.9700793302713,
-    "detail": "67 PFlop/s across 1 systems (Gefion)"
+    "name": "🇺🇸 Microsoft Fairwater Wisconsin",
+    "value": 445679.63617988885,
+    "detail": "Owner: Microsoft. Chips: B200"
    },
    {
-    "iso3": "TWN",
-    "name": "🇹🇼 Taiwan",
-    "value": 139.28297055057618,
-    "detail": "109 PFlop/s across 4 systems (Nano 4, Nano 5, Taiwania 2…)"
+    "name": "🇺🇸 Google Fort Wayne",
+    "value": 383021.72814552806,
+    "detail": "Owner: Google. Chips: unknown"
    },
    {
-    "iso3": "SWE",
-    "name": "🇸🇪 Sweden",
-    "value": 138.4008742783377,
-    "detail": "93 PFlop/s across 5 systems (Arrhenius GPU, Dardel GPU, Berzelius3…)"
+    "name": "🇺🇸 Google Columbus",
+    "value": 331985.85144012125,
+    "detail": "Owner: Google. Chips: TPU v5e,TPU v5p,TPU v6e,TPU v7"
    },
    {
-    "iso3": "ITA",
-    "name": "🇮🇹 Italy",
-    "value": 134.86275485523282,
-    "detail": "344 PFlop/s across 7 systems (Leonardo, LISA, PITAGORA…)"
+    "name": "🇺🇸 Google New Albany",
+    "value": 323900.9600808489,
+    "detail": "Owner: Google. Chips: TPU v5e,TPU v5p,TPU v6e"
    },
    {
-    "iso3": "LUX",
-    "name": "🇱🇺 Luxembourg",
-    "value": 103.9959047453152,
-    "detail": "11 PFlop/s across 1 systems (MeluXina - Accelerator Module)"
+    "name": "🇺🇸 Anthropic Lake Mariner",
+    "value": 292829.71197574533,
+    "detail": "Owner: AI XPV Platform. Chips: TPU v7"
    },
    {
-    "iso3": "SAU",
-    "name": "🇸🇦 Saudi Arabia",
-    "value": 96.16717927984695,
-    "detail": "123 PFlop/s across 1 systems (Shaheen III - GPU)"
+    "name": "🇺🇸 Google Mesa",
+    "value": 289540.17180394137,
+    "detail": "Owner: Google. Chips: TPU v6e,TPU v5p"
    },
    {
-    "iso3": "AUT",
-    "name": "🇦🇹 Austria",
-    "value": 91.98059961625417,
-    "detail": "53 PFlop/s across 3 systems (MUSICA Phase 1, Phase 3, ISTA GPU Cluster)"
+    "name": "🇺🇸 Google Red Oak",
+    "value": 279434.0576048509,
+    "detail": "Owner: Google. Chips: TPU v6e"
    },
    {
-    "iso3": "ESP",
-    "name": "🇪🇸 Spain",
-    "value": 91.95084877336879,
-    "detail": "175 PFlop/s across 1 systems (MareNostrum 5 ACC)"
+    "name": "🇺🇸 Colossus 1",
+    "value": 275795.85649317835,
+    "detail": "Owner: SpaceXAI. Chips: H100,H200,B200"
    },
    {
-    "iso3": "GBR",
-    "name": "🇬🇧 United Kingdom",
-    "value": 90.57141067120902,
-    "detail": "363 PFlop/s across 9 systems (Isambard-AI phase 2, Sunrise, Zenith…)"
+    "name": "🇺🇸 Google Council Bluffs (East)",
+    "value": 255684.68923698837,
+    "detail": "Owner: Google. Chips: TPU v5e,TPU v6e,TPU v5p,TPU v7"
    },
    {
-    "iso3": "JPN",
-    "name": "🇯🇵 Japan",
-    "value": 84.92134336482295,
-    "detail": "377 PFlop/s across 12 systems (ABCI 3.0, ABCI-Q, RIKYU…)"
+    "name": "🇺🇸 CoreWeave Denton TX",
+    "value": 252652.85497726125,
+    "detail": "Owner: CoreWeave. Chips: B200"
    },
    {
-    "iso3": "POL",
-    "name": "🇵🇱 Poland",
-    "value": 74.75674957672095,
-    "detail": "77 PFlop/s across 4 systems (Helios GPU, Lem, Kraken-Fregata…)"
+    "name": "🇦🇪 OpenAI Stargate UAE",
+    "value": 252652.85497726125,
+    "detail": "Owner: G42. Chips: B300"
    },
    {
-    "iso3": "KAZ",
-    "name": "🇰🇿 Kazakhstan",
-    "value": 66.87582567694363,
-    "detail": "20 PFlop/s across 1 systems (Alem.Cloud)"
+    "name": "🇺🇸 QTS Richmond 1",
+    "value": 242546.7407781708,
+    "detail": "Owner: unknown. Chips: unknown"
    },
    {
-    "iso3": "FRA",
-    "name": "🇫🇷 France",
-    "value": 62.83723945078522,
-    "detail": "212 PFlop/s across 7 systems (CEA-HE, Jean Zay H100, Adastra…)"
+    "name": "🇲🇾 Bridge Data Centres MY06",
+    "value": 221051.54118241536,
+    "detail": "Owner: ByteDance. Chips: A100,H100,B200"
    },
    {
-    "iso3": "ARE",
-    "name": "🇦🇪 United Arab Emirates",
-    "value": 44.48468492100601,
-    "detail": "25 PFlop/s across 2 systems (TII-Oryx-HPC, Dhabi Supercomputer)"
+    "name": "🇺🇸 Meta Rosemount",
+    "value": 215675.11520970188,
+    "detail": "Owner: Meta. Chips: B200"
    },
    {
-    "iso3": "SVN",
-    "name": "🇸🇮 Slovenia",
-    "value": 38.921153349322346,
-    "detail": "3 PFlop/s across 1 systems (VEGA HPC GPU)"
+    "name": "🇺🇸 Amazon Madison Mega Site",
+    "value": 214348.14354550533,
+    "detail": "Owner: Amazon. Chips: Trainium2"
    },
    {
-    "iso3": "AUS",
-    "name": "🇦🇺 Australia",
-    "value": 30.703040688445817,
-    "detail": "55 PFlop/s across 4 systems (Setonix – GPU, Virga, Gadi…)"
+    "name": "🇺🇸 Google Bristow",
+    "value": 209860.53562405254,
+    "detail": "Owner: Google. Chips: TPU v5e,TPU v5p,TPU v6e,TPU v7"
    },
    {
-    "iso3": "UZB",
-    "name": "🇺🇿 Uzbekistan",
-    "value": 30.26426872426098,
-    "detail": "4 PFlop/s across 1 systems (digital.uz)"
+    "name": "🇺🇸 Microsoft Goodyear",
+    "value": 205154.11824153614,
+    "detail": "Owner: Microsoft. Chips: H100,B200"
    },
    {
-    "iso3": "CAN",
-    "name": "🇨🇦 Canada",
-    "value": 25.815770453467913,
-    "detail": "60 PFlop/s across 6 systems (Fir (GPU), Trillium-AI, Trillium-GPU…)"
+    "name": "🇺🇸 Meta Jeffersonville",
+    "value": 203132.89540171804,
+    "detail": "Owner: Meta. Chips: B300"
    },
    {
-    "iso3": "NOR",
-    "name": "🇳🇴 Norway",
-    "value": 24.870198316384023,
-    "detail": "13 PFlop/s across 1 systems (Olivia (GPU))"
+    "name": "🇺🇸 Google Kansas City East",
+    "value": 202627.5896917635,
+    "detail": "Owner: Google. Chips: unknown"
    },
    {
-    "iso3": "CZE",
-    "name": "🇨🇿 Czechia",
-    "value": 17.262236730831905,
-    "detail": "7 PFlop/s across 1 systems (Karolina, GPU partition)"
+    "name": "🇺🇸 Meta Temple",
+    "value": 202472.98777125112,
+    "detail": "Owner: Meta. Chips: B300"
    },
    {
-    "iso3": "THA",
-    "name": "🇹🇭 Thailand",
-    "value": 14.124539031878271,
-    "detail": "8 PFlop/s across 1 systems (LANTA)"
+    "name": "🇺🇸 AWS New Albany",
+    "value": 201111.67256189996,
+    "detail": "Owner: Amazon. Chips: Trainium2,H100,H200,B200"
    },
    {
-    "iso3": "NLD",
-    "name": "🇳🇱 Netherlands",
-    "value": 12.93548803181554,
-    "detail": "17 PFlop/s across 2 systems (Snellius Phase 3 GPU, Snellius Phase 1 GPU)"
+    "name": "🇺🇸 Google Omaha",
+    "value": 198585.14401212733,
+    "detail": "Owner: Google. Chips: TPU v5e,TPU v5p,TPU v6e,TPU v7"
    },
    {
-    "iso3": "HUN",
-    "name": "🇭🇺 Hungary",
-    "value": 12.576564220614893,
-    "detail": "3 PFlop/s across 1 systems (Komondor)"
+    "name": "🇺🇸 Google Lincoln",
+    "value": 197574.53259221828,
+    "detail": "Owner: Google. Chips: TPU v6e,TPU v7"
    },
    {
-    "iso3": "BEL",
-    "name": "🇧🇪 Belgium",
-    "value": 11.2892882294195,
-    "detail": "8 PFlop/s across 1 systems (sofia)"
+    "name": "🇺🇸 QTS Richmond 2",
+    "value": 182920.66700353715,
+    "detail": "Owner: unknown. Chips: unknown"
    },
    {
-    "iso3": "BRA",
-    "name": "🇧🇷 Brazil",
-    "value": 7.873082946683125,
-    "detail": "18 PFlop/s across 2 systems (Santos Dumont, IARA)"
+    "name": "🇺🇸 Google The Dalles",
+    "value": 175341.0813542193,
+    "detail": "Owner: Google. Chips: TPU v6e,TPU v5p,TPU v5e,TPU v7"
    },
    {
-    "iso3": "TUR",
-    "name": "🇹🇷 Turkey",
-    "value": 7.569054809927878,
-    "detail": "12 PFlop/s across 1 systems (ARF ACC)"
+    "name": "🇺🇸 QTS Richmond 3",
+    "value": 174835.77564426477,
+    "detail": "Owner: unknown. Chips: unknown"
    },
    {
-    "iso3": "IND",
-    "name": "🇮🇳 India",
-    "value": 7.45942855275449,
-    "detail": "30 PFlop/s across 3 systems (PARAM KAVERI, AIRAWAT - PSAI, PARAM Rudra-104)"
+    "name": "🇺🇸 Meta Montgomery",
+    "value": 174517.43304699342,
+    "detail": "Owner: Meta. Chips: B300"
+   },
+   {
+    "name": "🇺🇸 Meta Kuna",
+    "value": 173247.67205659422,
+    "detail": "Owner: Meta. Chips: B300"
+   },
+   {
+    "name": "🇺🇸 Meta Cheyenne",
+    "value": 172814.5528044467,
+    "detail": "Owner: Meta. Chips: B300"
+   },
+   {
+    "name": "🇺🇸 Amazon Ridgeland",
+    "value": 171298.6356745831,
+    "detail": "Owner: Amazon. Chips: Trainium2"
+   },
+   {
+    "name": "🇺🇸 Meta Huntsville",
+    "value": 166760.9903991915,
+    "detail": "Owner: Meta. Chips: B300"
+   },
+   {
+    "name": "🇺🇸 Coreweave Helios",
+    "value": 159551.768236855,
+    "detail": "Owner: CoreWeave. Chips: B200"
+   },
+   {
+    "name": "🇺🇸 Microsoft Project Osmium",
+    "value": 155634.15866599293,
+    "detail": "Owner: Microsoft. Chips: A100,H100,B200"
+   },
+   {
+    "name": "🇲🇾 YTL Johor",
+    "value": 153532.0869125821,
+    "detail": "Owner: unknown. Chips: B200,B300"
+   },
+   {
+    "name": "🇺🇸 Meta Eagle Mountain",
+    "value": 151354.21930267813,
+    "detail": "Owner: Meta. Chips: B300"
+   },
+   {
+    "name": "🇺🇸 Meta Aiken",
+    "value": 147043.96159676605,
+    "detail": "Owner: Meta. Chips: B300"
+   },
+   {
+    "name": "🇺🇸 Google Midlothian",
+    "value": 143581.1015664477,
+    "detail": "Owner: Google. Chips: TPU v7,TPU v6e"
+   },
+   {
+    "name": "🇺🇸 Google Storey County",
+    "value": 133906.01313794847,
+    "detail": "Owner: Google. Chips: TPU v5e,TPU v4,TPU v6e,TPU v5p"
+   },
+   {
+    "name": "🇺🇸 Meta Los Lunas",
+    "value": 133906.01313794847,
+    "detail": "Owner: Meta. Chips: B300"
+   },
+   {
+    "name": "🇺🇸 Google Lancaster",
+    "value": 130368.8731682668,
+    "detail": "Owner: Google. Chips: TPU v5e,TPU v6e"
+   },
+   {
+    "name": "🇺🇸 Meta-QTS Hillsboro 2",
+    "value": 123839.0,
+    "detail": "Owner: Meta. Chips: H100"
+   },
+   {
+    "name": "🇬🇧 Google Waltham Cross",
+    "value": 123799.89893885801,
+    "detail": "Owner: Google. Chips: TPU v6e"
+   },
+   {
+    "name": "🇺🇸 Google Arcola",
+    "value": 108135.42193026781,
+    "detail": "Owner: Google. Chips: TPU v6e,TPU v7"
+   },
+   {
+    "name": "🇨🇳 VNET Bayin Ulanqab",
+    "value": 107630.11622031328,
+    "detail": "Owner: ByteDance. Chips: Ascend 910C"
+   },
+   {
+    "name": "🇨🇳 Huawei Horinger",
+    "value": 103644.26478019201,
+    "detail": "Owner: Huawei. Chips: Ascend 910C,Ascend 910B"
+   },
+   {
+    "name": "🇺🇸 Google Papillion",
+    "value": 100555.83628094998,
+    "detail": "Owner: Google. Chips: TPU v4,TPU v5e,TPU v5p"
+   },
+   {
+    "name": "🇺🇸 Meta Gallatin",
+    "value": 99545.22486104093,
+    "detail": "Owner: Meta. Chips: B300"
+   },
+   {
+    "name": "🇺🇸 CoreWeave Ellendale ND",
+    "value": 93481.55634158666,
+    "detail": "Owner: CoreWeave. Chips: B200"
+   },
+   {
+    "name": "🇺🇸 Meta Sarpy",
+    "value": 91965.63921172309,
+    "detail": "Owner: Meta. Chips: B300"
+   },
+   {
+    "name": "🇺🇸 CoreWeave Chester VA",
+    "value": 88428.49924204143,
+    "detail": "Owner: CoreWeave. Chips: H100,B200"
+   },
+   {
+    "name": "🇮🇩 Oracle Batam",
+    "value": 84386.05356240526,
+    "detail": "Owner: Oracle. Chips: B200,B300"
+   },
+   {
+    "name": "🇺🇸 AWS Berwick",
+    "value": 81354.21930267812,
+    "detail": "Owner: Amazon. Chips: Trainium2"
+   },
+   {
+    "name": "🇺🇸 CoreWeave Marble NC",
+    "value": 78827.6907529055,
+    "detail": "Owner: CoreWeave. Chips: B200"
+   },
+   {
+    "name": "🇺🇸 Core42 Lake Mariner",
+    "value": 71753.4108135422,
+    "detail": "Owner: Core42. Chips: B200"
+   },
+   {
+    "name": "🇨🇳 China Unicom Hohhot",
+    "value": 70976.84133400707,
+    "detail": "Owner: China Unicom. Chips: Ascend 910B,Ascend 910C"
+   },
+   {
+    "name": "🇺🇸 Microsoft SAT40",
+    "value": 64679.13087417888,
+    "detail": "Owner: Microsoft. Chips: H100,B300"
+   },
+   {
+    "name": "🇺🇸 STACK Infrastructure NVA02",
+    "value": 61141.99090449722,
+    "detail": "Owner: unknown. Chips: H100"
+   },
+   {
+    "name": "🇺🇸 Microsoft-Nebius New Jersey",
+    "value": 56846.89236988378,
+    "detail": "Owner: Nebius. Chips: B300"
+   },
+   {
+    "name": "🇨🇳 Huawei Wuhu",
+    "value": 52830.72258716523,
+    "detail": "Owner: Huawei. Chips: Ascend 910C,H20,Ascend 910B,Ascend 950PR"
+   },
+   {
+    "name": "🇳🇴 CoreWeave Norway",
+    "value": 50773.11773623042,
+    "detail": "Owner: CoreWeave. Chips: B200"
+   },
+   {
+    "name": "🇫🇮 Nebius Mantsala",
+    "value": 48527.92066700354,
+    "detail": "Owner: Nebius. Chips: H100,B300,H200"
+   },
+   {
+    "name": "🇨🇳 Envision Galaxy Ulanqab",
+    "value": 47931.27842344619,
+    "detail": "Owner: unknown. Chips: Ascend 950PR"
+   },
+   {
+    "name": "🇦🇺 Southgate Melbourne",
+    "value": 46488.12531581607,
+    "detail": "Owner: Firmus. Chips: B300"
+   },
+   {
+    "name": "🇺🇸 Stream Phoenix",
+    "value": 46134.4113188479,
+    "detail": "Owner: unknown. Chips: H100"
+   },
+   {
+    "name": "🇺🇸 Microsoft SAT14",
+    "value": 45174.33046993431,
+    "detail": "Owner: Microsoft. Chips: H100,B300"
+   },
+   {
+    "name": "🇺🇸 Vantage TX1",
+    "value": 38706.417382516425,
+    "detail": "Owner: unknown. Chips: B200"
+   },
+   {
+    "name": "🇨🇳 China Mobile Horinger",
+    "value": 34916.6245578575,
+    "detail": "Owner: China Mobile. Chips: Ascend 910C,Ascend 910B"
+   },
+   {
+    "name": "🇫🇷 Mistral Bruyères-le-Châtel",
+    "value": 34866.09398686205,
+    "detail": "Owner: Mistral AI. Chips: B300"
+   },
+   {
+    "name": "🇺🇸 CoreWeave Dalton 1 & 2",
+    "value": 32238.504295098533,
+    "detail": "Owner: CoreWeave. Chips: B300"
+   },
+   {
+    "name": "🇨🇳 Alibaba Zhangbei",
+    "value": 31884.79029813037,
+    "detail": "Owner: Alibaba. Chips: H20"
+   },
+   {
+    "name": "🇵🇹 Start Campus Sines Data Campus",
+    "value": 31834.259727134915,
+    "detail": "Owner: Nscale. Chips: B300"
+   },
+   {
+    "name": "🇺🇸 xAI QTS Atlanta",
+    "value": 11470.43961596766,
+    "detail": "Owner: SpaceXAI. Chips: H100,A100"
+   },
+   {
+    "name": "🇮🇸 Nscale Keflavik",
+    "value": 5821.121778676099,
+    "detail": "Owner: Nscale. Chips: B300"
    }
-  ],
-  "site_segments": {
-   "49763": "Research",
-   "48553": "Research",
-   "47347": "Research",
-   "51016": "Research",
-   "50489": "Industry",
-   "50981": "Industry",
-   "50422": "Research",
-   "50908": "Research",
-   "50944": "Academic",
-   "49136": "Academic",
-   "50986": "Others",
-   "50979": "Research",
-   "50949": "Industry",
-   "51131": "Others",
-   "50762": "Research",
-   "51133": "Vendor",
-   "51045": "Industry",
-   "50205": "Academic",
-   "48448": "Vendor",
-   "51109": "Industry",
-   "50903": "Industry",
-   "50157": "Research",
-   "47593": "Research",
-   "51148": "Research",
-   "48468": "Research",
-   "48429": "Research",
-   "51076": "Industry",
-   "51134": "Industry",
-   "49587": "Industry",
-   "51079": "Research",
-   "48748": "Research",
-   "51123": "Research",
-   "51051": "Research",
-   "50631": "Research",
-   "51056": "Industry",
-   "50870": "Vendor",
-   "50403": "Academic",
-   "51065": "Industry",
-   "51122": "Others",
-   "51073": "Industry",
-   "50203": "Academic",
-   "51037": "Vendor",
-   "51041": "Industry",
-   "47871": "Research",
-   "51055": "Industry",
-   "47912": "Academic",
-   "50809": "Industry",
-   "48957": "Academic",
-   "51145": "Research",
-   "49143": "Academic",
-   "51091": "Industry",
-   "50983": "Industry",
-   "49515": "Academic",
-   "51009": "Industry",
-   "51054": "Academic",
-   "50543": "Research",
-   "48331": "Research",
-   "50897": "Vendor",
-   "47495": "Academic",
-   "50488": "Research",
-   "51014": "Vendor",
-   "50732": "Research",
-   "50565": "Academic",
-   "47508": "Academic",
-   "50997": "Others",
-   "50874": "Industry",
-   "51104": "Others",
-   "48751": "Industry",
-   "51018": "Industry",
-   "51137": "Industry",
-   "50974": "Industry",
-   "50862": "Industry",
-   "51078": "Industry",
-   "51106": "Government",
-   "51084": "Research",
-   "50831": "Research",
-   "50920": "Industry",
-   "51111": "Research",
-   "51059": "Academic",
-   "47634": "Academic",
-   "48481": "Research",
-   "48420": "Academic",
-   "51095": "Industry",
-   "51103": "Industry",
-   "49751": "Academic",
-   "48248": "Academic",
-   "50889": "Others",
-   "50868": "Vendor",
-   "50871": "Vendor",
-   "50767": "Research",
-   "51063": "Academic",
-   "50320": "Government",
-   "50576": "Academic",
-   "50840": "Others",
-   "50405": "Academic",
-   "51049": "Industry",
-   "50900": "Research",
-   "48296": "Academic",
-   "51077": "Academic",
-   "51068": "Research",
-   "49215": "Academic",
-   "51028": "Industry",
-   "50102": "Academic",
-   "47783": "Academic",
-   "51003": "Government",
-   "50820": "Industry",
-   "51032": "Others",
-   "51035": "Others",
-   "50966": "Research",
-   "51075": "Industry",
-   "49783": "Academic",
-   "51006": "Industry",
-   "50882": "Research",
-   "51040": "Industry",
-   "50961": "Industry",
-   "51101": "Academic",
-   "48188": "Academic",
-   "50497": "Academic",
-   "51099": "Academic",
-   "47369": "Academic",
-   "49083": "Academic",
-   "49220": "Academic",
-   "48455": "Academic",
-   "49466": "Research",
-   "51083": "Vendor",
-   "51120": "Academic",
-   "50937": "Research",
-   "50444": "Academic",
-   "51050": "Academic",
-   "50926": "Others",
-   "51092": "Industry",
-   "51033": "Industry",
-   "48657": "Academic",
-   "50813": "Industry",
-   "51128": "Government",
-   "50800": "Academic",
-   "50967": "Industry",
-   "50561": "Academic",
-   "47642": "Research",
-   "48488": "Academic",
-   "50984": "Government",
-   "50425": "Government",
-   "49152": "Academic",
-   "47529": "Academic",
-   "50964": "Academic",
-   "50947": "Academic",
-   "50675": "Academic",
-   "49151": "Academic",
-   "49020": "Academic",
-   "51001": "Research",
-   "50207": "Research",
-   "48558": "Academic",
-   "49104": "Academic",
-   "48418": "Research",
-   "51129": "Research",
-   "51080": "Research",
-   "51144": "Government",
-   "50096": "Academic",
-   "50367": "Academic",
-   "51021": "Academic",
-   "51060": "Academic",
-   "50985": "Academic",
-   "50863": "Research",
-   "50452": "Research",
-   "50722": "Academic",
-   "48473": "Research",
-   "51097": "Academic",
-   "48098": "Academic",
-   "50939": "Academic",
-   "51046": "Academic",
-   "48247": "Research",
-   "50904": "Vendor",
-   "50927": "Academic",
-   "50864": "Research",
-   "50539": "Academic",
-   "50100": "Academic",
-   "50630": "Vendor",
-   "51093": "Research",
-   "50943": "Research",
-   "49702": "Industry",
-   "50296": "Research",
-   "50819": "Research",
-   "50103": "Research",
-   "48958": "Academic",
-   "51164": "Research",
-   "51153": "Research",
-   "51166": "Research",
-   "51024": "Academic",
-   "51151": "Academic",
-   "49200": "Academic",
-   "47935": "Research",
-   "51165": "Research",
-   "50311": "Academic"
-  }
+  ]
  },
- "announcements": {
-  "title": "Announced public AI budgets",
-  "unit": "% of GDP per year",
-  "source": "Official national AI plans and budgets (public money only)",
-  "source_url": "",
-  "as_of": "2026-10-11",
-  "updated": "2026-10-11",
-  "next_review": "2027-01-11",
-  "auto": false,
-  "note": "Public money announced for AI, spread evenly over the plan's duration. Excluded: Saudi Project Transcendence and UAE MGX (press-reported targets, mixed public/private capital), private pledges such as France's EUR 109bn or Stargate.",
+ "datacenter_pipeline": {
+  "title": "Largest AI data centers once complete",
+  "unit": "MW",
+  "source": "Epoch AI, AI data centers (CC BY 4.0)",
+  "source_url": "https://epoch.ai/data/ai-data-centers",
+  "as_of": "2026-12-29",
+  "note": "Running and planned power; future capacity is a projection.",
   "rows": [
    {
-    "iso3": "KOR",
-    "name": "🇰🇷 South Korea",
-    "value": 0.3729674131173444,
-    "detail": "Government AI budget 2026 (passed) (2026): $6.98bn per year",
-    "confidence": "medium",
-    "source_url": "https://en.bizhankook.com/articles/30882.html"
+    "name": "🇺🇸 Microsoft Fairwater Wisconsin",
+    "value": 2816.0,
+    "detail": "Owner: Microsoft. 442 MW running today, full size expected 2030-03"
    },
    {
-    "iso3": "JPN",
-    "name": "🇯🇵 Japan",
-    "value": 0.18666461370745008,
-    "detail": "METI AI and semiconductor budget FY2026 (FY2026): $8.28bn per year. Mixes AI and chips (includes JPY 150bn for semiconductor firms such as Rapidus).",
-    "confidence": "low",
-    "source_url": "https://www.eenewseurope.com/en/meti-budget-hike-japan-chip-ai-fy-2026/"
+    "name": "🇺🇸 Meta Hyperion",
+    "value": 2786.0,
+    "detail": "Owner: Meta. 0 MW running today, full size expected 2029-12"
    },
    {
-    "iso3": "BRA",
-    "name": "🇧🇷 Brazil",
-    "value": 0.045138518172026944,
-    "detail": "Brazilian AI Plan (PBIA) (2024-2028): $1.03bn per year. Indicative envelope, not a fixed appropriation.",
-    "confidence": "medium",
-    "source_url": "https://digitalpolicyalert.org/event/22006-launched-artificial-intelligence-plan-pbia-2024-2028-including-publishing-guides-on-ai-and-creating-the-national-center-for-algorithmic-transparency-and-trustworthy-ai"
+    "name": "🇺🇸 OpenAI Stargate New Mexico",
+    "value": 2450.0,
+    "detail": "Owner: Oracle. 0 MW running today, full size expected 2028-12"
    },
    {
-    "iso3": "ESP",
-    "name": "🇪🇸 Spain",
-    "value": 0.04445361176704884,
-    "detail": "AI Strategy 2024 (2024-2025): $0.85bn per year",
-    "confidence": "high",
-    "source_url": "https://www.lamoncloa.gob.es/lang/en/gobierno/councilministers/paginas/2024/20240514-council-press-conference.aspx"
+    "name": "🇺🇸 Colossus 2",
+    "value": 2395.0,
+    "detail": "Owner: SpaceXAI. 1,680 MW running today, full size expected 2027-03"
    },
    {
-    "iso3": "SGP",
-    "name": "🇸🇬 Singapore",
-    "value": 0.025331552018595382,
-    "detail": "National AI R&D Plan (NAIRD) (2025-2030): $0.15bn per year. 'More than' S$1bn.",
-    "confidence": "high",
-    "source_url": "https://mothership.sg/2026/01/singapore-1-billion-ai/"
+    "name": "🇺🇸 Anthropic-Amazon New Carlisle",
+    "value": 2310.0,
+    "detail": "Owner: Amazon. 1,244 MW running today, full size expected 2028-03"
    },
    {
-    "iso3": "GBR",
-    "name": "🇬🇧 United Kingdom",
-    "value": 0.01644812048971978,
-    "detail": "Spending Review 2025 - AI Opportunities Action Plan (2026/27-2029/30): $0.66bn per year",
-    "confidence": "medium",
-    "source_url": "https://www.osborneclarke.com/insights/government-invest-over-ps2-billion-uks-ai-ecosystem"
+    "name": "🇺🇸 OpenAI Stargate Shackelford",
+    "value": 1960.0,
+    "detail": "Owner: Oracle. 0 MW running today, full size expected 2028-11"
    },
    {
-    "iso3": "FRA",
-    "name": "🇫🇷 France",
-    "value": 0.013986396919868669,
-    "detail": "National AI strategy, phase 3 (France 2030) (2025-2030): $0.47bn per year. Duration not stated by the source; 2025-2030 assumed (consistent with the EUR 400M announced for 2025).",
-    "confidence": "low",
-    "source_url": "https://www.economie.gouv.fr/la-strategie-nationale-pour-lintelligence-artificielle"
+    "name": "🇺🇸 Meta Prometheus",
+    "value": 1848.0,
+    "detail": "Owner: Meta. 1,083 MW running today, full size expected 2028-07"
    },
    {
-    "iso3": "CAN",
-    "name": "🇨🇦 Canada",
-    "value": 0.012332490099322793,
-    "detail": "Canadian Sovereign AI Compute Strategy (2024-2029): $0.29bn per year",
-    "confidence": "high",
-    "source_url": "https://ised-isde.canada.ca/site/ised/en/canadian-sovereign-ai-compute-strategy"
+    "name": "🇺🇸 QTS Cedar Rapids",
+    "value": 1587.0,
+    "detail": "Owner: Meta. 0 MW running today, full size expected 2027-11"
    },
    {
-    "iso3": "USA",
-    "name": "🇺🇸 United States",
-    "value": 0.010777160648300112,
-    "detail": "Federal non-defense AI R&D, FY2025 request (NITRD) (FY2025): $3.32bn per year. Excludes defense AI (DoD requested $13.4bn for AI & autonomy in FY2026).",
-    "confidence": "high",
-    "source_url": "https://www.nitrd.gov/ai-rd-investments/"
+    "name": "🇦🇪 OpenAI Stargate UAE",
+    "value": 1400.0,
+    "detail": "Owner: G42. 280 MW running today, full size expected 2028-01"
    },
    {
-    "iso3": "ITA",
-    "name": "🇮🇹 Italy",
-    "value": 0.008857204895536574,
-    "detail": "CDP Venture Capital AI fund (2024-2029): $0.23bn per year. State lender CDP; covers AI and cybersecurity.",
-    "confidence": "medium",
-    "source_url": "https://dig.watch/updates/italys-cdp-to-invest-e1-billion-in-ai-and-cybersecurity"
+    "name": "🇺🇸 OpenAI Stargate Michigan",
+    "value": 1383.0,
+    "detail": "Owner: Oracle. 0 MW running today, full size expected 2028-12"
    },
    {
-    "iso3": "CHN",
-    "name": "🇨🇳 China",
-    "value": 0.008568498180960237,
-    "detail": "National AI Industry Investment Fund (2025-): $1.67bn per year. Fund duration not published; spread over 5 years by assumption. Local-government AI funds not included.",
-    "confidence": "low",
-    "source_url": "https://globaltradealert.org/intervention/143238-china-launch-of-the-cny-60-billion-ai-industry-investment-fund"
+    "name": "🇺🇸 OpenAI Stargate Wisconsin",
+    "value": 1300.0,
+    "detail": "Owner: Oracle. 0 MW running today, full size expected 2028-12"
    },
    {
-    "iso3": "DEU",
-    "name": "🇩🇪 Germany",
-    "value": 0.007158980829591649,
-    "detail": "Federal research ministry (BMFTR) AI funding, current legislature (2025-2029): $0.36bn per year. Research ministry only; other ministries not included.",
-    "confidence": "medium",
-    "source_url": "https://www.oecd.org/en/publications/progress-in-implementing-the-european-union-coordinated-plan-on-artificial-intelligence-volume-1_533c355d-en/full-report/set-enabling-conditions-for-ai-development-and-uptake-in-the-european-union_1590bb01.html"
+    "name": "🇺🇸 Goodnight",
+    "value": 1294.1,
+    "detail": "Owner: Google. 0 MW running today, full size expected 2027-10"
    },
    {
-    "iso3": "IND",
-    "name": "🇮🇳 India",
-    "value": 0.0060161133887354015,
-    "detail": "IndiaAI Mission (2024-2029): $0.24bn per year. Rs 10,371.92 crore over five years.",
-    "confidence": "high",
-    "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2012355"
+    "name": "🇺🇸 OpenAI Stargate Milam",
+    "value": 1200.0,
+    "detail": "Owner: Softbank. 0 MW running today, full size expected 2028-12"
+   },
+   {
+    "name": "🇺🇸 OpenAI Stargate Abilene",
+    "value": 1154.0,
+    "detail": "Owner: Oracle. 1,154 MW running today, no further expansion tracked"
+   },
+   {
+    "name": "🇺🇸 Google Fort Wayne",
+    "value": 1035.0,
+    "detail": "Owner: Google. 207 MW running today, full size expected 2028-06"
+   },
+   {
+    "name": "🇺🇸 Amazon Ridgeland",
+    "value": 1008.0,
+    "detail": "Owner: Amazon. 273 MW running today, full size expected 2028-09"
+   },
+   {
+    "name": "🇨🇳 China Mobile Horinger",
+    "value": 980.7,
+    "detail": "Owner: China Mobile. 94 MW running today, full size expected 2029-07"
+   },
+   {
+    "name": "🇺🇸 Crusoe Abilene Expansion",
+    "value": 941.0,
+    "detail": "Owner: Microsoft. 0 MW running today, full size expected 2027-11"
+   },
+   {
+    "name": "🇺🇸 Microsoft Fairwater Atlanta",
+    "value": 859.0,
+    "detail": "Owner: Microsoft. 859 MW running today, no further expansion tracked"
+   },
+   {
+    "name": "🇺🇸 Amazon Madison Mega Site",
+    "value": 819.0,
+    "detail": "Owner: Amazon. 341 MW running today, full size expected 2028-03"
+   },
+   {
+    "name": "🇺🇸 Coreweave Helios",
+    "value": 800.0,
+    "detail": "Owner: CoreWeave. 200 MW running today, full size expected 2029-01"
+   },
+   {
+    "name": "🇨🇳 VNET Bayin Ulanqab",
+    "value": 798.0,
+    "detail": "Owner: ByteDance. 252 MW running today, full size expected 2027-09"
+   },
+   {
+    "name": "🇺🇸 Google Cedar Rapids",
+    "value": 698.0,
+    "detail": "Owner: Google. 0 MW running today, full size expected 2029-03"
+   },
+   {
+    "name": "🇲🇾 DayOne Nusajaya",
+    "value": 662.0,
+    "detail": "Owner: unknown. 662 MW running today, no further expansion tracked"
+   },
+   {
+    "name": "🇨🇳 Envision Galaxy Ulanqab",
+    "value": 612.0,
+    "detail": "Owner: unknown. 153 MW running today, full size expected 2027-12"
+   },
+   {
+    "name": "🇲🇾 DayOne Kempas",
+    "value": 590.3683296,
+    "detail": "Owner: unknown. 590 MW running today, no further expansion tracked"
+   },
+   {
+    "name": "🇨🇳 Huawei Wuhu",
+    "value": 589.0,
+    "detail": "Owner: Huawei. 256 MW running today, full size expected 2027-12"
+   },
+   {
+    "name": "🇺🇸 Meta Bowling Green",
+    "value": 570.0,
+    "detail": "Owner: Meta. 0 MW running today, full size expected 2028-01"
+   },
+   {
+    "name": "🇨🇳 China Unicom Hohhot",
+    "value": 542.0,
+    "detail": "Owner: China Unicom. 131 MW running today, full size expected 2027-08"
+   },
+   {
+    "name": "🇺🇸 CoreWeave Ellendale ND",
+    "value": 520.0,
+    "detail": "Owner: CoreWeave. 88 MW running today, full size expected 2027-06"
+   },
+   {
+    "name": "🇺🇸 STACK Infrastructure NVA02",
+    "value": 487.0,
+    "detail": "Owner: unknown. 118 MW running today, full size expected 2028-01"
+   },
+   {
+    "name": "🇺🇸 Google Omaha",
+    "value": 474.0,
+    "detail": "Owner: Google. 284 MW running today, full size expected 2028-07"
+   },
+   {
+    "name": "🇺🇸 Meta Montgomery",
+    "value": 465.0,
+    "detail": "Owner: Meta. 199 MW running today, full size expected 2027-02"
+   },
+   {
+    "name": "🇺🇸 Google Columbus",
+    "value": 464.0,
+    "detail": "Owner: Google. 364 MW running today, full size expected 2027-07"
+   },
+   {
+    "name": "🇺🇸 Google Pryor (North)",
+    "value": 442.0,
+    "detail": "Owner: Google. 442 MW running today, no further expansion tracked"
+   },
+   {
+    "name": "🇺🇸 Anthropic Lake Mariner",
+    "value": 441.0,
+    "detail": "Owner: AI XPV Platform. 245 MW running today, full size expected 2027-03"
+   },
+   {
+    "name": "🇨🇳 Huawei Horinger",
+    "value": 438.8,
+    "detail": "Owner: Huawei. 270 MW running today, full size expected 2028-02"
+   },
+   {
+    "name": "🇺🇸 Colossus 1",
+    "value": 425.0,
+    "detail": "Owner: SpaceXAI. 425 MW running today, no further expansion tracked"
+   },
+   {
+    "name": "🇺🇸 QTS Eagle Mountain",
+    "value": 411.0,
+    "detail": "Owner: Meta. 0 MW running today, full size expected 2027-07"
+   },
+   {
+    "name": "🇺🇸 AWS New Albany",
+    "value": 405.0,
+    "detail": "Owner: Amazon. 255 MW running today, full size expected 2027-07"
+   },
+   {
+    "name": "🇺🇸 Google New Albany",
+    "value": 400.0,
+    "detail": "Owner: Google. 400 MW running today, no further expansion tracked"
+   },
+   {
+    "name": "🇺🇸 CoreWeave Denton TX",
+    "value": 395.0,
+    "detail": "Owner: CoreWeave. 367 MW running today, full size expected 2027-05"
+   },
+   {
+    "name": "🇲🇾 YTL Johor",
+    "value": 389.0,
+    "detail": "Owner: unknown. 155 MW running today, full size expected 2028-08"
+   },
+   {
+    "name": "🇺🇸 Google Storey County",
+    "value": 389.0,
+    "detail": "Owner: Google. 214 MW running today, full size expected 2027-06"
+   },
+   {
+    "name": "🇺🇸 Google Lincoln",
+    "value": 339.0,
+    "detail": "Owner: Google. 170 MW running today, full size expected 2027-10"
+   },
+   {
+    "name": "🇺🇸 QTS Richmond 3",
+    "value": 336.0,
+    "detail": "Owner: unknown. 202 MW running today, full size expected 2027-02"
+   },
+   {
+    "name": "🇺🇸 QTS Richmond 1",
+    "value": 333.0,
+    "detail": "Owner: unknown. 333 MW running today, no further expansion tracked"
+   },
+   {
+    "name": "🇺🇸 Anthropic River Bend",
+    "value": 330.0,
+    "detail": "Owner: AI XPV Platform. 0 MW running today, full size expected 2027-12"
+   },
+   {
+    "name": "🇲🇾 Bridge Data Centres MY06",
+    "value": 315.0,
+    "detail": "Owner: ByteDance. 315 MW running today, no further expansion tracked"
+   },
+   {
+    "name": "🇺🇸 Anthropic Barber Lake",
+    "value": 300.0,
+    "detail": "Owner: Cipher Mining. 0 MW running today, full size expected 2027-04"
+   },
+   {
+    "name": "🇺🇸 OpenAI Stargate Lordstown",
+    "value": 300.0,
+    "detail": "Owner: Softbank. 0 MW running today, full size expected 2027-03"
+   },
+   {
+    "name": "🇺🇸 Google Bristow",
+    "value": 286.0,
+    "detail": "Owner: Google. 286 MW running today, no further expansion tracked"
+   },
+   {
+    "name": "🇺🇸 Google Council Bluffs (East)",
+    "value": 284.0,
+    "detail": "Owner: Google. 284 MW running today, no further expansion tracked"
+   },
+   {
+    "name": "🇺🇸 Google Papillion",
+    "value": 284.0,
+    "detail": "Owner: Google. 284 MW running today, no further expansion tracked"
+   },
+   {
+    "name": "🇵🇹 Start Campus Sines Data Campus",
+    "value": 280.0,
+    "detail": "Owner: Nscale. 40 MW running today, full size expected 2027-09"
+   },
+   {
+    "name": "🇺🇸 Meta Los Lunas",
+    "value": 273.0,
+    "detail": "Owner: Meta. 147 MW running today, full size expected 2028-01"
+   },
+   {
+    "name": "🇺🇸 Stream Phoenix",
+    "value": 267.0,
+    "detail": "Owner: unknown. 77 MW running today, full size expected 2030-01"
+   },
+   {
+    "name": "🇺🇸 Microsoft Goodyear",
+    "value": 263.0,
+    "detail": "Owner: Microsoft. 263 MW running today, no further expansion tracked"
+   },
+   {
+    "name": "🇺🇸 QTS Richmond 2",
+    "value": 252.0,
+    "detail": "Owner: unknown. 252 MW running today, no further expansion tracked"
+   },
+   {
+    "name": "🇺🇸 Meta Cheyenne",
+    "value": 249.0,
+    "detail": "Owner: Meta. 182 MW running today, full size expected 2027-02"
+   },
+   {
+    "name": "🇺🇸 Meta-QTS Hillsboro 2",
+    "value": 243.0,
+    "detail": "Owner: Meta. 243 MW running today, no further expansion tracked"
+   },
+   {
+    "name": "🇺🇸 Meta Rosemount",
+    "value": 241.0,
+    "detail": "Owner: Meta. 241 MW running today, no further expansion tracked"
+   },
+   {
+    "name": "🇺🇸 Meta Jeffersonville",
+    "value": 241.0,
+    "detail": "Owner: Meta. 241 MW running today, no further expansion tracked"
+   },
+   {
+    "name": "🇺🇸 Anthropic Abernathy",
+    "value": 240.0,
+    "detail": "Owner: AI XPV Platform. 0 MW running today, full size expected 2026-12"
+   },
+   {
+    "name": "🇺🇸 Google Mesa",
+    "value": 237.0,
+    "detail": "Owner: Google. 237 MW running today, no further expansion tracked"
+   },
+   {
+    "name": "🇺🇸 Meta Temple",
+    "value": 231.0,
+    "detail": "Owner: Meta. 231 MW running today, no further expansion tracked"
+   },
+   {
+    "name": "🇺🇸 Microsoft Project Osmium",
+    "value": 228.0,
+    "detail": "Owner: Microsoft. 228 MW running today, no further expansion tracked"
+   },
+   {
+    "name": "🇺🇸 AWS Berwick",
+    "value": 212.0,
+    "detail": "Owner: Amazon. 139 MW running today, full size expected 2027-08"
+   },
+   {
+    "name": "🇨🇳 Alibaba Zhangbei",
+    "value": 203.0,
+    "detail": "Owner: Alibaba. 203 MW running today, no further expansion tracked"
+   },
+   {
+    "name": "🇺🇸 Meta Kuna",
+    "value": 198.0,
+    "detail": "Owner: Meta. 198 MW running today, no further expansion tracked"
+   },
+   {
+    "name": "🇺🇸 Meta Huntsville",
+    "value": 198.0,
+    "detail": "Owner: Meta. 198 MW running today, no further expansion tracked"
+   },
+   {
+    "name": "🇺🇸 CoreWeave Chester VA",
+    "value": 197.0,
+    "detail": "Owner: CoreWeave. 114 MW running today, full size expected 2027-06"
+   },
+   {
+    "name": "🇫🇮 Nebius Mantsala",
+    "value": 196.0,
+    "detail": "Owner: Nebius. 90 MW running today, full size expected 2027-12"
+   },
+   {
+    "name": "🇺🇸 Google Red Oak",
+    "value": 185.0,
+    "detail": "Owner: Google. 185 MW running today, no further expansion tracked"
+   },
+   {
+    "name": "🇺🇸 Google The Dalles",
+    "value": 185.0,
+    "detail": "Owner: Google. 185 MW running today, no further expansion tracked"
+   },
+   {
+    "name": "🇺🇸 CoreWeave Muskogee OK",
+    "value": 181.0,
+    "detail": "Owner: CoreWeave. 0 MW running today, full size expected 2027-12"
+   },
+   {
+    "name": "🇺🇸 Vantage TX1",
+    "value": 179.2,
+    "detail": "Owner: unknown. 45 MW running today, full size expected 2027-08"
+   },
+   {
+    "name": "🇺🇸 Meta Eagle Mountain",
+    "value": 179.0,
+    "detail": "Owner: Meta. 179 MW running today, no further expansion tracked"
+   },
+   {
+    "name": "🇺🇸 Meta Aiken",
+    "value": 168.0,
+    "detail": "Owner: Meta. 168 MW running today, no further expansion tracked"
+   },
+   {
+    "name": "🇺🇸 Google Lancaster",
+    "value": 164.0,
+    "detail": "Owner: Google. 164 MW running today, no further expansion tracked"
+   },
+   {
+    "name": "🇺🇸 Google Kansas City East",
+    "value": 126.0,
+    "detail": "Owner: Google. 126 MW running today, no further expansion tracked"
+   },
+   {
+    "name": "🇬🇧 Google Waltham Cross",
+    "value": 124.0,
+    "detail": "Owner: Google. 124 MW running today, no further expansion tracked"
+   },
+   {
+    "name": "🇺🇸 CoreWeave Lancaster Greenfield site",
+    "value": 124.0,
+    "detail": "Owner: CoreWeave. 0 MW running today, full size expected 2027-06"
+   },
+   {
+    "name": "🇳🇴 Microsoft Narvik Norway",
+    "value": 124.0,
+    "detail": "Owner: Nscale. 0 MW running today, full size expected 2026-12"
+   },
+   {
+    "name": "🇺🇸 Google Midlothian",
+    "value": 123.0,
+    "detail": "Owner: Google. 123 MW running today, no further expansion tracked"
+   },
+   {
+    "name": "🇺🇸 Meta Gallatin",
+    "value": 114.0,
+    "detail": "Owner: Meta. 114 MW running today, no further expansion tracked"
+   },
+   {
+    "name": "🇺🇸 Microsoft SAT40",
+    "value": 106.0,
+    "detail": "Owner: Microsoft. 106 MW running today, no further expansion tracked"
+   },
+   {
+    "name": "🇺🇸 Meta Sarpy",
+    "value": 105.0,
+    "detail": "Owner: Meta. 105 MW running today, no further expansion tracked"
+   },
+   {
+    "name": "🇮🇩 Oracle Batam",
+    "value": 94.0,
+    "detail": "Owner: Oracle. 94 MW running today, no further expansion tracked"
+   },
+   {
+    "name": "🇺🇸 Google Arcola",
+    "value": 93.0,
+    "detail": "Owner: Google. 93 MW running today, no further expansion tracked"
+   },
+   {
+    "name": "🇺🇸 CoreWeave Marble NC",
+    "value": 91.0,
+    "detail": "Owner: CoreWeave. 91 MW running today, no further expansion tracked"
+   },
+   {
+    "name": "🇺🇸 Microsoft-Nebius New Jersey",
+    "value": 70.0,
+    "detail": "Owner: Nebius. 70 MW running today, no further expansion tracked"
+   },
+   {
+    "name": "🇸🇪 EcoDataCenter 2",
+    "value": 67.0,
+    "detail": "Owner: Mistral AI. 0 MW running today, full size expected 2028-06"
+   },
+   {
+    "name": "🇺🇸 Microsoft SAT14",
+    "value": 66.0,
+    "detail": "Owner: Microsoft. 66 MW running today, no further expansion tracked"
+   },
+   {
+    "name": "🇺🇸 Core42 Lake Mariner",
+    "value": 58.0,
+    "detail": "Owner: Core42. 58 MW running today, no further expansion tracked"
+   },
+   {
+    "name": "🇦🇺 Southgate Melbourne",
+    "value": 57.0,
+    "detail": "Owner: Firmus. 57 MW running today, no further expansion tracked"
+   },
+   {
+    "name": "🇳🇴 CoreWeave Norway",
+    "value": 55.0,
+    "detail": "Owner: CoreWeave. 55 MW running today, no further expansion tracked"
+   },
+   {
+    "name": "🇫🇷 Mistral Bruyères-le-Châtel",
+    "value": 44.0,
+    "detail": "Owner: Mistral AI. 44 MW running today, no further expansion tracked"
+   },
+   {
+    "name": "🇺🇸 CoreWeave Dalton 1 & 2",
+    "value": 40.0,
+    "detail": "Owner: CoreWeave. 40 MW running today, no further expansion tracked"
+   },
+   {
+    "name": "🇺🇸 xAI QTS Atlanta",
+    "value": 24.0,
+    "detail": "Owner: SpaceXAI. 24 MW running today, no further expansion tracked"
+   },
+   {
+    "name": "🇮🇸 Nscale Keflavik",
+    "value": 13.28,
+    "detail": "Owner: Nscale. 7 MW running today, full size expected 2026-12"
    }
   ]
  }

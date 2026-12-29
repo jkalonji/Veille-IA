@@ -37,8 +37,9 @@ def test_score_coefficients_match_config():
         assert f"{label} {coeffs[key] * 100:.0f} %" in text
 
 
-def test_rendering_escapes_html_and_latex():
-    html = chart_info.info_html("hardware_imports")
+def test_rendering_escapes_html_and_latex(monkeypatch):
+    monkeypatch.setitem(chart_info.INFO["datacenter_cost"], "method", ["Costs $50bn"])
+    html = chart_info.info_html("datacenter_cost")
     assert html.startswith('<details class="chart-info">') and "<h4>Method</h4>" in html
-    md = chart_info.info_markdown("hardware_imports")
+    md = chart_info.info_markdown("datacenter_cost")
     assert r"\$50bn" in md
