@@ -145,7 +145,7 @@ INFO: dict[str, dict] = {
         "title": "Revenue of the AI model makers",
         "method": [
             "Revenue over the last 12 months, for the same companies as the Valuations tab. Companies with no known figure are left out.",
-            "Listed companies: companiesmarketcap.com. Private companies: audited filings when available, otherwise press reports. Annualised run-rates are never used.",
+            "Listed companies: companiesmarketcap.com, or Yahoo Finance when it has no 12-month figure. Private companies: audited filings when available, otherwise press reports. Annualised run-rates are never used.",
         ],
         "reading": [
             "Whole-company revenue: for the tech giants, most of it does not come from AI.",
@@ -153,43 +153,43 @@ INFO: dict[str, dict] = {
             "Hatched bars and “≈” mark press-reported, unaudited figures.",
         ],
     },
-    "hardware_imports": {
+    "datacenter_cost": {
         "lang": "en",
-        "title": "Net imports of servers & GPU parts",
+        "title": "Most expensive AI data centers",
         "method": [
-            "Imports minus exports of HS codes 847150 (servers and computing units) and 847330 (parts, including GPU cards), from UN Comtrade, divided by GDP.",
-            "Uses the most recent year with enough reporting countries. Economies below $50bn of GDP and net exporters are left out.",
+            "Capital cost (chips, buildings, equipment) of the capacity already running at each site, in 2025 dollars. Source: Epoch AI, “AI data centers” (CC BY 4.0).",
+            "Epoch AI estimates each site's power from satellite images, permits and company statements, then applies a general cost per watt. Refreshed monthly.",
         ],
         "reading": [
-            "A higher percentage means the country spends more on computing hardware relative to the size of its economy. This is money actually spent, not an announcement.",
-            "These codes include ordinary servers, so this is a proxy for AI hardware, not a direct measure.",
-            "Transit and assembly hubs can be distorted. Countries that do not report customs data, such as the UAE, are missing.",
+            "This is money already turned into working data centers, not an announcement. It is modelled, not taken from company accounts.",
+            "Epoch AI expects its cost estimates to be within a factor of 1.6 of the real figure 80% of the time: small gaps between bars mean little.",
+            "Not a census: 101 sites, about 44% of world AI computing capacity (December 2026), with better coverage in the US.",
         ],
     },
-    "public_compute": {
+    "datacenter_compute": {
         "lang": "en",
-        "title": "Public AI supercomputers",
+        "title": "Most powerful AI data centers",
         "method": [
-            "Sum of the Rmax performance (HPL benchmark, PFlop/s) of GPU-accelerated TOP500 systems at research, academic and government sites, per $1tn of GDP.",
-            "Refreshed with each TOP500 list, in June and November.",
+            "Computing capacity already running at each site, converted into the number of Nvidia H100 chips with the same theoretical peak performance. Source: Epoch AI, “AI data centers” (CC BY 4.0).",
+            "Based on reported chip counts when available, otherwise on the site's power and its most likely chips. Refreshed monthly.",
         ],
         "reading": [
-            "A higher value means more public computing capacity relative to the size of the economy.",
-            "Private clusters are rarely submitted to TOP500, so this measures the public effort only, not a country's total AI compute.",
-            "HPL measures double-precision scientific computing, which is only an approximation of AI training capacity.",
+            "Compare with the Data centers tab: more compute for the same cost means newer or more efficient chips.",
+            "Epoch AI expects these estimates to be within a factor of 1.5 of the real figure 80% of the time. Practical performance is typically 20% to 50% of the peak.",
+            "Not a census: smaller sites and many outside the US are missing.",
         ],
     },
-    "announcements": {
+    "datacenter_pipeline": {
         "lang": "en",
-        "title": "Announced public AI budgets",
+        "title": "Largest AI data centers once complete",
         "method": [
-            "Public AI budgets announced in official documents, each with its own source, spread evenly over the length of the plan and divided by GDP.",
-            "Press-reported targets with no official budget, such as Project Transcendence or MGX, are excluded.",
+            "Total facility power (chips, cooling and other overhead) at the last step of each site's timeline, whether already running or planned. Source: Epoch AI, “AI data centers” (CC BY 4.0).",
+            "Planned sites are included only if they are under construction and likely to be finished. Refreshed monthly.",
         ],
         "reading": [
-            "A higher percentage means a bigger stated commitment per year relative to the economy.",
-            "These are announcements, not money spent: compare with the Hardware and Supercomputers tabs to see whether a country follows through.",
-            "Perimeters differ between national plans. Hatched bars and “≈” mark low-confidence figures.",
+            "Hover over a bar to see how much is running today and when the site should reach full size.",
+            "Future capacity is a projection: plans can be delayed, reduced or cancelled.",
+            "For scale, 1,000 MW running non-stop is roughly the output of one large nuclear reactor.",
         ],
     },
 }

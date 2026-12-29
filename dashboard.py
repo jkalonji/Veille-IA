@@ -1297,23 +1297,24 @@ def fig_country_ranking(articles: list[dict]) -> go.Figure:
 
 
 # ---------------------------------------------------------------------------
-# "Who really invests in AI?" — country indicators (IA domain only)
+# "Who really invests in AI?" — company and data center rankings (IA domain only)
 # ---------------------------------------------------------------------------
 
 # (key in data/country_indicators.json, tab label)
 INDICATOR_TABS: list[tuple[str, str]] = [
-    ("company_valuations", "🏢 Valuations"),
-    ("company_revenues",   "💵 Revenue"),
-    ("hardware_imports",   "📦 Hardware"),
-    ("public_compute",     "🖥️ Supercomputers"),
-    ("announcements",      "📢 Announcements"),
+    ("company_valuations",  "🏢 Valuations"),
+    ("company_revenues",    "💵 Revenue"),
+    ("datacenter_cost",     "🏗️ Data centers"),
+    ("datacenter_compute",  "🖥️ Compute"),
+    ("datacenter_pipeline", "⚡ Pipeline"),
 ]
 
 
 # Windows has no colour font for flag emoji (🇺🇸 shows as "US"), so the
-# country charts load Noto Color Emoji and list it first for their labels.
+# ranking charts load Noto Color Emoji. It comes after DM Mono, because it also
+# draws digits ("Colossus 2"), and before the system fonts.
 FLAG_FONT_LINK = '<link href="https://fonts.googleapis.com/css2?family=Noto+Color+Emoji&display=swap" rel="stylesheet">'
-FLAG_FONT_FAMILY = '"Noto Color Emoji", ' + CHART_FONT
+FLAG_FONT_FAMILY = CHART_FONT.replace('"DM Mono"', '"DM Mono", "Noto Color Emoji"')
 
 
 def _fmt_indicator(value: float, unit: str) -> str:
@@ -1345,7 +1346,7 @@ def _bar_style(values: list[float], low: list[bool] | None = None) -> dict:
 
 
 def fig_country_indicator(ind: dict, top_n: int = 10) -> go.Figure:
-    """Horizontal top-N bar chart for one country indicator.
+    """Horizontal top-N bar chart for one indicator.
     Low-confidence values are hatched and prefixed with '≈'."""
     rows = ind.get("rows", [])[:top_n][::-1]  # largest on top
     unit = ind.get("unit", "")
