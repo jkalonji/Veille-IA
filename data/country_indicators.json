@@ -1,46 +1,46 @@
 {
- "generated_at": "2026-12-29T11:17:41+00:00",
+ "generated_at": "2027-01-01T13:23:27+00:00",
  "company_valuations": {
   "title": "Most valuable AI model makers",
   "unit": "USD bn",
   "source": "companiesmarketcap.com (listed) and last funding rounds (private)",
   "source_url": "https://companiesmarketcap.com/",
-  "as_of": "2026-12-29",
+  "as_of": "2027-01-01",
   "next_review": "2027-01-27",
   "note": "Whole-company value: big tech includes non-AI businesses. Hatched = round reported, not confirmed closed.",
   "rows": [
    {
     "name": "🇺🇸 Alphabet (Google)",
-    "value": 3513.0,
-    "detail": "Market capitalisation on 2026-12-29",
+    "value": 3413.0,
+    "detail": "Market capitalisation on 2027-01-01",
     "confidence": "high",
     "source_url": "https://companiesmarketcap.com/alphabet-google/marketcap/"
    },
    {
     "name": "🇺🇸 Microsoft",
-    "value": 3443.0,
-    "detail": "Market capitalisation on 2026-12-29",
+    "value": 3396.0,
+    "detail": "Market capitalisation on 2027-01-01",
     "confidence": "high",
     "source_url": "https://companiesmarketcap.com/microsoft/marketcap/"
    },
    {
     "name": "🇺🇸 Amazon",
-    "value": 2963.0,
-    "detail": "Market capitalisation on 2026-12-29",
+    "value": 2919.0,
+    "detail": "Market capitalisation on 2027-01-01",
     "confidence": "high",
     "source_url": "https://companiesmarketcap.com/amazon/marketcap/"
    },
    {
     "name": "🇺🇸 SpaceX (xAI)",
-    "value": 2097.0,
-    "detail": "Market capitalisation on 2026-12-29. xAI merged into SpaceX in Feb 2026",
+    "value": 2068.0,
+    "detail": "Market capitalisation on 2027-01-01. xAI merged into SpaceX in Feb 2026",
     "confidence": "high",
     "source_url": "https://companiesmarketcap.com/spacex/marketcap/"
    },
    {
     "name": "🇺🇸 Meta",
-    "value": 1863.0,
-    "detail": "Market capitalisation on 2026-12-29",
+    "value": 1797.0,
+    "detail": "Market capitalisation on 2027-01-01",
     "confidence": "high",
     "source_url": "https://companiesmarketcap.com/meta-platforms/marketcap/"
    },
@@ -67,15 +67,15 @@
    },
    {
     "name": "🇨🇳 Tencent",
-    "value": 405.85,
-    "detail": "Market capitalisation on 2026-12-29",
+    "value": 402.42,
+    "detail": "Market capitalisation on 2027-01-01",
     "confidence": "high",
     "source_url": "https://companiesmarketcap.com/tencent/marketcap/"
    },
    {
     "name": "🇨🇳 Alibaba",
-    "value": 207.27,
-    "detail": "Market capitalisation on 2026-12-29",
+    "value": 204.61,
+    "detail": "Market capitalisation on 2027-01-01",
     "confidence": "high",
     "source_url": "https://companiesmarketcap.com/alibaba/marketcap/"
    },
@@ -93,7 +93,7 @@
   "unit": "USD bn",
   "source": "companiesmarketcap.com and Yahoo Finance (listed), filings and press reports (private)",
   "source_url": "https://companiesmarketcap.com/",
-  "as_of": "2026-12-29",
+  "as_of": "2027-01-01",
   "next_review": "2027-01-27",
   "note": "Last 12 months, whole company. Hatched = press-reported, not audited.",
   "rows": [
@@ -134,14 +134,14 @@
    },
    {
     "name": "🇨🇳 Alibaba",
-    "value": 160.1881050583125,
+    "value": 160.34434324045313,
     "detail": "Revenue over the last 12 reported months",
     "confidence": "high",
     "source_url": "https://finance.yahoo.com/quote/BABA/financials"
    },
    {
     "name": "🇨🇳 Tencent",
-    "value": 120.35523606310547,
+    "value": 120.47262357628418,
     "detail": "Revenue over the last 12 reported months",
     "confidence": "high",
     "source_url": "https://finance.yahoo.com/quote/0700.HK/financials"
@@ -174,13 +174,13 @@
   "unit": "USD bn",
   "source": "Epoch AI, AI data centers (CC BY 4.0)",
   "source_url": "https://epoch.ai/data/ai-data-centers",
-  "as_of": "2026-12-29",
+  "as_of": "2027-01-01",
   "note": "Estimated cost of what is already running, in 2025 dollars.",
   "rows": [
    {
     "name": "🇺🇸 Colossus 2",
     "value": 47.200972,
-    "detail": "Owner: SpaceXAI. Chips, buildings and equipment"
+    "detail": "Owner: SpaceXSI. Chips, buildings and equipment"
    },
    {
     "name": "🇺🇸 Anthropic-Amazon New Carlisle",
@@ -208,6 +208,11 @@
     "detail": "Owner: unknown. Chips, buildings and equipment"
    },
    {
+    "name": "🇺🇸 QTS Cedar Rapids",
+    "value": 16.971136,
+    "detail": "Owner: Meta. Chips, buildings and equipment"
+   },
+   {
     "name": "🇲🇾 DayOne Kempas",
     "value": 15.974523615648,
     "detail": "Owner: unknown. Chips, buildings and equipment"
@@ -223,9 +228,14 @@
     "detail": "Owner: Google. Chips, buildings and equipment"
    },
    {
+    "name": "🇨🇳 Huawei Wuhu",
+    "value": 13.637519999999999,
+    "detail": "Owner: Huawei. Chips, buildings and equipment"
+   },
+   {
     "name": "🇺🇸 Colossus 1",
     "value": 12.87988,
-    "detail": "Owner: SpaceXAI. Chips, buildings and equipment"
+    "detail": "Owner: SpaceXSI. Chips, buildings and equipment"
    },
    {
     "name": "🇺🇸 Google New Albany",
@@ -293,6 +303,11 @@
     "detail": "Owner: Huawei. Chips, buildings and equipment"
    },
    {
+    "name": "🇨🇳 China Mobile Horinger",
+    "value": 8.182512,
+    "detail": "Owner: China Mobile. Chips, buildings and equipment"
+   },
+   {
     "name": "🇺🇸 AWS New Albany",
     "value": 8.068866,
     "detail": "Owner: Amazon. Chips, buildings and equipment"
@@ -303,19 +318,14 @@
     "detail": "Owner: AI XPV Platform. Chips, buildings and equipment"
    },
    {
+    "name": "🇺🇸 QTS Eagle Mountain",
+    "value": 7.690046000000001,
+    "detail": "Owner: Meta. Chips, buildings and equipment"
+   },
+   {
     "name": "🇺🇸 Microsoft Goodyear",
     "value": 7.652164000000001,
     "detail": "Owner: Microsoft. Chips, buildings and equipment"
-   },
-   {
-    "name": "🇦🇪 OpenAI Stargate UAE",
-    "value": 7.5764,
-    "detail": "Owner: G42. Chips, buildings and equipment"
-   },
-   {
-    "name": "🇨🇳 Huawei Wuhu",
-    "value": 7.462754,
-    "detail": "Owner: Huawei. Chips, buildings and equipment"
    },
    {
     "name": "🇺🇸 Microsoft Project Osmium",
@@ -363,6 +373,16 @@
     "detail": "Owner: Alibaba. Chips, buildings and equipment"
    },
    {
+    "name": "🇺🇸 Anthropic Abernathy",
+    "value": 6.3641760000000005,
+    "detail": "Owner: AI XPV Platform. Chips, buildings and equipment"
+   },
+   {
+    "name": "🇺🇸 Anthropic Barber Lake",
+    "value": 6.3641760000000005,
+    "detail": "Owner: Cipher Mining. Chips, buildings and equipment"
+   },
+   {
     "name": "🇺🇸 Google Storey County",
     "value": 6.0990020000000005,
     "detail": "Owner: Google. Chips, buildings and equipment"
@@ -393,9 +413,19 @@
     "detail": "Owner: Meta. Chips, buildings and equipment"
    },
    {
+    "name": "🇨🇳 China Unicom Hohhot",
+    "value": 5.5686539999999995,
+    "detail": "Owner: China Unicom. Chips, buildings and equipment"
+   },
+   {
     "name": "🇺🇸 Meta Huntsville",
     "value": 5.530772,
     "detail": "Owner: Meta. Chips, buildings and equipment"
+   },
+   {
+    "name": "🇺🇸 Google Cedar Rapids",
+    "value": 5.492889999999999,
+    "detail": "Owner: Google. Chips, buildings and equipment"
    },
    {
     "name": "🇺🇸 QTS Richmond 3",
@@ -453,14 +483,19 @@
     "detail": "Owner: Google. Chips, buildings and equipment"
    },
    {
-    "name": "🇨🇳 China Unicom Hohhot",
-    "value": 3.9776099999999994,
-    "detail": "Owner: China Unicom. Chips, buildings and equipment"
-   },
-   {
     "name": "🇺🇸 Google Midlothian",
     "value": 3.901846,
     "detail": "Owner: Google. Chips, buildings and equipment"
+   },
+   {
+    "name": "🇳🇴 Microsoft Narvik Norway",
+    "value": 3.485144,
+    "detail": "Owner: Nscale. Chips, buildings and equipment"
+   },
+   {
+    "name": "🇺🇸 CoreWeave Ellendale ND",
+    "value": 3.3336159999999997,
+    "detail": "Owner: CoreWeave. Chips, buildings and equipment"
    },
    {
     "name": "🇬🇧 Google Waltham Cross",
@@ -508,13 +543,8 @@
     "detail": "Owner: Oracle. Chips, buildings and equipment"
    },
    {
-    "name": "🇨🇳 China Mobile Horinger",
-    "value": 2.7275039999999997,
-    "detail": "Owner: China Mobile. Chips, buildings and equipment"
-   },
-   {
-    "name": "🇺🇸 CoreWeave Ellendale ND",
-    "value": 2.5759760000000003,
+    "name": "🇺🇸 CoreWeave Muskogee OK",
+    "value": 2.65174,
     "detail": "Owner: CoreWeave. Chips, buildings and equipment"
    },
    {
@@ -575,11 +605,11 @@
    {
     "name": "🇺🇸 xAI QTS Atlanta",
     "value": 0.6564840742199999,
-    "detail": "Owner: SpaceXAI. Chips, buildings and equipment"
+    "detail": "Owner: SpaceXSI. Chips, buildings and equipment"
    },
    {
     "name": "🇮🇸 Nscale Keflavik",
-    "value": 0.19357702,
+    "value": 0.38677522,
     "detail": "Owner: Nscale. Chips, buildings and equipment"
    }
   ]
@@ -589,13 +619,13 @@
   "unit": "H100 equivalents",
   "source": "Epoch AI, AI data centers (CC BY 4.0)",
   "source_url": "https://epoch.ai/data/ai-data-centers",
-  "as_of": "2026-12-29",
+  "as_of": "2027-01-01",
   "note": "Estimated computing capacity already running.",
   "rows": [
    {
     "name": "🇺🇸 Colossus 2",
     "value": 1475492.6730672056,
-    "detail": "Owner: SpaceXAI. Chips: B200,B300"
+    "detail": "Owner: SpaceXSI. Chips: B200,B300"
    },
    {
     "name": "🇺🇸 OpenAI Stargate Abilene",
@@ -628,6 +658,11 @@
     "detail": "Owner: unknown. Chips: H100,B300"
    },
    {
+    "name": "🇺🇸 QTS Cedar Rapids",
+    "value": 510478.8246513189,
+    "detail": "Owner: Meta. Chips: B300"
+   },
+   {
     "name": "🇲🇾 DayOne Kempas",
     "value": 480638.7064173825,
     "detail": "Owner: unknown. Chips: B300"
@@ -653,6 +688,16 @@
     "detail": "Owner: Google. Chips: TPU v5e,TPU v5p,TPU v6e"
    },
    {
+    "name": "🇺🇸 Google Cedar Rapids",
+    "value": 323001.5159171299,
+    "detail": "Owner: Google. Chips: unknown"
+   },
+   {
+    "name": "🇺🇸 CoreWeave Ellendale ND",
+    "value": 300151.59171298635,
+    "detail": "Owner: CoreWeave. Chips: B200"
+   },
+   {
     "name": "🇺🇸 Anthropic Lake Mariner",
     "value": 292829.71197574533,
     "detail": "Owner: AI XPV Platform. Chips: TPU v7"
@@ -670,7 +715,12 @@
    {
     "name": "🇺🇸 Colossus 1",
     "value": 275795.85649317835,
-    "detail": "Owner: SpaceXAI. Chips: H100,H200,B200"
+    "detail": "Owner: SpaceXSI. Chips: H100,H200,B200"
+   },
+   {
+    "name": "🇳🇴 Microsoft Narvik Norway",
+    "value": 265285.4977261243,
+    "detail": "Owner: Nscale. Chips: Rubin"
    },
    {
     "name": "🇺🇸 Google Council Bluffs (East)",
@@ -683,14 +733,24 @@
     "detail": "Owner: CoreWeave. Chips: B200"
    },
    {
-    "name": "🇦🇪 OpenAI Stargate UAE",
-    "value": 252652.85497726125,
-    "detail": "Owner: G42. Chips: B300"
-   },
-   {
     "name": "🇺🇸 QTS Richmond 1",
     "value": 242546.7407781708,
     "detail": "Owner: unknown. Chips: unknown"
+   },
+   {
+    "name": "🇺🇸 Anthropic Abernathy",
+    "value": 234461.84941889843,
+    "detail": "Owner: AI XPV Platform. Chips: TPU v7"
+   },
+   {
+    "name": "🇺🇸 Anthropic Barber Lake",
+    "value": 234461.84941889843,
+    "detail": "Owner: Cipher Mining. Chips: TPU v7"
+   },
+   {
+    "name": "🇺🇸 QTS Eagle Mountain",
+    "value": 231311.26831733197,
+    "detail": "Owner: Meta. Chips: B300"
    },
    {
     "name": "🇲🇾 Bridge Data Centres MY06",
@@ -843,6 +903,11 @@
     "detail": "Owner: Google. Chips: TPU v6e"
    },
    {
+    "name": "🇨🇳 Huawei Wuhu",
+    "value": 119460.83880747852,
+    "detail": "Owner: Huawei. Chips: Ascend 910C,H20,Ascend 910B,Ascend 950PR"
+   },
+   {
     "name": "🇺🇸 Google Arcola",
     "value": 108135.42193026781,
     "detail": "Owner: Google. Chips: TPU v6e,TPU v7"
@@ -868,14 +933,19 @@
     "detail": "Owner: Meta. Chips: B300"
    },
    {
-    "name": "🇺🇸 CoreWeave Ellendale ND",
-    "value": 93481.55634158666,
-    "detail": "Owner: CoreWeave. Chips: B200"
-   },
-   {
     "name": "🇺🇸 Meta Sarpy",
     "value": 91965.63921172309,
     "detail": "Owner: Meta. Chips: B300"
+   },
+   {
+    "name": "🇨🇳 China Unicom Hohhot",
+    "value": 91411.19403739262,
+    "detail": "Owner: China Unicom. Chips: Ascend 910B,Ascend 910C"
+   },
+   {
+    "name": "🇺🇸 CoreWeave Muskogee OK",
+    "value": 90955.02779181405,
+    "detail": "Owner: CoreWeave. Chips: B300"
    },
    {
     "name": "🇺🇸 CoreWeave Chester VA",
@@ -886,6 +956,11 @@
     "name": "🇮🇩 Oracle Batam",
     "value": 84386.05356240526,
     "detail": "Owner: Oracle. Chips: B200,B300"
+   },
+   {
+    "name": "🇨🇳 China Mobile Horinger",
+    "value": 82870.1364325417,
+    "detail": "Owner: China Mobile. Chips: Ascend 910C,Ascend 910B,Ascend 950PR,Ascend 950DT"
    },
    {
     "name": "🇺🇸 AWS Berwick",
@@ -903,11 +978,6 @@
     "detail": "Owner: Core42. Chips: B200"
    },
    {
-    "name": "🇨🇳 China Unicom Hohhot",
-    "value": 70976.84133400707,
-    "detail": "Owner: China Unicom. Chips: Ascend 910B,Ascend 910C"
-   },
-   {
     "name": "🇺🇸 Microsoft SAT40",
     "value": 64679.13087417888,
     "detail": "Owner: Microsoft. Chips: H100,B300"
@@ -921,11 +991,6 @@
     "name": "🇺🇸 Microsoft-Nebius New Jersey",
     "value": 56846.89236988378,
     "detail": "Owner: Nebius. Chips: B300"
-   },
-   {
-    "name": "🇨🇳 Huawei Wuhu",
-    "value": 52830.72258716523,
-    "detail": "Owner: Huawei. Chips: Ascend 910C,H20,Ascend 910B,Ascend 950PR"
    },
    {
     "name": "🇳🇴 CoreWeave Norway",
@@ -963,11 +1028,6 @@
     "detail": "Owner: unknown. Chips: B200"
    },
    {
-    "name": "🇨🇳 China Mobile Horinger",
-    "value": 34916.6245578575,
-    "detail": "Owner: China Mobile. Chips: Ascend 910C,Ascend 910B"
-   },
-   {
     "name": "🇫🇷 Mistral Bruyères-le-Châtel",
     "value": 34866.09398686205,
     "detail": "Owner: Mistral AI. Chips: B300"
@@ -988,14 +1048,14 @@
     "detail": "Owner: Nscale. Chips: B300"
    },
    {
-    "name": "🇺🇸 xAI QTS Atlanta",
-    "value": 11470.43961596766,
-    "detail": "Owner: SpaceXAI. Chips: H100,A100"
+    "name": "🇮🇸 Nscale Keflavik",
+    "value": 11642.243557352198,
+    "detail": "Owner: Nscale. Chips: B300"
    },
    {
-    "name": "🇮🇸 Nscale Keflavik",
-    "value": 5821.121778676099,
-    "detail": "Owner: Nscale. Chips: B300"
+    "name": "🇺🇸 xAI QTS Atlanta",
+    "value": 11470.43961596766,
+    "detail": "Owner: SpaceXSI. Chips: H100,A100"
    }
   ]
  },
@@ -1004,9 +1064,14 @@
   "unit": "MW",
   "source": "Epoch AI, AI data centers (CC BY 4.0)",
   "source_url": "https://epoch.ai/data/ai-data-centers",
-  "as_of": "2026-12-29",
+  "as_of": "2027-01-01",
   "note": "Running and planned power; future capacity is a projection.",
   "rows": [
+   {
+    "name": "🇺🇸 PORTS-Pike Technology Campus",
+    "value": 10000.0,
+    "detail": "Owner: OpenAI. 0 MW running today, full size expected 2032-12"
+   },
    {
     "name": "🇺🇸 Microsoft Fairwater Wisconsin",
     "value": 2816.0,
@@ -1025,7 +1090,7 @@
    {
     "name": "🇺🇸 Colossus 2",
     "value": 2395.0,
-    "detail": "Owner: SpaceXAI. 1,680 MW running today, full size expected 2027-03"
+    "detail": "Owner: SpaceXSI. 1,680 MW running today, full size expected 2027-03"
    },
    {
     "name": "🇺🇸 Anthropic-Amazon New Carlisle",
@@ -1045,12 +1110,12 @@
    {
     "name": "🇺🇸 QTS Cedar Rapids",
     "value": 1587.0,
-    "detail": "Owner: Meta. 0 MW running today, full size expected 2027-11"
+    "detail": "Owner: Meta. 627 MW running today, full size expected 2027-11"
    },
    {
     "name": "🇦🇪 OpenAI Stargate UAE",
     "value": 1400.0,
-    "detail": "Owner: G42. 280 MW running today, full size expected 2028-01"
+    "detail": "Owner: G42. 0 MW running today, full size expected 2028-12"
    },
    {
     "name": "🇺🇸 OpenAI Stargate Michigan",
@@ -1068,11 +1133,6 @@
     "detail": "Owner: Google. 0 MW running today, full size expected 2027-10"
    },
    {
-    "name": "🇺🇸 OpenAI Stargate Milam",
-    "value": 1200.0,
-    "detail": "Owner: Softbank. 0 MW running today, full size expected 2028-12"
-   },
-   {
     "name": "🇺🇸 OpenAI Stargate Abilene",
     "value": 1154.0,
     "detail": "Owner: Oracle. 1,154 MW running today, no further expansion tracked"
@@ -1088,9 +1148,14 @@
     "detail": "Owner: Amazon. 273 MW running today, full size expected 2028-09"
    },
    {
+    "name": "🇺🇸 OpenAI Stargate Milam",
+    "value": 990.0,
+    "detail": "Owner: Softbank. 0 MW running today, full size expected 2028-12"
+   },
+   {
     "name": "🇨🇳 China Mobile Horinger",
     "value": 980.7,
-    "detail": "Owner: China Mobile. 94 MW running today, full size expected 2029-07"
+    "detail": "Owner: China Mobile. 281 MW running today, full size expected 2029-07"
    },
    {
     "name": "🇺🇸 Crusoe Abilene Expansion",
@@ -1118,9 +1183,14 @@
     "detail": "Owner: ByteDance. 252 MW running today, full size expected 2027-09"
    },
    {
+    "name": "🇺🇸 Starbase",
+    "value": 748.0,
+    "detail": "Owner: SpaceXSI. 0 MW running today, full size expected 2027-06"
+   },
+   {
     "name": "🇺🇸 Google Cedar Rapids",
     "value": 698.0,
-    "detail": "Owner: Google. 0 MW running today, full size expected 2029-03"
+    "detail": "Owner: Google. 175 MW running today, full size expected 2029-03"
    },
    {
     "name": "🇲🇾 DayOne Nusajaya",
@@ -1140,7 +1210,7 @@
    {
     "name": "🇨🇳 Huawei Wuhu",
     "value": 589.0,
-    "detail": "Owner: Huawei. 256 MW running today, full size expected 2027-12"
+    "detail": "Owner: Huawei. 468 MW running today, full size expected 2027-12"
    },
    {
     "name": "🇺🇸 Meta Bowling Green",
@@ -1150,12 +1220,12 @@
    {
     "name": "🇨🇳 China Unicom Hohhot",
     "value": 542.0,
-    "detail": "Owner: China Unicom. 131 MW running today, full size expected 2027-08"
+    "detail": "Owner: China Unicom. 184 MW running today, full size expected 2027-08"
    },
    {
     "name": "🇺🇸 CoreWeave Ellendale ND",
     "value": 520.0,
-    "detail": "Owner: CoreWeave. 88 MW running today, full size expected 2027-06"
+    "detail": "Owner: CoreWeave. 114 MW running today, full size expected 2027-06"
    },
    {
     "name": "🇺🇸 STACK Infrastructure NVA02",
@@ -1195,12 +1265,12 @@
    {
     "name": "🇺🇸 Colossus 1",
     "value": 425.0,
-    "detail": "Owner: SpaceXAI. 425 MW running today, no further expansion tracked"
+    "detail": "Owner: SpaceXSI. 425 MW running today, no further expansion tracked"
    },
    {
     "name": "🇺🇸 QTS Eagle Mountain",
     "value": 411.0,
-    "detail": "Owner: Meta. 0 MW running today, full size expected 2027-07"
+    "detail": "Owner: Meta. 274 MW running today, full size expected 2027-07"
    },
    {
     "name": "🇺🇸 AWS New Albany",
@@ -1255,7 +1325,7 @@
    {
     "name": "🇺🇸 Anthropic Barber Lake",
     "value": 300.0,
-    "detail": "Owner: Cipher Mining. 0 MW running today, full size expected 2027-04"
+    "detail": "Owner: Cipher Mining. 244 MW running today, full size expected 2027-04"
    },
    {
     "name": "🇺🇸 OpenAI Stargate Lordstown",
@@ -1325,7 +1395,7 @@
    {
     "name": "🇺🇸 Anthropic Abernathy",
     "value": 240.0,
-    "detail": "Owner: AI XPV Platform. 0 MW running today, full size expected 2026-12"
+    "detail": "Owner: AI XPV Platform. 240 MW running today, no further expansion tracked"
    },
    {
     "name": "🇺🇸 Google Mesa",
@@ -1385,7 +1455,7 @@
    {
     "name": "🇺🇸 CoreWeave Muskogee OK",
     "value": 181.0,
-    "detail": "Owner: CoreWeave. 0 MW running today, full size expected 2027-12"
+    "detail": "Owner: CoreWeave. 98 MW running today, full size expected 2027-12"
    },
    {
     "name": "🇺🇸 Vantage TX1",
@@ -1413,6 +1483,11 @@
     "detail": "Owner: Google. 126 MW running today, no further expansion tracked"
    },
    {
+    "name": "🇳🇴 Microsoft Narvik Norway",
+    "value": 124.0,
+    "detail": "Owner: Nscale. 124 MW running today, no further expansion tracked"
+   },
+   {
     "name": "🇬🇧 Google Waltham Cross",
     "value": 124.0,
     "detail": "Owner: Google. 124 MW running today, no further expansion tracked"
@@ -1421,11 +1496,6 @@
     "name": "🇺🇸 CoreWeave Lancaster Greenfield site",
     "value": 124.0,
     "detail": "Owner: CoreWeave. 0 MW running today, full size expected 2027-06"
-   },
-   {
-    "name": "🇳🇴 Microsoft Narvik Norway",
-    "value": 124.0,
-    "detail": "Owner: Nscale. 0 MW running today, full size expected 2026-12"
    },
    {
     "name": "🇺🇸 Google Midlothian",
@@ -1505,12 +1575,12 @@
    {
     "name": "🇺🇸 xAI QTS Atlanta",
     "value": 24.0,
-    "detail": "Owner: SpaceXAI. 24 MW running today, no further expansion tracked"
+    "detail": "Owner: SpaceXSI. 24 MW running today, no further expansion tracked"
    },
    {
     "name": "🇮🇸 Nscale Keflavik",
     "value": 13.28,
-    "detail": "Owner: Nscale. 7 MW running today, full size expected 2026-12"
+    "detail": "Owner: Nscale. 13 MW running today, no further expansion tracked"
    }
   ]
  }
