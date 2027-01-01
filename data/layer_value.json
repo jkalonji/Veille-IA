@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-15T20:55:57+00:00",
- "as_of": "2026-12-15",
+ "generated_at": "2027-01-01T13:53:23+00:00",
+ "as_of": "2027-01-01",
  "updated": "2026-12-15",
  "next_review": "2026-12-01",
  "token_price_usd_per_m": 0.79,
@@ -169,6 +169,31 @@
   },
   {
    "month": "2026-12",
+   "floors": {
+    "energie": {
+     "price": 52.0,
+     "value_added": null
+    },
+    "puces": {
+     "price": 866.58,
+     "value_added": 814.58
+    },
+    "infrastructure": {
+     "price": 3246.75,
+     "value_added": 2380.17
+    },
+    "modeles": {
+     "price": 3771.96,
+     "value_added": 525.21
+    },
+    "applications": {
+     "price": 60509.35,
+     "value_added": 56737.39
+    }
+   }
+  },
+  {
+   "month": "2027-01",
    "floors": {
     "energie": {
      "price": 52.0,
